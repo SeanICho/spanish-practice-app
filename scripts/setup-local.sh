@@ -5,6 +5,10 @@ if ! command -v mkcert >/dev/null 2>&1; then
   echo 'mkcert가 필요합니다. macOS: brew install mkcert'
   exit 1
 fi
+if [ "$(uname)" = Darwin ] && [ -d "$HOME/Library/Application Support/Firefox/Profiles" ] && ! command -v certutil >/dev/null 2>&1; then
+  echo "Firefox 인증서 등록을 위해 먼저 brew install nss 를 실행해주세요."
+  exit 1
+fi
 mkcert -install
 mkdir -p .certs
 mkcert -cert-file .certs/local.es-prac.app.pem -key-file .certs/local.es-prac.app-key.pem local.es-prac.app
