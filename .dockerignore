@@ -1,0 +1,10 @@
+*
+!Dockerfile
+!index.html
+!styles.css
+!app.js
+!lessons.js
+
+!voice-preview.html
+!audio/
+!audio/**

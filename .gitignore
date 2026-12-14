@@ -1,0 +1,6 @@
+.certs/
+.DS_Store
+
+.venv-kokoro/
+.cache/
+__pycache__/

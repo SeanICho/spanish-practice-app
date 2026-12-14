@@ -1,0 +1,90 @@
+{
+  "method": "whisper.cpp multilingual base, Spanish, no reference prompt; punctuation/case ignored for word comparison",
+  "scope": "Automated content/intelligibility screening only. ASR may be wrong; this is not native-speaker review, accent classification, or certification of Mexican pronunciation.",
+  "results": [
+    {
+      "file": "ef_dora-cafe-1.wav",
+      "sha256": "7236cb33c1d1171d468ccb45442f841f605e9f60188a58efd69fd21a69784abf",
+      "expected": "Hola, ¿me das un café con leche, por favor?",
+      "recognized": "Hola, me das un café con leche, por favor.",
+      "normalizedWordsMatch": true
+    },
+    {
+      "file": "ef_dora-cafe-2.wav",
+      "sha256": "bbde35680f025d00ea1f5d812a024abf11e487137543c1f57d63eceed7f6377f",
+      "expected": "Claro. ¿Para aquí o para llevar?",
+      "recognized": "Claro para aquí o para llevar.",
+      "normalizedWordsMatch": true
+    },
+    {
+      "file": "ef_dora-cafe-3.wav",
+      "sha256": "29c77afa44eaac26fd64a8c9b176c6e4bf9bd9dd1e5673946ddc28a368dd2bda",
+      "expected": "Para llevar, gracias.",
+      "recognized": "para llevar gracias.",
+      "normalizedWordsMatch": true
+    },
+    {
+      "file": "ef_dora-accent.wav",
+      "sha256": "d178483345b3edaf554c21c8f4cee45c6816443467afa3078b01704cd36c40a8",
+      "expected": "Gracias. ¿Dónde está el centro? Quiero un café con azúcar.",
+      "recognized": "Gracias donde está el centro, quiero un café con azúcar.",
+      "normalizedWordsMatch": false
+    },
+    {
+      "file": "em_alex-cafe-1.wav",
+      "sha256": "9830482034f4c3d7d903dac5d513dade50c12a811388cb034be43866e3fa00e7",
+      "expected": "Hola, ¿me das un café con leche, por favor?",
+      "recognized": "Hola, me das un café con leche, por favor.",
+      "normalizedWordsMatch": true
+    },
+    {
+      "file": "em_alex-cafe-2.wav",
+      "sha256": "867774b7a0593c2aa7181c618629344b0c893689107e663e36d6ddcd36798671",
+      "expected": "Claro. ¿Para aquí o para llevar?",
+      "recognized": "Claro para aquí o para llevar.",
+      "normalizedWordsMatch": true
+    },
+    {
+      "file": "em_alex-cafe-3.wav",
+      "sha256": "59d4466bad270154edc8f42dbd909f354ee5f1e8145f358d59f722e2150c7738",
+      "expected": "Para llevar, gracias.",
+      "recognized": "para llevar gracias.",
+      "normalizedWordsMatch": true
+    },
+    {
+      "file": "em_alex-accent.wav",
+      "sha256": "ac4822d1c97b7a407dbce6b748580ed1ea4a466ac6ae41fc3c490b7710c4ceb8",
+      "expected": "Gracias. ¿Dónde está el centro? Quiero un café con azúcar.",
+      "recognized": "Gracias, donde está el centro, quiero un café con azúcar.",
+      "normalizedWordsMatch": false
+    },
+    {
+      "file": "em_santa-cafe-1.wav",
+      "sha256": "53e5eaabe1ede5c26a071e7523b3dc09cf2f0fadfd224c7c0930238c01876245",
+      "expected": "Hola, ¿me das un café con leche, por favor?",
+      "recognized": "Hola, me das un café con leche, por favor.",
+      "normalizedWordsMatch": true
+    },
+    {
+      "file": "em_santa-cafe-2.wav",
+      "sha256": "7854dadcd1b985751e6dd528b3ad8b77e45a1f5c7d8116821ef14933787af870",
+      "expected": "Claro. ¿Para aquí o para llevar?",
+      "recognized": "Claro, para aquí o para llevar.",
+      "normalizedWordsMatch": true
+    },
+    {
+      "file": "em_santa-cafe-3.wav",
+      "sha256": "0c4614c9d48d513aad14b5a7a194c0cbd27d6908922cfbb92cc2ee8df4262f8d",
+      "expected": "Para llevar, gracias.",
+      "recognized": "para llevar gracias.",
+      "normalizedWordsMatch": true
+    },
+    {
+      "file": "em_santa-accent.wav",
+      "sha256": "e7a369206cbeb89e29ba1abcc6b221721e3bac0a149baf352024afc150525f6f",
+      "expected": "Gracias. ¿Dónde está el centro? Quiero un café con azúcar.",
+      "recognized": "Gracias, donde está el centro, quiero un café con azúcar.",
+      "normalizedWordsMatch": false
+    }
+  ]
+}
