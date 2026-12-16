@@ -1,6 +1,6 @@
 FROM nginx:stable-alpine
 
-COPY index.html styles.css app.js lessons.js voice-preview.html /usr/share/nginx/html/
+COPY index.html styles.css app.js lessons.js notes.js voice-preview.html /usr/share/nginx/html/
 
 COPY audio/ /usr/share/nginx/html/audio/
 

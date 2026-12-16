@@ -1,0 +1,181 @@
+// End-to-end browser test of the lesson flow. Serves the repo files through Playwright
+// request interception, so no Docker or local server is needed.
+// Run: PLAYWRIGHT_MODULE=/path/to/node_modules/playwright CHROME_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" node scripts/test-app.cjs
+const {chromium} = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+
+const root = path.join(__dirname, '..');
+const ORIGIN = 'https://app.test';
+const types = {'.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.mp3': 'audio/mpeg'};
+
+const results = [];
+async function step(name, fn) {
+  try { await fn(); results.push(['PASS', name]); }
+  catch (e) { results.push(['FAIL', name, e.message.split('\n')[0]]); }
+}
+
+function luminance(rgb) {
+  const [r, g, b] = rgb.match(/\d+(\.\d+)?/g).slice(0, 3).map(Number).map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; });
+  return .2126 * r + .7152 * g + .0722 * b;
+}
+const contrast = (a, b) => { const [x, y] = [luminance(a), luminance(b)].sort((p, q) => q - p); return (x + .05) / (y + .05); };
+
+(async () => {
+  const browser = await chromium.launch({...(process.env.CHROME_PATH ? {executablePath: process.env.CHROME_PATH} : {}), headless: true});
+  const context = await browser.newContext({viewport: {width: 1366, height: 900}});
+  await context.route('**/*', route => {
+    const url = new URL(route.request().url());
+    if (url.origin !== ORIGIN) return route.abort(); // no external network (fonts etc.)
+    let file = decodeURIComponent(url.pathname);
+    if (file === '/') file = '/index.html';
+    const p = path.join(root, file);
+    if (!p.startsWith(root) || !fs.existsSync(p)) return route.fulfill({status: 404, body: 'not found'});
+    route.fulfill({status: 200, contentType: types[path.extname(p)] || 'application/octet-stream', body: fs.readFileSync(p)});
+  });
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', e => errors.push(e.message));
+  page.on('console', m => { if (m.type() === 'error' && !/net::ERR_FAILED|Failed to load resource/.test(m.text())) errors.push(m.text()); });
+  page.on('dialog', d => { errors.push(`unexpected dialog: ${d.message()}`); d.dismiss(); });
+
+  const toastText = () => page.locator('#toast').textContent();
+  const openLesson = id => page.evaluate(id => openLesson(id), id);
+
+  await page.goto(`${ORIGIN}/`);
+  await page.evaluate(() => localStorage.clear());
+  await page.reload();
+  await page.locator('.lesson-card').waitFor();
+
+  await step('loads with lessons, notes and audio catalog', async () => {
+    assert(await page.evaluate(() => Array.isArray(window.LESSONS) && !!window.LINE_NOTES && !!window.LESSON_AUDIO));
+    assert.equal(await page.locator('.dialogue-line').count(), 3);
+  });
+
+  await step('dark mode is the default (dark background, light text, readable contrast)', async () => {
+    const s = await page.evaluate(() => { const b = getComputedStyle(document.body); return {bg: b.backgroundColor, fg: b.color, scheme: getComputedStyle(document.documentElement).colorScheme}; });
+    assert(luminance(s.bg) < .05, `body background too light: ${s.bg}`);
+    assert(contrast(s.bg, s.fg) >= 7, `body text contrast ${contrast(s.bg, s.fg).toFixed(2)}`);
+    assert.match(s.scheme, /dark/);
+    const card = await page.locator('.lesson-card').evaluate(e => getComputedStyle(e).backgroundColor);
+    assert(luminance(card) < .05, `lesson card too light: ${card}`);
+  });
+
+  await step('each line has a closed "문법·표현 자세히" panel that opens with content', async () => {
+    const notes = page.locator('.dialogue-line .line-notes');
+    assert.equal(await notes.count(), 3);
+    assert.equal(await notes.first().evaluate(d => d.open), false);
+    await notes.first().locator('summary').click();
+    assert.equal(await notes.first().evaluate(d => d.open), true);
+    assert(await notes.first().locator('.note-point').isVisible());
+    assert((await notes.first().locator('.note-block').count()) >= 2);
+  });
+
+  await step('notes text is readable on dark background', async () => {
+    const pairs = await page.locator('.line-notes').first().evaluate(d => {
+      const bg = el => { while (el) { const c = getComputedStyle(el).backgroundColor; if (!/rgba\(0, 0, 0, 0\)|transparent/.test(c)) return c; el = el.parentElement; } return 'rgb(255,255,255)'; };
+      return [...d.querySelectorAll('.note-point, .note-pairs li span, .note-pairs li em, .note-block h4')].map(e => [getComputedStyle(e).color, bg(e), e.className || e.tagName]);
+    });
+    for (const [fg, bg, what] of pairs) assert(contrast(fg, bg) >= 4.5, `${what}: contrast ${contrast(fg, bg).toFixed(2)} (${fg} on ${bg})`);
+  });
+
+  await step('translation toggle shows and hides Korean', async () => {
+    const tr = page.locator('.dialogue-line .translation').first();
+    const before = await tr.isVisible();
+    await page.locator('#translation').click();
+    assert.equal(await tr.isVisible(), !before);
+    await page.locator('#translation').click();
+    assert.equal(await tr.isVisible(), before);
+  });
+
+  await step('read step: cannot continue before quiz; wrong then right answer', async () => {
+    await page.locator('[data-next="read"]').click();
+    assert.match(await toastText(), /질문에 답해보세요/);
+    const answer = await page.evaluate(() => current().answer);
+    const wrong = answer === 0 ? 1 : 0;
+    await page.locator(`[data-answer="${wrong}"]`).click();
+    assert(await page.locator(`[data-answer="${wrong}"]`).evaluate(b => b.classList.contains('wrong')));
+    await page.locator(`[data-answer="${answer}"]`).click();
+    assert(await page.locator(`[data-answer="${answer}"]`).evaluate(b => b.classList.contains('correct')));
+    await page.locator('[data-next="read"]').click();
+    await page.locator('#draft').waitFor();
+  });
+
+  await step('write step: requires a draft; accent keys insert; draft is saved', async () => {
+    await page.locator('[data-next="write"]').click();
+    assert.match(await toastText(), /한 문장이라도/);
+    await page.locator('#draft').fill('Hola, ');
+    await page.locator('[data-insert="¿"]').click();
+    await page.locator('#draft').press('End');
+    await page.locator('#draft').type('me das un té, por favor? <img src=x onerror="window.__xss=1">');
+    assert.match(await page.locator('#draft').inputValue(), /¿me das un té/);
+    await page.locator('[data-next="write"]').click();
+    await page.locator('#spoken').waitFor();
+  });
+
+  await step('speak step: requires confirmation, then lesson completes', async () => {
+    await page.locator('[data-next="speak"]').click();
+    assert.match(await toastText(), /체크해주세요/);
+    await page.locator('#spoken').check();
+    await page.locator('[data-next="speak"]').click();
+    await page.locator('.success-panel').waitFor();
+  });
+
+  await step('progress survives reload; draft shown escaped (no XSS)', async () => {
+    await page.reload();
+    await page.locator('.lesson-card').waitFor();
+    const steps = await page.evaluate(() => JSON.parse(localStorage.getItem(Object.keys(localStorage)[0])).steps.cafe);
+    assert.deepEqual([...steps].sort(), ['read', 'speak', 'write']);
+    await page.evaluate(() => setView('progress'));
+    assert(await page.getByText('¿me das un té', {exact: false}).first().isVisible());
+    assert.equal(await page.locator('main img[src="x"]').count(), 0);
+    assert.equal(await page.evaluate(() => window.__xss), undefined);
+  });
+
+  await step('saving a line shows it in review with its notes', async () => {
+    await openLesson('plans');
+    await page.evaluate(() => { step = 'read'; render(); });
+    await page.locator('[data-save="plans:0"]').click();
+    assert.equal(await page.locator('[data-save="plans:0"]').getAttribute('aria-pressed'), 'true');
+    await page.evaluate(() => setView('review'));
+    const card = page.locator('.note-card').filter({has: page.locator('[data-save="plans:0"]')});
+    await card.locator('.line-notes summary').click();
+    assert(await card.getByText('Nos vamos.', {exact: true}).isVisible(), 'ver/irse comparison missing');
+    await card.locator('[data-save="plans:0"]').click();
+    assert.equal(await page.locator('[data-save="plans:0"]').count(), 0);
+  });
+
+  await step('every lesson renders 3 lines with notes, no errors', async () => {
+    const ids = await page.evaluate(() => LESSONS.map(l => l.id));
+    for (const id of ids) {
+      await openLesson(id);
+      await page.evaluate(() => { step = 'read'; render(); });
+      const n = await page.locator('.dialogue-line').count();
+      assert.equal(await page.locator('.dialogue-line .line-notes').count(), n, `${id}: notes missing`);
+      for (const kind of ['write', 'speak']) { await page.evaluate(k => { step = k; render(); }, kind); }
+    }
+  });
+
+  await step('every view renders (today, courses, review, progress, settings)', async () => {
+    const views = await page.evaluate(() => Object.keys(titles));
+    for (const v of views) { await page.evaluate(v => setView(v), v); assert((await page.locator('main').innerText()).trim().length > 20, `${v} empty`); }
+  });
+
+  await step('no horizontal overflow on mobile and desktop with notes open', async () => {
+    await openLesson('repeat');
+    await page.evaluate(() => { step = 'read'; render(); document.querySelectorAll('.line-notes').forEach(d => d.open = true); });
+    for (const width of [360, 390, 768, 1366]) {
+      await page.setViewportSize({width, height: 900});
+      assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `overflow at ${width}px`);
+    }
+  });
+
+  await step('no page errors', async () => assert.deepEqual(errors, []));
+
+  await browser.close();
+  for (const [s, name, msg] of results) console.log(`${s === 'PASS' ? '✓' : '✗'} ${name}${msg ? `\n    ${msg}` : ''}`);
+  const failed = results.filter(r => r[0] === 'FAIL').length;
+  console.log(`\n${results.length - failed}/${results.length} passed`);
+  process.exit(failed ? 1 : 0);
+})().catch(e => { console.error(e); process.exit(1); });

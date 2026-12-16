@@ -51,6 +51,17 @@ HTML·CSS·JavaScript 파일을 수정한 뒤 브라우저를 새로고침하면
 
 설정을 해제하려면 컨테이너를 종료하고 `/etc/hosts`에서 해당 도메인 줄을 삭제하세요. `mkcert -uninstall`은 이 컴퓨터의 mkcert 인증기관 신뢰를 해제하므로 다른 로컬 프로젝트도 사용 중인지 확인하세요.
 
+### 테스트
+
+```sh
+node scripts/test-data.cjs   # 수업·문법 노트·음성 목록 데이터 검사 (브라우저 불필요)
+PLAYWRIGHT_MODULE=/path/to/node_modules/playwright \
+CHROME_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
+node scripts/test-app.cjs    # 학습 흐름 브라우저 테스트 (Docker·서버 불필요)
+```
+
+`test-app.cjs`는 저장소 파일을 Playwright가 직접 제공하므로 앱을 띄우지 않아도 됩니다. 실제 음성 재생은 Docker 실행 후 `scripts/verify-lesson-audio.cjs`로 확인합니다.
+
 ### 배포
 
 학습 자료는 `lessons.js`에 있습니다. 기존 학습 기록과 연결되는 장면 ID와 대화 순서는 유지하세요. GitHub Pages가 `main` 브랜치의 루트에서 배포합니다.
