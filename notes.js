@@ -4,9 +4,9 @@
 window.LINE_NOTES = {
 'cafe:0':{point:'me das = me(나에게) + das(dar “주다”의 tú 현재형). 명령형(Dame…) 대신 현재형 의문문으로 물으면 “~주실래요?”처럼 부드러운 부탁이 돼요.',
  forms:{title:'dar (주다) · 현재',rows:[['yo doy','나는 준다'],['tú das','너는 준다'],['usted / él da','당신·그는 준다'],['nosotros damos','우리는 준다'],['ustedes / ellos dan','당신들·그들은 준다']]},
- similar:[['¿Me da un café?','usted 형태. 처음 보는 직원에게 더 정중하게'],['Un café, por favor.','가장 간단하고 언제나 무난해요'],['Quisiera un café.','“~을 원합니다만”. 가장 공손한 느낌'],['Quiero un café.','“원해요”. 직설적이라 por favor를 꼭 붙이는 게 좋아요']],
- nuance:'Dame un café는 명령형이라 친구 사이엔 괜찮지만 가게에선 조금 퉁명스럽게 들릴 수 있어요. ¿Me das…? / ¿Me da…?가 안전한 선택이에요.',
- examples:[['¿Me das la sal?','소금 좀 줄래?'],['¿Me das un minuto?','잠깐만 시간 줄래?'],['¿Me da la cuenta, por favor?','계산서 주시겠어요?']]},
+ similar:[['Un café, por favor.','“커피 한 잔이요”. 가장 간단하고 언제나 무난해요'],['¿Me da un café?','usted 형태. 처음 보는 직원에게 더 정중하게'],['Quiero un café.','직설법 현재 “원해요”. 틀리진 않지만 직설적이라 por favor를 꼭 붙여요'],['Me gustaría un café.','조건법 “~하면 좋겠어요” (영어 I would like). 부드럽고 정중'],['Quisiera un café.','접속법 과거 “~을 원합니다만”. 격식 있고 아주 공손한 느낌']],
+ nuance:'왜 Quisiera가 공손할까요? quisiera는 querer의 “접속법 과거”예요(직설법 과거는 quise / quería로, “원했다”는 뜻이라 공손함이 없어요). 스페인어는 바람을 현재형 대신 조건법이나 접속법 과거로 말하면 “혹시 가능하다면”처럼 현실에서 한 발 물러난 말이 돼서, 부탁이 덜 직접적으로 들려요. 영어에서 I want 대신 I would like, 한국어에서 “주세요” 대신 “주셨으면 하는데요”라고 하는 것과 같은 원리예요. 이렇게 접속법 과거를 조건법 대신 쓰는 건 주로 querer(quisiera), poder(pudiera), deber(debiera)에서 볼 수 있어요. 공손함 순서는 대략 Dame(명령) < Quiero(직설) < ¿Me das? / ¿Me da?(현재 의문) < Me gustaría / Querría(조건법) ≤ Quisiera(접속법 과거)예요. 다만 동네 카페에서 매번 Quisiera를 쓰면 조금 격식 차린 느낌이라, 일상에선 ¿Me da…?나 Un café, por favor가 가장 흔해요.',
+ examples:[['Quisiera hacer una reservación.','예약을 하고 싶은데요. (전화·호텔에서 자주)'],['Me gustaría ver el menú.','메뉴를 보고 싶어요.'],['Quisiera saber el precio.','가격을 알고 싶은데요.'],['¿Me das un minuto?','잠깐만 시간 줄래?']]},
 'cafe:1':{point:'para + 장소: “~용으로”. para aquí(여기서 먹을 용) / para llevar(가져갈 용). llevar는 “가져가다”예요.',
  forms:{title:'llevar (가져가다) · 현재',rows:[['llevo','나는 가져간다'],['llevas','너는 가져간다'],['lleva','당신·그는 가져간다'],['llevamos','우리는 가져간다'],['llevan','당신들·그들은 가져간다']]},
  similar:[['Por supuesto.','“물론이죠”. Claro보다 살짝 격식'],['Cómo no.','“그럼요”. 중남미에서 친절하게 자주 써요'],['¿Para comer aquí?','“여기서 드세요?” 같은 질문을 풀어서']],

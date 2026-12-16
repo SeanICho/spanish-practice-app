@@ -112,7 +112,8 @@ check('audio catalog: every referenced mp3 exists and is non-empty', () => {
   assert.deepEqual(bad, []);
 });
 
-check('deploy: Dockerfile copies every script index.html loads', () => {
+check('deploy: Dockerfile and compose.yaml include every file index.html loads', () => {
+  const compose = fs.readFileSync(path.join(root, 'compose.yaml'), 'utf8');
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   const docker = fs.readFileSync(path.join(root, 'Dockerfile'), 'utf8');
   const srcs = [...html.matchAll(/<script[^>]+src="([^"?]+)/g), ...html.matchAll(/<link[^>]+href="([^"?]+\.css)/g)].map(m => m[1]);
@@ -120,6 +121,7 @@ check('deploy: Dockerfile copies every script index.html loads', () => {
     assert(fs.existsSync(path.join(root, s)), `index.html references missing ${s}`);
     const top = s.split('/')[0];
     assert(docker.includes(` ${s}`) || docker.includes(`COPY ${top}/`), `Dockerfile does not copy ${s}`);
+    assert(compose.includes(`./${s}:`) || compose.includes(`./${top}:`), `compose.yaml does not mount ${s}`);
   }
 });
 
