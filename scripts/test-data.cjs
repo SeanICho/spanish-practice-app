@@ -132,10 +132,18 @@ check('bible: unique \\w ids and required fields on ready lessons', () => {
     if (!l.ready) { assert(!l.verses, `${l.id}: not ready but has verses`); continue; }
     for (const k of ['goal', 'verses', 'words', 'grammar', 'talk', 'write']) assert(l[k], `${l.id} missing ${k}`);
     assert(l.verses.length >= 1 && l.verses.length <= 5, `${l.id}: keep 1–5 verses per sub-lesson`);
-    const g = l.grammar;
-    assert(g.title && g.point && g.recognize, `${l.id}: grammar text`);
-    pairList(g.rows, `${l.id}.grammar.rows`); pairList(g.examples, `${l.id}.grammar.examples`); pairList(l.words, `${l.id}.words`);
-    assert(Number.isInteger(g.quiz.answer) && g.quiz.answer >= 0 && g.quiz.answer < g.quiz.choices.length && g.quiz.choices.length <= 3, `${l.id}: quiz`);
+    // grammar: 본문의 중요한 문법을 모두 담는 포인트 배열. 확인 질문은 포인트마다 선택이지만 최소 하나는 있어야 함
+    assert(Array.isArray(l.grammar) && l.grammar.length >= 1, `${l.id}: grammar must be a non-empty array of points`);
+    assert(l.grammar.some(g => g.quiz), `${l.id}: at least one grammar point needs a quiz`);
+    l.grammar.forEach((g, gi) => {
+      const at = `${l.id}.grammar[${gi}]`;
+      assert(g.title && g.point && (g.note === undefined || g.note), `${at}: grammar text`);
+      pairList(g.rows, `${at}.rows`); pairList(g.examples, `${at}.examples`);
+      if (g.quiz) assert(g.quiz.q && Number.isInteger(g.quiz.answer) && g.quiz.answer >= 0 && g.quiz.answer < g.quiz.choices.length && g.quiz.choices.length <= 3 && new Set(g.quiz.choices).size === g.quiz.choices.length, `${at}: quiz`);
+      for (const [x] of [...g.rows, ...g.examples]) for (const [a, b] of [['¿', '?'], ['¡', '!']]) assert.equal(x.split(a).length, x.split(b).length, `${at}: ${a}${b} mismatch in "${x}"`);
+    });
+    assert.equal(new Set(l.grammar.map(g => g.title)).size, l.grammar.length, `${l.id}: duplicate grammar title`);
+    pairList(l.words, `${l.id}.words`);
     assert.deepEqual(l.talk.map(t => t.kind), ['일상', '일상', '신앙', '신앙'], `${l.id}: talk needs 2 일상 + 2 신앙`);
     for (const t of l.talk) {
       assert(t.situation && t.es && /[가-힣]/.test(t.ko) && t.explain?.length > 30, `${l.id}: talk "${t.es}" needs situation, Korean meaning and an explanation`);

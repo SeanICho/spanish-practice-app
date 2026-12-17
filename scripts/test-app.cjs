@@ -185,8 +185,15 @@ const contrast = (a, b) => { const [x, y] = [luminance(a), luminance(b)].sort((p
     await page.locator('[data-bnext="read"]').click();
     await page.locator('[data-bnext="grammar"]').click();
     assert.match(await toastText(), /확인 질문/);
-    const answer = await page.evaluate(() => bibleLessons[0].grammar.quiz.answer);
-    await page.locator(`[data-banswer="${answer}"]`).click();
+    const quizzes = await page.evaluate(() => bibleLessons[0].grammar.map((g, i) => g.quiz ? [i, g.quiz.answer] : null).filter(Boolean));
+    assert.equal(await page.locator('.grammar-point').count(), await page.evaluate(() => bibleLessons[0].grammar.length), 'every grammar point rendered');
+    assert(quizzes.length >= 2, 'expected several grammar quizzes');
+    // 하나만 맞히고 넘어가면 막혀야 함
+    await page.locator(`[data-banswer="${quizzes[0][0]}:${quizzes[0][1]}"]`).click();
+    await page.locator('[data-bnext="grammar"]').click();
+    assert.match(await toastText(), new RegExp(`문법 ${quizzes[1][0] + 1}`));
+    for (const [gi, a] of quizzes.slice(1)) await page.locator(`[data-banswer="${gi}:${a}"]`).click();
+    assert.match(await page.locator(`#quiz-feedback-${quizzes.at(-1)[0]}`).innerText(), /모두 확인/);
     await page.locator('[data-bnext="grammar"]').click();
     assert.equal(await page.locator('.talk-card').count(), 4);
     await page.locator('.talk-card summary').first().click();

@@ -49,7 +49,7 @@ function touchDay(){const d=todayKey();if(!state.days.includes(d))state.days.pus
 function esc(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 let toastTimer;function toast(message){const el=document.getElementById('toast');el.textContent=message;el.classList.add('visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('visible'),4000);}
 const main=document.getElementById('main');
-let view='today',step='read',quizPassed=false,bibleOpen=false,bibleStep='read',bibleQuiz=false,showGloss=true,repeat=false,voices=[],speechRun=0;
+let view='today',step='read',quizPassed=false,bibleOpen=false,bibleStep='read',bibleQuiz=new Set(),showGloss=true,repeat=false,voices=[],speechRun=0;
 let recorder=null,stream=null,recordTimer=null,recordSeconds=0,recordingUrl=null,recordingLesson=null,recordStarting=false;
 const titles={today:'오늘의 연습',journey:'상황별 수업',review:'내 표현 노트',progress:'나의 발자국',settings:'설정 및 데이터',bible:'성경 읽기'};
 function current(){return lessons.find(l=>l.id===state.lesson)||lessons[0];}
@@ -126,19 +126,19 @@ function bibleCurrent(){return bibleLessons.find(l=>l.id===state.bible.lesson)||
 function bibleDone(id){return state.bible.steps[id]||[];}
 function bibleUnitOf(l){return bible.units.find(u=>(u.lessons||[]).includes(l));}
 function bibleCredit(){return `<p class="bible-credit">스페인어 본문: ${esc(bible.credit)} 한국어는 학습용으로 직접 옮긴 번역이에요.</p>`;}
-function openBible(id){const l=bibleLessons.find(x=>x.id===id);if(!l)return;stopSpeech();stopRecording();state.bible.lesson=id;persist();bibleOpen=true;bibleQuiz=false;bibleStep=BIBLE_STEPS.find(s=>!bibleDone(id).includes(s))||'read';view='bible';location.hash='bible';render();window.scrollTo({top:0,behavior:'smooth'});}
+function openBible(id){const l=bibleLessons.find(x=>x.id===id);if(!l)return;stopSpeech();stopRecording();state.bible.lesson=id;persist();bibleOpen=true;bibleQuiz=new Set();bibleStep=BIBLE_STEPS.find(s=>!bibleDone(id).includes(s))||'read';view='bible';location.hash='bible';render();window.scrollTo({top:0,behavior:'smooth'});}
 function renderBible(){
   if(bibleOpen&&bibleLessons.length)return renderBibleLesson(bibleCurrent());
   const done=Object.keys(state.bible.completed).length,next=bibleLessons.find(l=>!state.bible.completed[l.id]);
-  const lessonCard=l=>{const doneDate=state.bible.completed[l.id];return l.ready?`<button class="course-card bible-card" data-bible-lesson="${l.id}"><span class="course-number">${l.num} ${doneDate?'· ✓ 완료':bibleDone(l.id).length?'· 진행 중':''}</span><h3>${esc(l.title)}</h3><p>${esc(l.refs)} · ${l.verses.length}절</p><span class="course-bottom"><span>${esc(l.grammar.title)}</span><span>${doneDate?'다시 읽기':'시작하기'} ↗</span></span></button>`:`<div class="course-card bible-card pending" aria-disabled="true"><span class="course-number">${l.num} · 본문 준비 중</span><h3>${esc(l.title)}</h3><p>${esc(l.refs)}</p><span class="course-bottom"><span>곧 열려요</span></span></div>`;};
-  return heading('LA PALABRA, UN POQUITO','성경으로, 매일 조금씩.','짧은 본문을 소리 내어 읽고, 문법 하나와 바로 쓸 수 있는 표현 두 개를 가져가요.')+
-  `<div class="section-banner"><strong>하루 소단원 하나 · 2~4절 · 약 15분</strong><p>읽기 → 문법 한 가지 → 회화 표현(일상·신앙) → 짧은 작문 순서로 진행해요. 완료한 소단원 ${done} / ${bibleLessons.length}개.</p>${next?`<button class="small-button" data-bible-lesson="${next.id}">${done?'이어서 하기':'첫 소단원 시작하기'} · ${next.num} ${esc(next.title)} →</button>`:''}</div>`+
+  const lessonCard=l=>{const doneDate=state.bible.completed[l.id];return l.ready?`<button class="course-card bible-card" data-bible-lesson="${l.id}"><span class="course-number">${l.num} ${doneDate?'· ✓ 완료':bibleDone(l.id).length?'· 진행 중':''}</span><h3>${esc(l.title)}</h3><p>${esc(l.refs)} · ${l.verses.length}절</p><span class="course-bottom"><span>${esc(l.grammar[0].title)}${l.grammar.length>1?` 외 ${l.grammar.length-1}개`:''}</span><span>${doneDate?'다시 읽기':'시작하기'} ↗</span></span></button>`:`<div class="course-card bible-card pending" aria-disabled="true"><span class="course-number">${l.num} · 본문 준비 중</span><h3>${esc(l.title)}</h3><p>${esc(l.refs)}</p><span class="course-bottom"><span>곧 열려요</span></span></div>`;};
+  return heading('LA PALABRA, UN POQUITO','성경으로, 매일 조금씩.','짧은 본문을 소리 내어 읽고, 본문 속 핵심 문법과 바로 쓸 수 있는 표현을 가져가요.')+
+  `<div class="section-banner"><strong>하루 소단원 하나 · 2~4절 · 약 15분</strong><p>읽기 → 핵심 문법 → 회화 표현(일상·신앙) → 짧은 작문 순서로 진행해요. 완료한 소단원 ${done} / ${bibleLessons.length}개.</p>${next?`<button class="small-button" data-bible-lesson="${next.id}">${done?'이어서 하기':'첫 소단원 시작하기'} · ${next.num} ${esc(next.title)} →</button>`:''}</div>`+
   bible.units.map(u=>`<section class="bible-unit"><div class="section-title"><h2>${u.num}단원 · ${esc(u.title)}</h2><span>${esc(u.focus)} · ${u.planned}절</span></div>${u.lessons?`<div class="course-grid">${u.lessons.map(lessonCard).join('')}</div>`:`<p class="helper">${esc(u.refs)} · 준비 중이에요.</p>`}</section>`).join('')+
   `<div class="note-card">${bibleCredit()}<p class="helper">이 앱은 저작권자의 인용 허용 범위(앱 전체 500절 이하, 성경 한 권 전체 인용 금지)를 지켜 학습에 유익한 본문만 골라 실어요. 앞뒤 문맥은 각 소단원의 ‘전체 문맥 읽기’ 링크로 이어서 읽을 수 있어요.</p></div>`;
 }
 function renderBibleLesson(l){
   const done=bibleDone(l.id),u=bibleUnitOf(l);
-  const tabs=[['read','소리 내어 읽기'],['grammar','문법 한 가지'],['talk','회화 표현'],['write','짧게 쓰기']];
+  const tabs=[['read','소리 내어 읽기'],['grammar','핵심 문법'],['talk','회화 표현'],['write','짧게 쓰기']];
   const panel={read:bibleReadPanel,grammar:bibleGrammarPanel,talk:bibleTalkPanel,write:bibleWritePanel,finish:bibleFinishPanel}[bibleStep](l);
   return heading(`${u.num}단원 · ${esc(u.title)}`,`${l.num} ${esc(l.title)}`,`${esc(l.refs)} · 오늘은 ${l.verses.length}절만 읽어요.`)+
   `<div class="dashboard-grid"><section><div class="button-row" style="margin-bottom:14px"><button class="small-button" data-bible-list>← 소단원 목록</button></div><div class="tabs" role="tablist" aria-label="성경 학습 단계">${tabs.map(([id,label],i)=>`<button role="tab" aria-selected="${bibleStep===id}" class="tab ${bibleStep===id?'active':''}" data-bstep="${id}"><span class="step-num">${done.includes(id)?'✓':`0${i+1}`}</span>${label}</button>`).join('')}</div><div class="lesson-card">${panel}</div></section>`+
@@ -163,14 +163,19 @@ function bibleReadPanel(l){
   `<div class="audio-toolbar"><div class="audio-options"><label><input type="checkbox" id="slow" ${state.slow?'checked':''}> 천천히</label><label><input type="checkbox" id="repeat" ${repeat?'checked':''}> 3번 반복</label></div><div><button class="small-button" data-bplay-all>▶ 본문 전체 듣기</button> <button class="small-button" data-stop aria-label="음성 재생 중지">■ 중지</button></div></div><p class="audio-note" id="voice-note"></p>`+
   `<div class="section-title"><h2>오늘의 단어</h2><span>눌러서 발음 듣기</span></div><div class="word-grid">${l.words.map(([es,ko],i)=>`<button class="word-chip" data-bword="${i}"><span lang="es">${esc(es)}</span><em>${esc(ko)}</em></button>`).join('')}</div>`+
   `<div class="record-zone"><button class="record-button" id="record-button" data-record aria-label="녹음 시작">●</button><div class="record-status" id="record-status">본문을 읽으며 녹음하기 · 최대 60초</div><p class="audio-note">녹음은 서버로 전송되지 않아요. 새로고침하면 사라져요.</p><div id="record-player">${recordingUrl&&recordingLesson===ctx?playerMarkup():''}</div></div>`+
-  `<label class="translation-toggle" style="margin-top:18px;font-size:12px"><input type="checkbox" id="read-aloud" ${read?'checked':''}> 본문을 소리 내어 끝까지 읽어봤어요.</label>${bibleCredit()}<div class="lesson-bottom"><span class="helper">발음이 완벽하지 않아도 괜찮아요.</span><button class="primary-button" data-bnext="read">문법 한 가지 →</button></div>`;
+  `<label class="translation-toggle" style="margin-top:18px;font-size:12px"><input type="checkbox" id="read-aloud" ${read?'checked':''}> 본문을 소리 내어 끝까지 읽어봤어요.</label>${bibleCredit()}<div class="lesson-bottom"><span class="helper">발음이 완벽하지 않아도 괜찮아요.</span><button class="primary-button" data-bnext="read">핵심 문법 →</button></div>`;
 }
+// 문법 포인트 여러 개: 확인 질문이 있는 포인트를 모두 맞혀야 다음 단계로 넘어감
+const bibleQuizIdx=l=>l.grammar.flatMap((g,i)=>g.quiz?[i]:[]);
+function bibleGrammarPassed(l){return bibleDone(l.id).includes('grammar')||bibleQuizIdx(l).every(i=>bibleQuiz.has(i));}
 function bibleGrammarPanel(l){
-  const g=l.grammar,passed=bibleQuiz||bibleDone(l.id).includes('grammar'),pairs=(rows,cls='')=>`<ul class="note-pairs ${cls}">${rows.map(([es,ko])=>`<li><span lang="es">${esc(es)}</span><em>${esc(ko)}</em></li>`).join('')}</ul>`;
-  return `<div class="lesson-card-header"><div><h3>${esc(g.title)}</h3><p>오늘은 이것 하나만 기억해요.</p></div><span>✎</span></div><div class="prompt-card"><div class="eyebrow">KEY POINT</div><p>${esc(g.point)}</p></div>`+
-  `<div class="note-block"><h4>모양 익히기</h4>${pairs(g.rows,'forms')}</div><div class="note-block"><h4>이렇게도 써요</h4>${pairs(g.examples,'examples')}</div>`+
-  `<div class="insight"><span>✧</span><div><strong>본문에 나온 다른 형태 · 알아보기만 해요</strong><p>${esc(g.recognize)}</p></div></div>`+
-  `<div class="section-title"><h2>확인해 볼까요?</h2><span>틀려도 다시 고를 수 있어요</span></div><p class="helper">${esc(g.quiz.q)}</p><div class="choices">${g.quiz.choices.map((c,i)=>`<button class="choice ${passed&&i===g.quiz.answer?'correct':''}" data-banswer="${i}" lang="es">${['A','B','C'][i]}. ${esc(c)}</button>`).join('')}</div><div id="quiz-feedback" role="status">${passed?'<p class="feedback">맞아요! 이제 회화에서 써 볼까요?</p>':''}</div>`+
+  const done=bibleDone(l.id).includes('grammar'),n=l.grammar.length,pairs=(rows,cls='')=>`<ul class="note-pairs ${cls}">${rows.map(([es,ko])=>`<li><span lang="es">${esc(es)}</span><em>${esc(ko)}</em></li>`).join('')}</ul>`;
+  return `<div class="lesson-card-header"><div><h3>본문 속 핵심 문법 ${n}가지</h3><p>본문에 나온 중요한 문법을 하나씩 살펴보고, 각각 확인 질문에 답해요.</p></div><span>✎</span></div>`+
+  `<ol class="grammar-toc">${l.grammar.map((g,i)=>`<li><a href="#grammar-${i}">${esc(g.title)}</a></li>`).join('')}</ol>`+
+  l.grammar.map((g,i)=>{const passed=done||bibleQuiz.has(i);return `<section class="grammar-point" id="grammar-${i}"><div class="prompt-card"><div class="eyebrow">문법 ${i+1} / ${n}</div><h3>${esc(g.title)}</h3><p>${esc(g.point)}</p></div>`+
+    `<div class="note-block"><h4>모양 익히기</h4>${pairs(g.rows,'forms')}</div><div class="note-block"><h4>이렇게도 써요</h4>${pairs(g.examples,'examples')}</div>`+
+    (g.note?`<div class="insight"><span>✧</span><div><strong>함께 알아 두기</strong><p>${esc(g.note)}</p></div></div>`:'')+
+    (g.quiz?`<p class="helper"><strong>확인</strong> · ${esc(g.quiz.q)}</p><div class="choices">${g.quiz.choices.map((c,j)=>`<button class="choice ${passed&&j===g.quiz.answer?'correct':''}" data-banswer="${i}:${j}" lang="es">${['A','B','C'][j]}. ${esc(c)}</button>`).join('')}</div><div class="quiz-feedback" id="quiz-feedback-${i}" role="status">${passed?'<p class="feedback">맞아요!</p>':''}</div>`:'')+`</section>`;}).join('')+
   `<div class="lesson-bottom"><span class="helper">외우기보다 눈에 익히는 게 목표예요.</span><button class="primary-button" data-bnext="grammar">회화 표현 →</button></div>`;
 }
 function bibleTalkPanel(l){
@@ -197,7 +202,7 @@ function bibleFinishPanel(l){const next=bibleLessons.find(x=>!state.bible.comple
 function markBibleStep(which){
   const l=bibleCurrent(),done=bibleDone(l.id);
   if(which==='read'&&!document.getElementById('read-aloud')?.checked){toast('본문을 소리 내어 읽어본 뒤 체크해주세요.');return;}
-  if(which==='grammar'&&!bibleQuiz&&!done.includes('grammar')){toast('확인 질문에 답해보세요. 틀려도 다시 고를 수 있어요.');return;}
+  if(which==='grammar'&&!bibleGrammarPassed(l)){const left=bibleQuizIdx(l).find(i=>!bibleQuiz.has(i));toast(`문법 ${left+1}의 확인 질문에 답해보세요. 틀려도 다시 고를 수 있어요.`);document.getElementById(`grammar-${left}`)?.scrollIntoView({behavior:'smooth'});return;}
   if(which==='write'&&!(state.bible.drafts[l.id]||'').trim()){toast('한 문장이라도 직접 써보세요. 예시를 참고해도 괜찮아요.');document.getElementById('bdraft')?.focus();return;}
   stopSpeech();stopRecording();
   state.bible.steps[l.id]=[...new Set([...done,which])];touchDay();
@@ -220,7 +225,7 @@ function handleBibleClick(b){
   if(d.btalk!==undefined){const [i,sub]=d.btalk.split(':'),t=l.talk[Number(i)];if(!t)return true;const text=!sub?t.es:sub==='r'?t.reply[0]:t.more[Number(sub.slice(1))]?.[0];if(text)speak(text);return true;}
   if(b.hasAttribute('data-bsample')){speak(l.write.sample);return true;}
   if(b.hasAttribute('data-bread-draft')){const t=state.bible.drafts[l.id]?.trim();t?speak(t,true):toast('먼저 문장을 써보세요.');return true;}
-  if(d.banswer!==undefined){const ok=Number(d.banswer)===l.grammar.quiz.answer;b.classList.add(ok?'correct':'wrong');document.getElementById('quiz-feedback').innerHTML=`<p class="feedback">${ok?'맞아요! 이제 회화에서 써 볼까요?':'다시 골라보세요. 위의 ‘모양 익히기’를 참고해도 괜찮아요.'}</p>`;if(ok)bibleQuiz=true;return true;}
+  if(d.banswer!==undefined){const [gi,ci]=d.banswer.split(':').map(Number),q=l.grammar[gi]?.quiz;if(!q)return true;const ok=ci===q.answer;b.classList.add(ok?'correct':'wrong');if(ok)bibleQuiz.add(gi);const left=bibleQuizIdx(l).filter(i=>!bibleQuiz.has(i)).length;document.getElementById(`quiz-feedback-${gi}`).innerHTML=`<p class="feedback">${!ok?'다시 골라보세요. 위의 ‘모양 익히기’를 참고해도 괜찮아요.':left?`맞아요! 남은 확인 질문 ${left}개.`:'맞아요! 모두 확인했어요. 이제 회화에서 써 볼까요?'}</p>`;return true;}
   if(d.bnext){markBibleStep(d.bnext);return true;}
   return false;
 }

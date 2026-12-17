@@ -91,7 +91,7 @@ app.js      → 위 세 전역을 읽고 앱 시작
 | 변수 | 의미 |
 |---|---|
 | `view` | 현재 화면: `today` `journey` `review` `progress` `settings` `bible` |
-| `bibleOpen`, `bibleStep`, `bibleQuiz` | 성경 화면: 소단원을 열었는지(목록/학습), 현재 탭(`read` `grammar` `talk` `write` `finish`), 확인 질문 정답 여부 |
+| `bibleOpen`, `bibleStep`, `bibleQuiz` | 성경 화면: 소단원을 열었는지(목록/학습), 현재 탭(`read` `grammar` `talk` `write` `finish`), 정답을 맞힌 문법 포인트 index의 `Set`(버튼은 `data-banswer="포인트:보기"`) |
 | `step` | 오늘의 연습 탭: `read` `write` `speak` `finish` |
 | `quizPassed` | 현재 수업의 이해 확인 질문 정답 여부 |
 | `repeat` | 3번 반복 재생(저장하지 않음) |
@@ -252,7 +252,8 @@ render()    → 사이드바 활성 표시·카운트 갱신 → #main.innerHTML
                      gloss: [['en','~을'], ['Confía','신뢰하라','confiar','명령형 · tú(너)에게'], …] }],   // 1–5절
           // gloss: 본문의 모든 단어 뜻. 4칸이면 동사 [쓰인 형태, 뜻, 원형, 형태 설명] → 화면에 원형과 현재형 변화표가 항상 표시됨
           words: [['confiar en','~을 믿다'], …],
-          grammar: { title, point, rows:[[es,ko]], examples:[[es,ko]], recognize, quiz:{ q, choices:[…최대 3], answer } },
+          grammar: [   // 본문에 나온 중요한 문법을 모두 포인트로 담음(하나로 제한하지 않음). 첫 포인트가 목록 카드에 표시됨
+            { title, point, rows:[[es,ko]], examples:[[es,ko]], note?:'함께 알아 두기', quiz?:{ q, choices:[…최대 3], answer } }, … ],
           talk: [   // 정확히 일상 2개 + 신앙 2개 (이 순서)
             { kind:'일상', situation, es, ko,
               parts: [['Confío en ti','나는 너를 믿어'], …],   // es 문장을 덩어리로 끊은 뜻풀이(각 덩어리는 es에 그대로 있어야 함)
@@ -266,7 +267,7 @@ render()    → 사이드바 활성 표시·카운트 갱신 → #main.innerHTML
 }
 ```
 
-- 화면 흐름: 목록 → 소단원(소리 내어 읽기 → 문법 한 가지 → 회화 표현 → 짧게 쓰기 → 완료). `app.js`의 `renderBible`, `markBibleStep`, `handleBibleClick` 참고.
+- 화면 흐름: 목록 → 소단원(소리 내어 읽기 → 핵심 문법(포인트 여러 개, 확인 질문을 모두 맞혀야 다음 단계) → 회화 표현 → 짧게 쓰기 → 완료). `app.js`의 `renderBible`, `markBibleStep`, `handleBibleClick` 참고.
 - **저작권:** NTV는 Tyndale의 무단 인용 허용 범위 안에서만 씁니다. 조건은 앱 전체 500절 이하, 성경 한 권 전체 인용 금지, 원문 그대로, 출처 표시입니다. `test-data.cjs`가 절 수 합계·중복·계획 합계·책 전체 인용 여부를 검사합니다. 새 책을 쓰면 테스트의 `BOOK_VERSES`에 그 책의 전체 절 수를 추가하세요.
 - 본문은 기억으로 쓰지 말고 NTV 원문에서 그대로 옮기세요(각주 표시 `[a]`와 소제목은 뺍니다). 한국어는 기존 번역(개역개정 등)을 옮기지 말고 직접 번역합니다. 예문도 다른 NTV 구절을 쓰면 500절에 포함되므로 직접 씁니다.
 - 음성: `generate-lesson-audio.py`가 준비된 소단원의 절·단어 풀이·단어·회화(다른 표현·대답 포함)·작문 예시를 함께 생성합니다.

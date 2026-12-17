@@ -48,3 +48,5 @@
 .talk-es{font-size:14px;font-weight:600;color:var(--ink)}
 .talk-main .talk-es{font-size:18px}
 .gloss-word.static{cursor:default}
+.grammar-toc{margin:0 0 6px;padding:12px 14px 12px 32px;border:1px solid var(--line);border-radius:10px;background:var(--light);font-size:12px;display:grid;gap:3px}.grammar-toc a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.grammar-point{padding-bottom:18px;border-bottom:1px solid var(--line);scroll-margin-top:16px}.grammar-point:last-of-type{border-bottom:0}.grammar-point .prompt-card h3{margin:2px 0 6px}.grammar-point .choices{margin:10px 0 0}.grammar-point>.helper{margin-top:16px;font-size:12px;color:var(--ink)}
