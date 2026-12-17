@@ -162,6 +162,63 @@ const contrast = (a, b) => { const [x, y] = [luminance(a), luminance(b)].sort((p
     for (const v of views) { await page.evaluate(v => setView(v), v); assert((await page.locator('main').innerText()).trim().length > 20, `${v} empty`); }
   });
 
+  await step('bible: list shows ready and pending sub-lessons with NTV credit', async () => {
+    await page.setViewportSize({width: 1366, height: 900});
+    await page.evaluate(() => setView('bible'));
+    assert.equal(await page.locator('.bible-card[data-bible-lesson]').count(), await page.evaluate(() => bibleLessons.length));
+    assert(await page.locator('.bible-card.pending').count() > 0, 'pending cards missing');
+    assert.match(await page.locator('main').innerText(), /Tyndale House Foundation/);
+  });
+
+  await step('bible: read → grammar → talk → write completes and survives reload', async () => {
+    const id = await page.evaluate(() => bibleLessons[0].id);
+    await page.locator(`.bible-card[data-bible-lesson="${id}"]`).click();
+    assert.equal(await page.locator('.verse-line').count(), await page.evaluate(() => bibleLessons[0].verses.length));
+    assert.match(await page.locator('.verse-line .speaker-name').first().innerText(), /\(NTV\)/);
+    assert(await page.locator('.verse-line .gloss-verb .conj span.hit').count() > 0, 'verb table with highlighted form not shown');
+    await page.locator('#gloss-toggle').uncheck();
+    assert.equal(await page.locator('.gloss:not(.hidden)').count(), 0, 'gloss toggle did not hide');
+    await page.locator('#gloss-toggle').check();
+    await page.locator('[data-bnext="read"]').click();
+    assert.match(await toastText(), /소리 내어/);
+    await page.locator('#read-aloud').check();
+    await page.locator('[data-bnext="read"]').click();
+    await page.locator('[data-bnext="grammar"]').click();
+    assert.match(await toastText(), /확인 질문/);
+    const answer = await page.evaluate(() => bibleLessons[0].grammar.quiz.answer);
+    await page.locator(`[data-banswer="${answer}"]`).click();
+    await page.locator('[data-bnext="grammar"]').click();
+    assert.equal(await page.locator('.talk-card').count(), 4);
+    await page.locator('.talk-card summary').first().click();
+    assert(await page.locator('.talk-card').first().locator('.talk-list li').count() >= 4, 'alternatives/reply missing');
+    await page.locator('[data-bnext="talk"]').click();
+    await page.locator('[data-bnext="write"]').click();
+    assert.match(await toastText(), /한 문장/);
+    await page.locator('[data-insert="¡"]').click();
+    await page.locator('#bdraft').type('Confío en <b>mi</b> mamá!');
+    await page.locator('[data-bnext="write"]').click();
+    assert.equal(await page.locator('.success-panel').count(), 1);
+    await page.reload();
+    const saved = await page.evaluate(id => ({done: state.bible.completed[id], draft: state.bible.drafts[id]}), id);
+    assert(saved.done, 'completion not saved'); assert.equal(saved.draft, '¡Confío en <b>mi</b> mamá!');
+    await page.evaluate(id => { openBible(id); bibleStep = 'write'; render(); }, id);
+    assert.equal(await page.locator('main b').count(), 0, 'draft rendered as HTML');
+  });
+
+  await step('bible: every ready sub-lesson and tab renders', async () => {
+    const ids = await page.evaluate(() => bibleLessons.map(l => l.id));
+    for (const id of ids) for (const t of ['read', 'grammar', 'talk', 'write']) {
+      await page.evaluate(([id, t]) => { openBible(id); bibleStep = t; render(); }, [id, t]);
+      assert((await page.locator('.lesson-card').innerText()).trim().length > 40, `${id} ${t} empty`);
+    }
+    for (const width of [360, 390, 768]) {
+      await page.setViewportSize({width, height: 900});
+      await page.evaluate(id => { openBible(id); bibleStep = 'read'; render(); }, ids[0]);
+      assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `bible overflow at ${width}px`);
+    }
+    await page.setViewportSize({width: 1366, height: 900});
+  });
+
   await step('no horizontal overflow on mobile and desktop with notes open', async () => {
     await openLesson('repeat');
     await page.evaluate(() => { step = 'read'; render(); document.querySelectorAll('.line-notes').forEach(d => d.open = true); });

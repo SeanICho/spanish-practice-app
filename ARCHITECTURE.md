@@ -6,7 +6,7 @@
 
 ## 1. 한눈에 보기
 
-- **빌드 없는 정적 웹앱**입니다. 프레임워크, 번들러, npm 의존성, 백엔드가 없습니다. HTML 1개, CSS 1개, 일반 `<script>` 4개로 구성됩니다.
+- **빌드 없는 정적 웹앱**입니다. 프레임워크, 번들러, npm 의존성, 백엔드가 없습니다. HTML 1개, CSS 1개, 일반 `<script>` 5개로 구성됩니다.
 - **데이터는 전역 변수**로 전달됩니다. 각 데이터 파일이 `window.XXX = {...}`를 정의하고 `app.js`가 이를 읽습니다. `import`/`export`는 사용하지 않습니다.
 - **렌더링은 문자열 템플릿 + `innerHTML`** 방식입니다. 상태가 바뀌면 `render()`가 `#main` 전체를 다시 그립니다.
 - **이벤트는 `document`에 위임**합니다. 버튼마다 리스너를 붙이지 않고 `data-*` 속성으로 동작을 구분합니다.
@@ -22,6 +22,7 @@
 | [app.js](app.js) | 앱 로직 전체: 상태, 저장, 렌더링, 이벤트, 오디오, 녹음, 백업 | 거의 모든 기능 |
 | [lessons.js](lessons.js) | `window.LESSONS` — 수업(장면) 26개 | 수업 추가·수정 |
 | [notes.js](notes.js) | `window.LINE_NOTES` — 대화 문장별 문법·표현 노트 | 문장 추가 시 반드시 함께 |
+| [bible.js](bible.js) | `window.BIBLE` — 성경 읽기 과정(NTV 본문, 단원·소단원) | 소단원 추가, 본문 입력 (4.5 참고) |
 | [styles.css](styles.css) | 전체 스타일(다크 모드 전용, CSS 변수 사용) | UI 변경 |
 | [audio/catalog.js](audio/catalog.js) | `window.LESSON_AUDIO` — 문장 텍스트 → 목소리별 MP3 경로. **자동 생성 파일이므로 직접 편집하지 않습니다.** | 음성 재생성 시 스크립트가 덮어씀 |
 | `audio/lessons/*.mp3` | 수업 음성(`{voice}-{sha256 앞 16자}.mp3`), 목소리 3개 × 문장 | 자동 생성 |
@@ -44,6 +45,7 @@
 ```
 lessons.js  → window.LESSONS
 notes.js    → window.LINE_NOTES
+bible.js    → window.BIBLE
 audio/catalog.js → window.LESSON_AUDIO
 app.js      → 위 세 전역을 읽고 앱 시작
 ```
@@ -71,7 +73,13 @@ app.js      → 위 세 전역을 읽고 앱 시작
   voice: '',                 // 작문용 기기 음성 voiceURI ('' = es-MX 자동)
   audioVoice: 'ef_dora',     // 수업 Kokoro 목소리
   slow: false,               // 천천히(재생 속도 0.8)
-  translation: true          // 한국어 해석 표시
+  translation: true,         // 한국어 해석 표시
+  bible: {                   // 성경 읽기 진도
+    lesson: 'b1_5',          // 마지막으로 연 소단원 id
+    steps: { [id]: ['read'|'grammar'|'talk'|'write', ...] },
+    completed: { [id]: 'YYYY-MM-DD' },
+    drafts: { [id]: string } // 최대 5000자
+  }
 }
 ```
 
@@ -82,7 +90,8 @@ app.js      → 위 세 전역을 읽고 앱 시작
 
 | 변수 | 의미 |
 |---|---|
-| `view` | 현재 화면: `today` `journey` `review` `progress` `settings` |
+| `view` | 현재 화면: `today` `journey` `review` `progress` `settings` `bible` |
+| `bibleOpen`, `bibleStep`, `bibleQuiz` | 성경 화면: 소단원을 열었는지(목록/학습), 현재 탭(`read` `grammar` `talk` `write` `finish`), 확인 질문 정답 여부 |
 | `step` | 오늘의 연습 탭: `read` `write` `speak` `finish` |
 | `quizPassed` | 현재 수업의 이해 확인 질문 정답 여부 |
 | `repeat` | 3번 반복 재생(저장하지 않음) |
@@ -147,6 +156,8 @@ render()    → 사이드바 활성 표시·카운트 갱신 → #main.innerHTML
 ### 3.6 녹음
 
 `toggleRecording()`이 `MediaRecorder`로 최대 60초를 녹음하고 Blob URL을 `recordingUrl`에 둡니다. 서버로 보내지 않고 백업에도 포함하지 않습니다. 마이크 권한을 받는 동안 사용자가 화면·수업을 바꾸면 결과를 버립니다. HTTPS(또는 localhost)에서만 동작하므로 로컬에서는 `https://local.es-prac.app`을 사용합니다.
+
+녹음 화면은 `recordContext()`가 정합니다. `today:{lessonId}`(오늘의 연습 말하기 탭) 또는 `bible:{id}`(성경 읽기 탭)이며, 마이크 권한을 받는 사이 이 값이 바뀌면 녹음을 버립니다. 새 화면에서 녹음을 쓰려면 여기에 조건을 추가하세요.
 
 ### 3.7 학습 흐름 규칙 (`markStep`)
 
@@ -217,7 +228,7 @@ render()    → 사이드바 활성 표시·카운트 갱신 → #main.innerHTML
   entries: { '<스페인어 문장 원문>': { phonemes:'…', files: { ef_dora:'audio/lessons/ef_dora-<hash>.mp3', … } } } }
 ```
 
-카탈로그 대상 문장: 모든 `lines[i][1]`, 모든 `sample`, 그리고 `generate-lesson-audio.py`에 하드코딩된 고정 문장 2개(`'Poco a poco, se llega lejos.'` 오늘의 문장, `'Hola, ¿qué tal? Estoy aprendiendo español.'` 목소리 테스트). 파일명 해시는 텍스트의 SHA-256 앞 16자이므로 **문장이 바뀌면 새 파일이 생기고 기존 파일은 재사용**됩니다(이전 파일은 자동 삭제되지 않음).
+카탈로그 대상 문장: 모든 `lines[i][1]`, 모든 `sample`, 준비된 성경 소단원의 절·단어·회화·작문 예시, 그리고 `generate-lesson-audio.py`에 하드코딩된 고정 문장 2개(`'Poco a poco, se llega lejos.'` 오늘의 문장, `'Hola, ¿qué tal? Estoy aprendiendo español.'` 목소리 테스트). 파일명 해시는 텍스트의 SHA-256 앞 16자이므로 **문장이 바뀌면 새 파일이 생기고 기존 파일은 재사용**됩니다(이전 파일은 자동 삭제되지 않음).
 
 ### 4.4 ID 규칙과 하위 호환
 
@@ -225,6 +236,42 @@ render()    → 사이드바 활성 표시·카운트 갱신 → #main.innerHTML
 - **기존 수업 `id`와 대화 문장 순서를 바꾸지 마세요.** 사용자의 진도·저장 표현·백업이 이 id로 연결됩니다. 수업을 지우거나 id를 바꾸면 다음 로드 때 `validateState`가 해당 기록을 조용히 버립니다.
 - 새 문장은 대화 **끝에** 추가하세요(중간에 넣으면 이후 문장 index가 밀립니다).
 - `review` 검증 정규식이 `/^\w+:\d$/`이므로 **한 수업의 대화는 최대 10문장(index 0–9)**, 수업 id는 `\w`(영문·숫자·밑줄)만 가능합니다. 하이픈 id나 11문장 이상이 필요하면 이 정규식부터 고치세요.
+
+### 4.5 성경 읽기 (`window.BIBLE`, bible.js)
+
+```js
+{
+  credit: 'La Santa Biblia, Nueva Traducción Viviente, © Tyndale House Foundation, 2010. Todos los derechos reservados.',
+  verbs: { confiar: ['믿다, 신뢰하다', ['confío','confías','confía','confiamos','confían']], … },  // 원형 → [뜻, 현재형 yo/tú/él/nosotros/ellos]
+  units: [
+    { id:'u1', num:1, title:'짧은 시와 잠언', focus:'현재형과 기본 표현', planned:32,   // planned = 계획 절 수
+      lessons: [
+        { id:'b1_1', num:'1-1', title, refs:'시편 23:1-3', link:'https://www.biblegateway.com/…', ready:false },  // 본문 준비 중
+        { id:'b1_5', num:'1-5', title, refs, link, ready:true, goal,
+          verses: [{ ref:'Proverbios 3:5', es:'NTV 원문 그대로', ko:'직접 쓴 학습용 번역',
+                     gloss: [['en','~을'], ['Confía','신뢰하라','confiar','명령형 · tú(너)에게'], …] }],   // 1–5절
+          // gloss: 본문의 모든 단어 뜻. 4칸이면 동사 [쓰인 형태, 뜻, 원형, 형태 설명] → 화면에 원형과 현재형 변화표가 항상 표시됨
+          words: [['confiar en','~을 믿다'], …],
+          grammar: { title, point, rows:[[es,ko]], examples:[[es,ko]], recognize, quiz:{ q, choices:[…최대 3], answer } },
+          talk: [   // 정확히 일상 2개 + 신앙 2개 (이 순서)
+            { kind:'일상', situation, es, ko,
+              parts: [['Confío en ti','나는 너를 믿어'], …],   // es 문장을 덩어리로 끊은 뜻풀이(각 덩어리는 es에 그대로 있어야 함)
+              explain: '문법·뉘앙스·지역 설명',
+              more: [['¡Tú puedes!','넌 할 수 있어!'], …],      // 같은 상황의 다른 표현 2개 이상(음성 있음)
+              reply: ['Gracias, …','고마워, …'] }, …],          // 상대의 대답 예시(음성 있음)
+          write: { prompt, frame, sample, sampleKo } }
+      ] },
+    { id:'u2', num:2, title, focus, planned:47, refs:'…' }   // lessons가 없으면 목록에 '준비 중'으로 표시
+  ]
+}
+```
+
+- 화면 흐름: 목록 → 소단원(소리 내어 읽기 → 문법 한 가지 → 회화 표현 → 짧게 쓰기 → 완료). `app.js`의 `renderBible`, `markBibleStep`, `handleBibleClick` 참고.
+- **저작권:** NTV는 Tyndale의 무단 인용 허용 범위 안에서만 씁니다. 조건은 앱 전체 500절 이하, 성경 한 권 전체 인용 금지, 원문 그대로, 출처 표시입니다. `test-data.cjs`가 절 수 합계·중복·계획 합계·책 전체 인용 여부를 검사합니다. 새 책을 쓰면 테스트의 `BOOK_VERSES`에 그 책의 전체 절 수를 추가하세요.
+- 본문은 기억으로 쓰지 말고 NTV 원문에서 그대로 옮기세요(각주 표시 `[a]`와 소제목은 뺍니다). 한국어는 기존 번역(개역개정 등)을 옮기지 말고 직접 번역합니다. 예문도 다른 NTV 구절을 쓰면 500절에 포함되므로 직접 씁니다.
+- 음성: `generate-lesson-audio.py`가 준비된 소단원의 절·단어 풀이·단어·회화(다른 표현·대답 포함)·작문 예시를 함께 생성합니다.
+- `test-data.cjs`는 본문의 모든 단어가 `gloss`에 들어 있는지, 동사의 원형이 `verbs`에 있는지도 검사합니다. 새 동사를 쓰면 `verbs`에 현재형 5개를 추가하세요.
+- 소단원 id도 `\w`만 씁니다. 수업 id와 겹치면 안 됩니다. 절 ☆ 저장은 아직 지원하지 않습니다(`getLine`, `validateState`의 `saved`, `renderReview`가 `lessons`만 봄).
 
 ## 5. 기능 추가 레시피
 
@@ -275,7 +322,7 @@ render()    → 사이드바 활성 표시·카운트 갱신 → #main.innerHTML
 - `compose.yaml`의 `volumes` 마운트(`./file:/usr/share/nginx/html/file:ro`)
 - `.dockerignore`의 허용 목록(`!file`) — 파일이 `*`로 전부 제외된 뒤 허용 목록만 빌드 컨텍스트에 들어갑니다.
 
-`test-data.cjs`가 `index.html`이 불러오는 파일이 세 곳에 모두 등록됐는지 검사합니다. 단, `voice-preview.html`처럼 `index.html`이 불러오지 않는 파일은 검사 대상이 아니므로 직접 확인하세요.
+`test-data.cjs`가 `index.html`이 불러오는 파일이 세 곳에 모두 등록됐는지 검사합니다. 새 파일을 마운트에 추가했다면 실행 중인 컨테이너는 새 마운트를 모르므로 `docker compose up --build -d --wait`로 다시 만들어야 합니다(새로고침만으로는 404). 단, `voice-preview.html`처럼 `index.html`이 불러오지 않는 파일은 검사 대상이 아니므로 직접 확인하세요.
 
 ### 5.8 목소리 추가
 
@@ -289,8 +336,8 @@ render()    → 사이드바 활성 표시·카운트 갱신 → #main.innerHTML
 
 | 명령 | 확인 내용 | 필요한 것 |
 |---|---|---|
-| `node scripts/test-data.cjs` | 수업 필수 필드·id 중복, 문장 형식, 퀴즈 정답 범위, ¿?/¡! 짝, 출처 https, 노트 누락·스키마, 카탈로그 누락·MP3 존재, Dockerfile/compose/.dockerignore 등록 | Node |
-| `PLAYWRIGHT_MODULE=… CHROME_PATH=… node scripts/test-app.cjs` | 다크 모드·대비, 노트 패널, 해석 토글, 읽기→쓰기→말하기 흐름, 새로고침 후 유지, XSS, 표현 저장→복습, 모든 수업·화면 렌더, 모바일 넘침, 페이지 오류 없음 | Playwright, Chrome. 서버 불필요(저장소 파일을 직접 제공, 외부 네트워크 차단) |
+| `node scripts/test-data.cjs` | 성경 NTV 절 수(≤500)·중복·책 전체 인용·출처 문구·음성, 수업 필수 필드·id 중복, 문장 형식, 퀴즈 정답 범위, ¿?/¡! 짝, 출처 https, 노트 누락·스키마, 카탈로그 누락·MP3 존재, Dockerfile/compose/.dockerignore 등록 | Node |
+| `PLAYWRIGHT_MODULE=… CHROME_PATH=… node scripts/test-app.cjs` | 성경 목록·읽기→문법→회화→쓰기 흐름·새로고침 유지·모든 소단원 렌더, 다크 모드·대비, 노트 패널, 해석 토글, 읽기→쓰기→말하기 흐름, 새로고침 후 유지, XSS, 표현 저장→복습, 모든 수업·화면 렌더, 모바일 넘침, 페이지 오류 없음 | Playwright, Chrome. 서버 불필요(저장소 파일을 직접 제공, 외부 네트워크 차단) |
 | `node scripts/verify-lesson-audio.cjs` | 실제 MP3 재생, 느리게·반복·전체 듣기, 목소리 변경 유지 | Docker 앱 실행 중(`APP_URL`로 주소 변경 가능) |
 
 새 기능을 추가하면 데이터 규칙은 `test-data.cjs`의 `check(...)`로, 사용자 흐름은 `test-app.cjs`의 `step(...)`으로 추가하세요. 둘 다 실패 시 종료 코드 1을 반환합니다.

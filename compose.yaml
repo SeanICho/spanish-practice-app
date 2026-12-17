@@ -12,6 +12,7 @@ services:
       - ./audio:/usr/share/nginx/html/audio:ro
       - ./lessons.js:/usr/share/nginx/html/lessons.js:ro
       - ./notes.js:/usr/share/nginx/html/notes.js:ro
+      - ./bible.js:/usr/share/nginx/html/bible.js:ro
       - ./docker/nginx.conf:/etc/nginx/conf.d/default.conf:ro
       - ./.certs:/etc/nginx/certs:ro
     healthcheck:

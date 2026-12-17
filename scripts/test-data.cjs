@@ -6,8 +6,9 @@ const assert = require('node:assert/strict');
 
 const root = path.join(__dirname, '..');
 global.window = {};
-for (const f of ['lessons.js', 'notes.js', 'audio/catalog.js']) require(path.join(root, f));
-const lessons = window.LESSONS, notes = window.LINE_NOTES, catalog = window.LESSON_AUDIO;
+for (const f of ['lessons.js', 'notes.js', 'bible.js', 'audio/catalog.js']) require(path.join(root, f));
+const lessons = window.LESSONS, notes = window.LINE_NOTES, catalog = window.LESSON_AUDIO, bible = window.BIBLE;
+const bibleLessons = bible.units.flatMap(u => u.lessons || []), bibleReady = bibleLessons.filter(l => l.ready);
 
 const results = [];
 function check(name, fn) {
@@ -110,6 +111,93 @@ check('audio catalog: every referenced mp3 exists and is non-empty', () => {
     if (!fs.existsSync(p) || fs.statSync(p).size < 1000) bad.push(f);
   }
   assert.deepEqual(bad, []);
+});
+
+// ── 성경 읽기 (bible.js) ──
+// Tyndale의 NTV 무단 인용 허용 범위: 앱 전체 500절 이하, 성경 한 권 전체 인용 금지, 원문 그대로 + 출처 표시.
+const NTV_LIMIT = 500;
+// 계획에 포함된 책의 전체 절 수(개신교 표준 절 구분). 새 책을 추가하면 여기에도 추가하세요.
+const BOOK_VERSES = { Salmos: 2461, Proverbios: 915, 'Eclesiastés': 222 };
+
+check('bible: credit line matches the NTV notice', () => {
+  assert.equal(bible.credit, 'La Santa Biblia, Nueva Traducción Viviente, © Tyndale House Foundation, 2010. Todos los derechos reservados.');
+});
+
+check('bible: unique \\w ids and required fields on ready lessons', () => {
+  const ids = bibleLessons.map(l => l.id);
+  assert.equal(new Set(ids).size, ids.length, 'duplicate bible lesson id');
+  assert(!ids.some(id => lessons.some(l => l.id === id)), 'bible id collides with a lesson id');
+  for (const l of bibleLessons) {
+    assert(/^\w+$/.test(l.id) && l.num && l.title && l.refs && /^https:\/\//.test(l.link), `${l.id}: id/num/title/refs/link`);
+    if (!l.ready) { assert(!l.verses, `${l.id}: not ready but has verses`); continue; }
+    for (const k of ['goal', 'verses', 'words', 'grammar', 'talk', 'write']) assert(l[k], `${l.id} missing ${k}`);
+    assert(l.verses.length >= 1 && l.verses.length <= 5, `${l.id}: keep 1–5 verses per sub-lesson`);
+    const g = l.grammar;
+    assert(g.title && g.point && g.recognize, `${l.id}: grammar text`);
+    pairList(g.rows, `${l.id}.grammar.rows`); pairList(g.examples, `${l.id}.grammar.examples`); pairList(l.words, `${l.id}.words`);
+    assert(Number.isInteger(g.quiz.answer) && g.quiz.answer >= 0 && g.quiz.answer < g.quiz.choices.length && g.quiz.choices.length <= 3, `${l.id}: quiz`);
+    assert.deepEqual(l.talk.map(t => t.kind), ['일상', '일상', '신앙', '신앙'], `${l.id}: talk needs 2 일상 + 2 신앙`);
+    for (const t of l.talk) {
+      assert(t.situation && t.es && /[가-힣]/.test(t.ko) && t.explain?.length > 30, `${l.id}: talk "${t.es}" needs situation, Korean meaning and an explanation`);
+      pairList(t.parts, `${l.id} parts`); pairList(t.more, `${l.id} more`); pairList([t.reply], `${l.id} reply`);
+      assert(t.more.length >= 2, `${l.id}: "${t.es}" needs at least 2 alternative expressions`);
+      for (const x of [t.es, ...t.more.map(m => m[0]), t.reply[0]]) for (const [a, b] of [['¿', '?'], ['¡', '!']]) assert.equal(x.split(a).length, x.split(b).length, `${l.id}: ${a}${b} mismatch in "${x}"`);
+      for (const [es] of t.parts) assert(t.es.includes(es), `${l.id}: part "${es}" not in "${t.es}"`);
+    }
+    assert(l.write.prompt && l.write.frame && l.write.sample && l.write.sampleKo, `${l.id}: write`);
+  }
+});
+
+check(`bible: NTV verses are unique, well formed and ≤ ${NTV_LIMIT} in total`, () => {
+  const verses = bibleReady.flatMap(l => l.verses);
+  const refs = verses.map(v => v.ref);
+  assert.equal(new Set(refs).size, refs.length, `duplicate verse: ${refs.filter((r, i) => refs.indexOf(r) !== i).join(', ')}`);
+  assert(refs.length <= NTV_LIMIT, `${refs.length} NTV verses exceeds ${NTV_LIMIT}`);
+  const planned = bible.units.reduce((n, u) => n + u.planned, 0);
+  assert(planned <= NTV_LIMIT, `planned ${planned} verses exceeds ${NTV_LIMIT}`);
+  for (const v of verses) {
+    assert(/^[A-ZÁÉÍÓÚ0-9][\wÁÉÍÓÚáéíóúñ ]* \d+:\d+$/.test(v.ref), `bad ref "${v.ref}"`);
+    assert(v.es.trim() === v.es && !/[\[\]#]|[가-힣]/.test(v.es), `${v.ref}: footnote marker or Korean in Spanish text`);
+    assert(/[가-힣]/.test(v.ko), `${v.ref}: Korean translation missing`);
+    for (const [a, b] of [['¿', '?'], ['¡', '!']]) assert.equal(v.es.split(a).length, v.es.split(b).length, `${v.ref}: ${a}${b} mismatch`);
+  }
+});
+
+check('bible: every word of every verse has a gloss; verbs have lemma, form and 5 present forms', () => {
+  const words = t => t.toLowerCase().match(/[a-záéíóúñü]+/g) || [];
+  for (const [lemma, entry] of Object.entries(bible.verbs)) {
+    assert(Array.isArray(entry) && /[가-힣]/.test(entry[0]) && entry[1].length === 5 && entry[1].every(f => f.trim()), `verbs.${lemma} malformed`);
+  }
+  for (const v of bibleReady.flatMap(l => l.verses)) {
+    assert(Array.isArray(v.gloss) && v.gloss.length, `${v.ref}: gloss missing`);
+    const covered = new Set();
+    for (const g of v.gloss) {
+      assert((g.length === 2 || g.length === 4) && g.every(x => typeof x === 'string' && x.trim()), `${v.ref}: malformed gloss ${JSON.stringify(g)}`);
+      const [es, ko, lemma, form] = g;
+      assert(v.es.toLowerCase().includes(es.toLowerCase()), `${v.ref}: "${es}" not in verse`);
+      assert(/[가-힣]/.test(ko), `${v.ref}: "${es}" meaning has no Korean`);
+      if (lemma) assert(bible.verbs[lemma] && /[가-힣]/.test(form), `${v.ref}: verb "${es}" needs a known lemma and Korean form label`);
+      words(es).forEach(w => covered.add(w));
+    }
+    const missing = words(v.es).filter(w => !covered.has(w));
+    assert.deepEqual(missing, [], `${v.ref}: words without a gloss`);
+  }
+});
+
+check('bible: no complete book is quoted', () => {
+  const byBook = {};
+  for (const v of bibleReady.flatMap(l => l.verses)) { const book = v.ref.replace(/ \d+:\d+$/, ''); byBook[book] = (byBook[book] || 0) + 1; }
+  for (const [book, n] of Object.entries(byBook)) {
+    assert(BOOK_VERSES[book], `add ${book} to BOOK_VERSES`);
+    assert(n < BOOK_VERSES[book], `${book}: whole book quoted`);
+  }
+});
+
+check('bible: every verse, gloss word, word, talk line and sample has audio', () => {
+  const voices = Object.keys(catalog.voices), missing = [];
+  const texts = bibleReady.flatMap(l => [...l.verses.map(v => v.es), ...l.verses.flatMap(v => (v.gloss || []).map(g => g[0])), ...l.words.map(w => w[0]), ...l.talk.flatMap(t => [t.es, ...t.more.map(m => m[0]), t.reply[0]]), l.write.sample]);
+  for (const t of texts) for (const v of voices) if (!catalog.entries[t]?.files?.[v]) missing.push(`${v}: ${t}`);
+  assert.deepEqual(missing, []);
 });
 
 check('deploy: Dockerfile, compose.yaml and .dockerignore include every file index.html loads', () => {
