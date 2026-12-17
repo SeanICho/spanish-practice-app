@@ -21,7 +21,7 @@
 
 ## 개발 및 배포
 
-별도 프런트엔드 빌드가 필요 없는 HTML, CSS, JavaScript 앱입니다. 로컬 테스트는 Docker Compose로 실행합니다.
+별도 프런트엔드 빌드가 필요 없는 HTML, CSS, JavaScript 앱입니다. 로컬 테스트는 Docker Compose로 실행합니다. 코드 구조와 기능 추가 방법은 [ARCHITECTURE.md](ARCHITECTURE.md)를 참고하세요.
 
 ### 로컬 실행
 
