@@ -166,7 +166,8 @@ const contrast = (a, b) => { const [x, y] = [luminance(a), luminance(b)].sort((p
     await page.setViewportSize({width: 1366, height: 900});
     await page.evaluate(() => setView('bible'));
     assert.equal(await page.locator('.bible-card[data-bible-lesson]').count(), await page.evaluate(() => bibleLessons.length));
-    assert(await page.locator('.bible-card.pending').count() > 0, 'pending cards missing');
+    // every sub-lesson is ready now; pending cards appear only for ready:false lessons added later
+    assert.equal(await page.locator('.bible-card.pending').count(), await page.evaluate(() => BIBLE.units.flatMap(u => u.lessons).filter(l => !l.ready).length), 'pending card count');
     assert.match(await page.locator('main').innerText(), /Tyndale House Foundation/);
   });
 

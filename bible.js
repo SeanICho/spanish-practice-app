@@ -331,7 +331,95 @@ window.BIBLE = {
     "encargarse": ["to take charge of", ["me encargo", "te encargas", "se encarga", "nos encargamos", "se encargan"]],
     "merecer": ["to deserve", ["merezco", "mereces", "merece", "merecemos", "merecen"]],
     "amontonar": ["to pile up", ["amontono", "amontonas", "amontona", "amontonamos", "amontonan"]],
-    "vencer": ["to defeat,  overcome", ["venzo", "vences", "vence", "vencemos", "vencen"]]
+    "vencer": ["to defeat,  overcome", ["venzo", "vences", "vence", "vencemos", "vencen"]],
+    "exigir": ["to demand", ["exijo", "exiges", "exige", "exigimos", "exigen"]],
+    "irritarse": ["to get irritated", ["me irrito", "te irritas", "se irrita", "nos irritamos", "se irritan"]],
+    "triunfar": ["to triumph, to win", ["triunfo", "triunfas", "triunfa", "triunfamos", "triunfan"]],
+    "darse por vencido": ["to give up", ["me doy por vencido", "te das por vencido", "se da por vencido", "nos damos por vencidos", "se dan por vencidos"]],
+    "mantenerse": ["to stay, to remain", ["me mantengo", "te mantienes", "se mantiene", "nos mantenemos", "se mantienen"]],
+    "volverse": ["to become", ["me vuelvo", "te vuelves", "se vuelve", "nos volvemos", "se vuelven"]],
+    "durar": ["to last", ["duro", "duras", "dura", "duramos", "duran"]],
+    "razonar": ["to reason, to think through", ["razono", "razonas", "razona", "razonamos", "razonan"]],
+    "resonar": ["to resound, to ring", ["resueno", "resuenas", "resuena", "resonamos", "resuenan"]],
+    "sacrificar": ["to sacrifice", ["sacrifico", "sacrificas", "sacrifica", "sacrificamos", "sacrifican"]],
+    "jactarse": ["to boast", ["me jacto", "te jactas", "se jacta", "nos jactamos", "se jactan"]],
+    "mover": ["to move", ["muevo", "mueves", "mueve", "movemos", "mueven"]],
+    "robar": ["to steal", ["robo", "robas", "roba", "robamos", "roban"]],
+    "controlar": ["to control", ["controlo", "controlas", "controla", "controlamos", "controlan"]],
+    "emplear": ["to use, to employ", ["empleo", "empleas", "emplea", "empleamos", "emplean"]],
+    "resultar": ["to turn out, to result", ["resulto", "resultas", "resulta", "resultamos", "resultan"]],
+    "entristecer": ["to make sad", ["entristezco", "entristeces", "entristece", "entristecemos", "entristecen"]],
+    "identificar": ["to identify, to mark", ["identifico", "identificas", "identifica", "identificamos", "identifican"]],
+    "garantizar": ["to guarantee", ["garantizo", "garantizas", "garantiza", "garantizamos", "garantizan"]],
+    "librarse": ["to get rid of, to be free of", ["me libro", "te libras", "se libra", "nos libramos", "se libran"]],
+    "perdonarse": ["to forgive each other, to forgive oneself", ["me perdono", "te perdonas", "se perdona", "nos perdonamos", "se perdonan"]],
+    "experimentar": ["to experience", ["experimento", "experimentas", "experimenta", "experimentamos", "experimentan"]],
+    "concentrarse": ["to focus, to concentrate", ["me concentro", "te concentras", "se concentra", "nos concentramos", "se concentran"]],
+    "aprender": ["to learn", ["aprendo", "aprendes", "aprende", "aprendemos", "aprenden"]],
+    "terminar": ["to finish, to end", ["termino", "terminas", "termina", "terminamos", "terminan"]],
+    "elegir": ["to choose", ["elijo", "eliges", "elige", "elegimos", "eligen"]],
+    "ofender": ["to offend", ["ofendo", "ofendes", "ofende", "ofendemos", "ofenden"]],
+    "unir": ["to unite, to join", ["uno", "unes", "une", "unimos", "unen"]],
+    "gobernar": ["to rule, to govern", ["gobierno", "gobiernas", "gobierna", "gobernamos", "gobiernan"]],
+    "aconsejar": ["to advise, to counsel", ["aconsejo", "aconsejas", "aconseja", "aconsejamos", "aconsejan"]],
+    "producir": ["to produce", ["produzco", "produces", "produce", "producimos", "producen"]],
+    "desear": ["to want, to wish", ["deseo", "deseas", "desea", "deseamos", "desean"]],
+    "aceptar": ["to accept", ["acepto", "aceptas", "acepta", "aceptamos", "aceptan"]],
+    "engañarse": ["to fool oneself", ["me engaño", "te engañas", "se engaña", "nos engañamos", "se engañan"]],
+    "verse": ["to see oneself, to look", ["me veo", "te ves", "se ve", "nos vemos", "se ven"]],
+    "alejarse": ["to move away, to walk away", ["me alejo", "te alejas", "se aleja", "nos alejamos", "se alejan"]],
+    "olvidarse": ["to forget", ["me olvido", "te olvidas", "se olvida", "nos olvidamos", "se olvidan"]],
+    "consistir": ["to consist (of)", ["consisto", "consistes", "consiste", "consistimos", "consisten"]],
+    "ocuparse": ["to take care of, to deal with", ["me ocupo", "te ocupas", "se ocupa", "nos ocupamos", "se ocupan"]],
+    "corromper": ["to corrupt", ["corrompo", "corrompes", "corrompe", "corrompemos", "corrompen"]],
+    "olvidar": ["to forget", ["olvido", "olvidas", "olvida", "olvidamos", "olvidan"]],
+    "amarse": ["to love each other, to love oneself", ["me amo", "te amas", "se ama", "nos amamos", "se aman"]],
+    "decretar": ["to order, to decree", ["decreto", "decretas", "decreta", "decretamos", "decretan"]],
+    "inscribirse": ["to register, to sign up", ["me inscribo", "te inscribes", "se inscribe", "nos inscribimos", "se inscriben"]],
+    "viajar": ["to travel", ["viajo", "viajas", "viaja", "viajamos", "viajan"]],
+    "envolver": ["to wrap", ["envuelvo", "envuelves", "envuelve", "envolvemos", "envuelven"]],
+    "acostar": ["to lay down, to put to bed", ["acuesto", "acuestas", "acuesta", "acostamos", "acuestan"]],
+    "rodear": ["to surround", ["rodeo", "rodeas", "rodea", "rodeamos", "rodean"]],
+    "tranquilizar": ["to calm (someone) down", ["tranquilizo", "tranquilizas", "tranquiliza", "tranquilizamos", "tranquilizan"]],
+    "reconocer": ["to recognize", ["reconozco", "reconoces", "reconoce", "reconocemos", "reconocen"]],
+    "unirse": ["to join", ["me uno", "te unes", "se une", "nos unimos", "se unen"]],
+    "complacerse": ["to be pleased, to take delight", ["me complazco", "te complaces", "se complace", "nos complacemos", "se complacen"]],
+    "glorificar": ["to glorify", ["glorifico", "glorificas", "glorifica", "glorificamos", "glorifican"]],
+    "amanecer": ["to dawn, to get light", ["amanezco", "amaneces", "amanece", "amanecemos", "amanecen"]],
+    "visitar": ["to visit", ["visito", "visitas", "visita", "visitamos", "visitan"]],
+    "producirse": ["to happen, to occur", ["me produzco", "te produces", "se produce", "nos producimos", "se producen"]],
+    "descender": ["to come down, to descend", ["desciendo", "desciendes", "desciende", "descendemos", "descienden"]],
+    "apresurarse": ["to hurry", ["me apresuro", "te apresuras", "se apresura", "nos apresuramos", "se apresuran"]],
+    "saludar": ["to greet, to say hello", ["saludo", "saludas", "saluda", "saludamos", "saludan"]],
+    "conversar": ["to talk, to chat", ["converso", "conversas", "conversa", "conversamos", "conversan"]],
+    "entregar": ["to hand over, to deliver", ["entrego", "entregas", "entrega", "entregamos", "entregan"]],
+    "crucificar": ["to crucify", ["crucifico", "crucificas", "crucifica", "crucificamos", "crucifican"]],
+    "desaparecer": ["to disappear", ["desaparezco", "desapareces", "desaparece", "desaparecemos", "desaparecen"]],
+    "averiguar": ["to find out", ["averiguo", "averiguas", "averigua", "averiguamos", "averiguan"]],
+    "costar": ["to cost; to be hard (for someone)", ["cuesto", "cuestas", "cuesta", "costamos", "cuestan"]],
+    "escribir": ["to write", ["escribo", "escribes", "escribe", "escribimos", "escriben"]],
+    "profetizar": ["to prophesy", ["profetizo", "profetizas", "profetiza", "profetizamos", "profetizan"]],
+    "acompañar": ["to go with, to accompany", ["acompaño", "acompañas", "acompaña", "acompañamos", "acompañan"]],
+    "partir": ["to break, to split; to leave", ["parto", "partes", "parte", "partimos", "parten"]],
+    "arder": ["to burn", ["ardo", "ardes", "arde", "ardemos", "arden"]],
+    "ordenar": ["to command, to order", ["ordeno", "ordenas", "ordena", "ordenamos", "ordenan"]],
+    "desanimarse": ["to get discouraged", ["me desanimo", "te desanimas", "se desanima", "nos desanimamos", "se desaniman"]],
+    "prepararse": ["to get ready", ["me preparo", "te preparas", "se prepara", "nos preparamos", "se preparan"]],
+    "continuar": ["to continue, to keep going", ["continúo", "continúas", "continúa", "continuamos", "continúan"]],
+    "casarse": ["to get married", ["me caso", "te casas", "se casa", "nos casamos", "se casan"]],
+    "despedirse": ["to say goodbye", ["me despido", "te despides", "se despide", "nos despedimos", "se despiden"]],
+    "enterrar": ["to bury", ["entierro", "entierras", "entierra", "enterramos", "entierran"]],
+    "castigar": ["to punish", ["castigo", "castigas", "castiga", "castigamos", "castigan"]],
+    "separar": ["to separate", ["separo", "separas", "separa", "separamos", "separan"]],
+    "examinar": ["to examine, to search", ["examino", "examinas", "examina", "examinamos", "examinan"]],
+    "cabalgar": ["to ride (a horse)", ["cabalgo", "cabalgas", "cabalga", "cabalgamos", "cabalgan"]],
+    "habitar": ["to live, to dwell", ["habito", "habitas", "habita", "habitamos", "habitan"]],
+    "sostener": ["to hold up, to support", ["sostengo", "sostienes", "sostiene", "sostenemos", "sostienen"]],
+    "ocultar": ["to hide", ["oculto", "ocultas", "oculta", "ocultamos", "ocultan"]],
+    "debilitarse": ["to grow weak", ["me debilito", "te debilitas", "se debilita", "nos debilitamos", "se debilitan"]],
+    "cansarse": ["to get tired", ["me canso", "te cansas", "se cansa", "nos cansamos", "se cansan"]],
+    "volar": ["to fly", ["vuelo", "vuelas", "vuela", "volamos", "vuelan"]],
+    "desmayar": ["to faint, to lose heart", ["desmayo", "desmayas", "desmaya", "desmayamos", "desmayan"]]
   },
   units: [
     {
@@ -11075,54 +11163,4774 @@ window.BIBLE = {
             sampleEn: 'If you’re tired, rest a little.'
           }
         },
-        { id: 'b6_10', num: '6-10', title: 'Without love', refs: '1 Corinthians 13:1-3', link: 'https://www.biblegateway.com/passage/?search=1+Corintios+13&version=NTV', ready: false },
-        { id: 'b6_11', num: '6-11', title: 'Love is patient', refs: '1 Corinthians 13:4-5', link: 'https://www.biblegateway.com/passage/?search=1+Corintios+13&version=NTV', ready: false },
-        { id: 'b6_12', num: '6-12', title: 'Love never fails', refs: '1 Corinthians 13:6-8', link: 'https://www.biblegateway.com/passage/?search=1+Corintios+13&version=NTV', ready: false },
-        { id: 'b6_13', num: '6-13', title: 'Faith, hope and love', refs: '1 Corinthians 13:9-13', link: 'https://www.biblegateway.com/passage/?search=1+Corintios+13&version=NTV', ready: false },
-        { id: 'b6_14', num: '6-14', title: 'Speak the truth', refs: 'Ephesians 4:25-28', link: 'https://www.biblegateway.com/passage/?search=Efesios+4&version=NTV', ready: false },
-        { id: 'b6_15', num: '6-15', title: 'Be kind to one another', refs: 'Ephesians 4:29-32', link: 'https://www.biblegateway.com/passage/?search=Efesios+4&version=NTV', ready: false },
-        { id: 'b6_16', num: '6-16', title: 'Rejoice always', refs: 'Philippians 4:4-7', link: 'https://www.biblegateway.com/passage/?search=Filipenses+4&version=NTV', ready: false },
-        { id: 'b6_17', num: '6-17', title: 'Think about these things', refs: 'Philippians 4:8-9', link: 'https://www.biblegateway.com/passage/?search=Filipenses+4&version=NTV', ready: false },
-        { id: 'b6_18', num: '6-18', title: 'I can do everything', refs: 'Philippians 4:10-13', link: 'https://www.biblegateway.com/passage/?search=Filipenses+4&version=NTV', ready: false },
-        { id: 'b6_19', num: '6-19', title: 'Clothe yourselves with love', refs: 'Colossians 3:12-14', link: 'https://www.biblegateway.com/passage/?search=Colosenses+3&version=NTV', ready: false },
-        { id: 'b6_20', num: '6-20', title: 'Let peace rule your heart', refs: 'Colossians 3:15-17', link: 'https://www.biblegateway.com/passage/?search=Colosenses+3&version=NTV', ready: false },
-        { id: 'b6_21', num: '6-21', title: 'Quick to listen', refs: 'James 1:19-21', link: 'https://www.biblegateway.com/passage/?search=Santiago+1&version=NTV', ready: false },
-        { id: 'b6_22', num: '6-22', title: 'Doers of the word', refs: 'James 1:22-24', link: 'https://www.biblegateway.com/passage/?search=Santiago+1&version=NTV', ready: false },
-        { id: 'b6_23', num: '6-23', title: 'Real faith', refs: 'James 1:25-27', link: 'https://www.biblegateway.com/passage/?search=Santiago+1&version=NTV', ready: false },
-        { id: 'b6_24', num: '6-24', title: 'God is love', refs: '1 John 4:7-9', link: 'https://www.biblegateway.com/passage/?search=1+Juan+4&version=NTV', ready: false },
-        { id: 'b6_25', num: '6-25', title: 'Love one another', refs: '1 John 4:10-12', link: 'https://www.biblegateway.com/passage/?search=1+Juan+4&version=NTV', ready: false }
+        {
+          id: 'b6_10', num: '6-10', title: 'Without love', refs: '1 Corinthians 13:1-3', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=1+Corintios+13&version=NTV',
+          goal: 'I can talk about imaginary situations with si + past subjunctive and the conditional (si pudiera…, sería…), and use no … nada.',
+          verses: [
+            { ref: '1 Corintios 13:1', es: "Si pudiera hablar todos los idiomas del mundo y de los ángeles pero no amara a los demás, yo solo sería un metal ruidoso o un címbalo que resuena.", en: 'If I could speak all the languages of the world and of the angels but didn’t love others, I would only be a noisy piece of metal or a clanging cymbal.',
+              gloss: [['Si', 'if'], ['pudiera', 'I could', 'poder', 'past subjunctive · yo (I)'], ['hablar', 'speak', 'hablar', 'infinitive'], ['todos los idiomas', 'all the languages'], ['del mundo', 'of the world'], ['y', 'and'], ['de los ángeles', 'of the angels'], ['pero', 'but'], ['no amara', 'didn’t love', 'amar', 'past subjunctive · yo (I)'], ['a los demás', 'others'], ['yo', 'I'], ['solo', 'only'], ['sería', 'would be', 'ser', 'conditional · yo (I)'], ['un metal ruidoso', 'a noisy metal'], ['o', 'or'], ['un címbalo', 'a cymbal'], ['que', 'that'], ['resuena', 'resounds', 'resonar', 'present · él (it)']],
+              explain: { es: 'Puedo hablar muy bien, pero sin amor mis palabras son solo ruido.', en: 'I can speak very well, but without love my words are only noise.',
+                words: [['hablar muy bien', 'speak very well'], ['sin amor', 'without love'], ['solo ruido', 'only noise']] } },
+            { ref: '1 Corintios 13:2', es: "Si tuviera el don de profecía y entendiera todos los planes secretos de Dios y contara con todo el conocimiento, y si tuviera una fe que me hiciera capaz de mover montañas, pero no amara a otros, yo no sería nada.", en: 'If I had the gift of prophecy and understood all of God’s secret plans and had all knowledge, and if I had a faith that made me able to move mountains, but didn’t love others, I would be nothing.',
+              gloss: [['Si', 'if'], ['tuviera', 'I had', 'tener', 'past subjunctive · yo (I)'], ['el don', 'the gift'], ['de profecía', 'of prophecy'], ['y', 'and'], ['entendiera', 'I understood', 'entender', 'past subjunctive · yo (I)'], ['todos los planes secretos', 'all the secret plans'], ['de Dios', 'of God'], ['contara con', 'I had, I counted on', 'contar', 'past subjunctive · yo (I)'], ['todo el conocimiento', 'all knowledge'], ['una fe', 'a faith'], ['que', 'that'], ['me hiciera', 'made me', 'hacer', 'past subjunctive · ella (it)'], ['capaz de', 'able to'], ['mover', 'move', 'mover', 'infinitive'], ['montañas', 'mountains'], ['pero', 'but'], ['no amara', 'didn’t love', 'amar', 'past subjunctive · yo (I)'], ['a otros', 'others'], ['yo', 'I'], ['no sería', 'would not be', 'ser', 'conditional · yo (I)'], ['nada', 'nothing']],
+              explain: { es: 'Tener mucho talento o mucha fe no es suficiente. Sin amor, no soy nada.', en: 'Having a lot of talent or a lot of faith is not enough. Without love, I am nothing.',
+                words: [['mucho talento', 'a lot of talent'], ['no es suficiente', 'is not enough'], ['no soy nada', 'I am nothing']] } },
+            { ref: '1 Corintios 13:3', es: "Si diera todo lo que tengo a los pobres y hasta sacrificara mi cuerpo, podría jactarme de eso; pero si no amara a los demás, no habría logrado nada.", en: 'If I gave everything I have to the poor and even sacrificed my body, I could boast about it; but if I didn’t love others, I would have gained nothing.',
+              gloss: [['Si', 'if'], ['diera', 'I gave', 'dar', 'past subjunctive · yo (I)'], ['todo lo que', 'everything that'], ['tengo', 'I have', 'tener', 'present · yo (I)'], ['a los pobres', 'to the poor'], ['y', 'and'], ['hasta', 'even'], ['sacrificara', 'I sacrificed', 'sacrificar', 'past subjunctive · yo (I)'], ['mi cuerpo', 'my body'], ['podría', 'I could', 'poder', 'conditional · yo (I)'], ['jactarme', 'boast', 'jactarse', 'infinitive + me'], ['de eso', 'about that'], ['pero', 'but'], ['no amara', 'didn’t love', 'amar', 'past subjunctive · yo (I)'], ['a los demás', 'others'], ['no habría logrado', 'would not have achieved', 'lograr', 'conditional perfect · yo (I)'], ['nada', 'nothing']],
+              explain: { es: 'Puedo dar todo a los pobres, pero si no lo hago con amor, no gano nada.', en: 'I can give everything to the poor, but if I don’t do it with love, I gain nothing.',
+                words: [['dar todo', 'give everything'], ['con amor', 'with love'], ['no gano nada', 'I gain nothing']] } }
+          ],
+          words: [
+            ['el idioma', 'language'],
+            ['el amor', 'love'],
+            ['el don', 'gift'],
+            ['el conocimiento', 'knowledge'],
+            ['los pobres', 'the poor'],
+            ['capaz de', 'able to']
+          ],
+          grammar: [
+            {
+              title: 'si + past subjunctive → conditional',
+              point: 'For imaginary or unlikely situations, use si + past subjunctive, then the conditional (would): Si pudiera hablar todos los idiomas… yo solo sería un metal ruidoso (If I could speak every language… I would only be noisy metal).',
+              rows: [
+                ['si pudiera', 'if I could'],
+                ['si tuviera', 'if I had'],
+                ['si diera', 'if I gave'],
+                ['sería', 'I would be']
+              ],
+              examples: [
+                ['Si tuviera tiempo, te ayudaría.', 'If I had time, I’d help you.'],
+                ['Si pudiera, viajaría a México.', 'If I could, I’d travel to Mexico.']
+              ],
+              quiz: { q: '“If I had money, I would buy a car.” Si ___ dinero, compraría un carro.', choices: ['tengo', 'tuviera', 'tendría'], answer: 1 }
+            },
+            {
+              title: 'How to form the past subjunctive',
+              point: 'Take the ellos form of the preterite, drop -ron and add -ra: amaron → amara, tuvieron → tuviera, pudieron → pudiera, dieron → diera, hicieron → hiciera. The yo and él forms are the same.',
+              rows: [
+                ['amaron → amara', 'loved'],
+                ['tuvieron → tuviera', 'had'],
+                ['pudieron → pudiera', 'could'],
+                ['dieron → diera', 'gave']
+              ],
+              examples: [
+                ['Si entendiera todo, estaría tranquilo.', 'If I understood everything, I’d be calm.'],
+                ['Si hiciera sol, iríamos a la playa.', 'If it were sunny, we would go to the beach.']
+              ],
+              quiz: { q: 'tener → tuvieron → ___', choices: ['tuviera', 'teniera', 'tendría'], answer: 0 }
+            },
+            {
+              title: 'The conditional: would',
+              point: 'Add -ía to the infinitive: hablar → hablaría. Some verbs change the stem: poder → podría, haber → habría, tener → tendría. ser → sería is regular.',
+              rows: [
+                ['sería', 'I would be'],
+                ['podría', 'I could, I would be able'],
+                ['habría', 'I would have'],
+                ['hablaría', 'I would speak']
+              ],
+              examples: [
+                ['¿Podría ayudarme?', 'Could you help me?'],
+                ['Me gustaría un café.', 'I would like a coffee.']
+              ],
+              note: 'The conditional is also the polite way to ask for things: ¿Podría…? (Could you…?), Me gustaría… (I would like…).',
+              quiz: { q: '“Could you help me?” ¿___ ayudarme?', choices: ['Podrá', 'Podría', 'Pudo'], answer: 1 }
+            },
+            {
+              title: 'no … nada: double negatives',
+              point: 'Spanish puts no before the verb and nada (nothing) after it: yo no sería nada (I would be nothing), no habría logrado nada (I would have gained nothing). This is correct Spanish, not a mistake.',
+              rows: [
+                ['no sería nada', 'I would be nothing'],
+                ['no tengo nada', 'I have nothing'],
+                ['no veo a nadie', 'I don’t see anyone'],
+                ['no voy nunca', 'I never go']
+              ],
+              examples: [
+                ['No pasa nada.', 'It’s okay. / Nothing’s wrong.'],
+                ['No quiero nada, gracias.', 'I don’t want anything, thanks.']
+              ],
+              quiz: { q: '“I don’t need anything.” No necesito ___.', choices: ['algo', 'nada', 'nadie'], answer: 1 }
+            },
+            {
+              title: 'Personal a: amar a los demás',
+              point: 'When the object of a verb is a person, put a before it: amar a los demás (love others), amar a otros. With things there is no a: amo la música.',
+              rows: [
+                ['amar a los demás', 'to love others'],
+                ['amar a otros', 'to love others'],
+                ['ayudar a los pobres', 'to help the poor'],
+                ['conocer a Dios', 'to know God']
+              ],
+              examples: [
+                ['Quiero mucho a mi familia.', 'I love my family very much.'],
+                ['Ayudamos a los demás.', 'We help others.']
+              ],
+              quiz: { q: '“I love my mother.” Amo ___ mi madre.', choices: ['a', 'en', 'con'], answer: 0 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Daydreaming with a friend about what you would do.', es: 'Si tuviera más tiempo, aprendería a tocar la guitarra.', en: 'If I had more time, I’d learn to play the guitar.', parts: [['Si tuviera más tiempo', 'if I had more time'], ['aprendería', 'I would learn'], ['a tocar la guitarra', 'to play the guitar']], explain: 'si + past subjunctive (tuviera) for something imaginary, then the conditional (aprendería).', more: [['Si pudiera, viajaría más.', 'If I could, I’d travel more.'], ['Me gustaría bailar.', 'I’d like to dance.'], ['¿Y tú qué harías?', 'And what would you do?']], reply: ['Yo dormiría más, ja ja.', 'I’d sleep more, ha ha.'] },
+            { kind: 'Everyday', situation: 'Asking for help politely in a store.', es: '¿Podría ayudarme? No encuentro nada.', en: 'Could you help me? I can’t find anything.', parts: [['¿Podría ayudarme?', 'could you help me?'], ['No encuentro nada', 'I can’t find anything']], explain: 'Podría (conditional of poder) sounds more polite than puede. No … nada is a normal double negative.', more: [['Disculpe, ¿dónde está el pan?', 'Excuse me, where is the bread?'], ['Me gustaría ver esto.', 'I’d like to see this.']], reply: ['Claro, ¿qué busca?', 'Sure, what are you looking for?'] },
+            { kind: 'Faith', situation: 'Talking about what matters most when serving at church.', es: 'Sin amor, todo lo que hago no vale nada.', en: 'Without love, everything I do is worth nothing.', parts: [['Sin amor', 'without love'], ['todo lo que hago', 'everything I do'], ['no vale nada', 'is worth nothing']], explain: 'todo lo que = everything that; no … nada = nothing (a double negative is normal in Spanish).', more: [['El amor es lo más importante.', 'Love is the most important thing.'], ['Quiero servir con amor.', 'I want to serve with love.']], reply: ['Tienes razón. Eso dice Pablo.', 'You’re right. That’s what Paul says.'] },
+            { kind: 'Faith', situation: 'Praying honestly about your heart.', es: 'Señor, si no amara a los demás, no sería nada. Enséñame a amar.', en: 'Lord, if I didn’t love others, I would be nothing. Teach me to love.', parts: [['si no amara a los demás', 'if I didn’t love others'], ['no sería nada', 'I would be nothing'], ['Enséñame a amar', 'teach me to love']], explain: 'amara is the past subjunctive of amar; enséñame = enseña + me (a tú command spoken to God).', more: [['Dame un corazón humilde.', 'Give me a humble heart.'], ['Ayúdame a ser paciente.', 'Help me to be patient.']], reply: ['Amén.', 'Amen.'] }
+          ],
+          write: {
+            prompt: 'Write an imaginary situation with si + past subjunctive and the conditional.',
+            frame: 'Si yo ___, ___.',
+            sample: 'Si tuviera más dinero, ayudaría a los pobres.',
+            sampleEn: 'If I had more money, I would help the poor.'
+          }
+        },
+        {
+          id: 'b6_11', num: '6-11', title: 'Love is patient', refs: '1 Corinthians 13:4-5', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=1+Corintios+13&version=NTV',
+          goal: 'I can describe what someone is like with ser + adjectives, use no … ni … ni (neither … nor), and say what someone demands with exigir que + subjunctive.',
+          verses: [
+            { ref: '1 Corintios 13:4', es: "El amor es paciente y bondadoso. El amor no es celoso ni fanfarrón ni orgulloso", en: 'Love is patient and kind. Love is not jealous or boastful or proud',
+              gloss: [['El amor', 'love'], ['es', 'is', 'ser', 'present · él (it)'], ['paciente', 'patient'], ['y', 'and'], ['bondadoso', 'kind'], ['no es', 'is not', 'ser', 'present · él (it)'], ['celoso', 'jealous'], ['ni', 'nor'], ['fanfarrón', 'boastful, show-off'], ['orgulloso', 'proud']],
+              explain: { es: 'El amor espera con calma y es bueno con todos. No quiere lo que tienen otros y no presume.', en: 'Love waits calmly and is good to everyone. It doesn’t want what others have, and it doesn’t show off.',
+                words: [['espera con calma', 'waits calmly'], ['es bueno con todos', 'is good to everyone'], ['no presume', 'doesn’t show off']] } },
+            { ref: '1 Corintios 13:5', es: "ni ofensivo. No exige que las cosas se hagan a su manera. No se irrita ni lleva un registro de las ofensas recibidas.", en: 'or rude. It doesn’t demand that things be done its own way. It doesn’t get irritated, and it keeps no record of the wrongs it has received.',
+              gloss: [['ni', 'nor'], ['ofensivo', 'rude, offensive'], ['No exige', 'does not demand', 'exigir', 'present · él (it)'], ['que', 'that'], ['las cosas', 'things'], ['se hagan', 'be done', 'hacer', 'present subjunctive · ellas (they), with se'], ['a su manera', 'its own way'], ['No se irrita', 'does not get irritated', 'irritarse', 'present · él (it)'], ['lleva un registro', 'keeps a record', 'llevar', 'present · él (it)'], ['de las ofensas', 'of the offenses'], ['recibidas', 'received']],
+              explain: { es: 'El amor no es grosero y no exige siempre su manera. Perdona y no cuenta las ofensas.', en: 'Love is not rude and doesn’t always demand its own way. It forgives and doesn’t count the wrongs.',
+                words: [['no es grosero', 'is not rude'], ['Perdona', 'it forgives'], ['no cuenta las ofensas', 'doesn’t count the wrongs']] } }
+          ],
+          words: [
+            ['paciente', 'patient'],
+            ['bondadoso', 'kind'],
+            ['celoso', 'jealous'],
+            ['orgulloso', 'proud'],
+            ['irritarse', 'to get irritated'],
+            ['la ofensa', 'offense, wrong']
+          ],
+          grammar: [
+            {
+              title: 'ser + adjective: what someone is like',
+              point: 'Use ser for character: El amor es paciente y bondadoso. Adjectives match the noun: bondadoso (m) / bondadosa (f) / bondadosos (plural). Adjectives ending in -e, like paciente, only add -s for plural.',
+              rows: [
+                ['es paciente', 'is patient'],
+                ['es bondadoso', 'is kind (m)'],
+                ['es bondadosa', 'is kind (f)'],
+                ['son pacientes', 'they are patient']
+              ],
+              examples: [
+                ['Mi abuela es muy paciente.', 'My grandma is very patient.'],
+                ['Mis amigos son bondadosos.', 'My friends are kind.']
+              ],
+              quiz: { q: '“My mother is kind.” Mi madre es ___.', choices: ['bondadoso', 'bondadosa', 'bondadosos'], answer: 1 }
+            },
+            {
+              title: 'no … ni … ni: neither … nor',
+              point: 'Put no before the verb and ni before each extra item: El amor no es celoso ni fanfarrón ni orgulloso ni ofensivo (Love is not jealous, nor boastful, nor proud, nor rude).',
+              rows: [
+                ['no es celoso ni orgulloso', 'is neither jealous nor proud'],
+                ['no como carne ni pescado', 'I eat neither meat nor fish'],
+                ['ni … ni …', 'neither … nor …'],
+                ['ni yo', 'me neither']
+              ],
+              examples: [
+                ['No tengo hambre ni sed.', 'I’m neither hungry nor thirsty.'],
+                ['No llama ni escribe.', 'He doesn’t call or write.']
+              ],
+              quiz: { q: '“I don’t drink coffee or tea.” No tomo café ___ té.', choices: ['o', 'ni', 'y'], answer: 1 }
+            },
+            {
+              title: 'exigir que + subjunctive',
+              point: 'When one person demands, wants or asks that something else happen, the second verb is subjunctive: No exige que las cosas se hagan a su manera (It doesn’t demand that things be done its way). hacer → haga, hagan.',
+              rows: [
+                ['exige que se hagan', 'demands that they be done'],
+                ['quiero que vengas', 'I want you to come'],
+                ['pido que me ayudes', 'I ask you to help me'],
+                ['hacer → haga', 'subjunctive (irregular)']
+              ],
+              examples: [
+                ['Mi jefe exige que lleguemos temprano.', 'My boss demands that we arrive early.'],
+                ['Quiero que estés bien.', 'I want you to be well.']
+              ],
+              quiz: { q: '“I want you to come.” Quiero que ___.', choices: ['vienes', 'vengas', 'venir'], answer: 1 }
+            },
+            {
+              title: 'Feelings with reflexive verbs: irritarse',
+              point: 'Many “get + feeling” verbs are reflexive: irritarse (get irritated), enojarse (get angry), alegrarse (be glad). The pronoun goes before the verb: No se irrita (It doesn’t get irritated).',
+              rows: [
+                ['me irrito', 'I get irritated'],
+                ['se irrita', 'he / she gets irritated'],
+                ['me enojo', 'I get angry'],
+                ['se alegra', 'he / she is glad']
+              ],
+              examples: [
+                ['No te irrites, por favor.', 'Don’t get irritated, please.'],
+                ['Me enojo cuando hay tráfico.', 'I get angry when there’s traffic.']
+              ],
+              quiz: { q: '“She gets angry fast.” Ella ___ enoja rápido.', choices: ['se', 'te', 'le'], answer: 0 }
+            },
+            {
+              title: 'se + verb: things get done',
+              point: 'se + a verb can mean something “is done” without saying who does it: que las cosas se hagan (that things be done). You see it on signs: Se habla español, Se vende.',
+              rows: [
+                ['se hagan', 'be done'],
+                ['se habla español', 'Spanish is spoken'],
+                ['se vende', 'for sale'],
+                ['se dice', 'people say, it is said']
+              ],
+              examples: [
+                ['Aquí se habla español.', 'Spanish is spoken here.'],
+                ['¿Cómo se dice “love” en español?', 'How do you say “love” in Spanish?']
+              ],
+              note: 'a su manera = (in) its own way. llevar un registro = to keep a record.',
+              quiz: { q: '“Spanish is spoken here.” Aquí ___ habla español.', choices: ['se', 'le', 'lo'], answer: 0 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Describing your teacher to a friend.', es: 'Mi maestra es paciente y bondadosa.', en: 'My teacher is patient and kind.', parts: [['Mi maestra', 'my teacher'], ['es paciente', 'is patient'], ['y bondadosa', 'and kind']], explain: 'ser + adjective. bondadosa ends in -a because maestra is feminine; paciente stays the same.', more: [['Es muy buena persona.', 'She’s a very good person.'], ['Nunca se irrita.', 'She never gets irritated.']], reply: ['¡Qué suerte tienes!', 'How lucky you are!'] },
+            { kind: 'Everyday', situation: 'Ordering food at a restaurant.', es: 'No como carne ni pescado.', en: 'I eat neither meat nor fish.', parts: [['No como carne', 'I don’t eat meat'], ['ni pescado', 'nor fish']], explain: 'no … ni = neither … nor. Put no before the verb and ni before each next item.', more: [['Soy vegetariano.', 'I’m vegetarian.'], ['¿Tiene algo sin carne?', 'Do you have something without meat?']], reply: ['Sí, tenemos ensalada y frijoles.', 'Yes, we have salad and beans.'] },
+            { kind: 'Faith', situation: 'Sharing a prayer request in a small group.', es: 'Quiero ser más paciente con mi familia.', en: 'I want to be more patient with my family.', parts: [['Quiero ser', 'I want to be'], ['más paciente', 'more patient'], ['con mi familia', 'with my family']], explain: 'querer + infinitive (ser). más + adjective = more … : más paciente.', more: [['Me irrito muy rápido.', 'I get irritated very fast.'], ['Oren por mí, por favor.', 'Pray for me, please.']], reply: ['Vamos a orar por ti.', 'We’re going to pray for you.'] },
+            { kind: 'Faith', situation: 'Making peace after an argument.', es: 'El amor no lleva un registro de las ofensas.', en: 'Love doesn’t keep a record of wrongs.', parts: [['El amor', 'love'], ['no lleva un registro', 'doesn’t keep a record'], ['de las ofensas', 'of wrongs']], explain: 'llevar un registro = to keep a record. With an idea like amor (love), Spanish uses el: el amor.', more: [['Ya te perdoné.', 'I already forgave you.'], ['Empecemos de nuevo.', 'Let’s start again.']], reply: ['Gracias por tu paciencia.', 'Thank you for your patience.'] }
+          ],
+          write: {
+            prompt: 'Describe someone you love with ser and two adjectives, then add what they are not with ni.',
+            frame: '___ es ___ y ___. No es ___ ni ___.',
+            sample: 'Mi abuelo es paciente y bondadoso. No es orgulloso ni celoso.',
+            sampleEn: 'My grandpa is patient and kind. He isn’t proud or jealous.'
+          }
+        },
+        {
+          id: 'b6_12', num: '6-12', title: 'Love never fails', refs: '1 Corinthians 13:6-8', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=1+Corintios+13&version=NTV',
+          goal: 'I can say I’m glad with alegrarse, contrast with no … sino, use nunca / siempre, and say what will happen with the future tense (durará).',
+          verses: [
+            { ref: '1 Corintios 13:6', es: "No se alegra de la injusticia sino que se alegra cuando la verdad triunfa.", en: 'It isn’t glad about injustice, but it is glad when the truth wins.',
+              gloss: [['No se alegra', 'is not glad', 'alegrarse', 'present · él (it)'], ['de la injusticia', 'about injustice'], ['sino que', 'but rather'], ['se alegra', 'is glad', 'alegrarse', 'present · él (it)'], ['cuando', 'when'], ['la verdad', 'the truth'], ['triunfa', 'wins', 'triunfar', 'present · ella (it)']],
+              explain: { es: 'El amor no está feliz cuando algo es injusto. Está feliz cuando gana la verdad.', en: 'Love isn’t happy when something is unfair. It is happy when the truth wins.',
+                words: [['está feliz', 'is happy'], ['algo es injusto', 'something is unfair'], ['gana la verdad', 'the truth wins']] } },
+            { ref: '1 Corintios 13:7', es: "El amor nunca se da por vencido, jamás pierde la fe, siempre tiene esperanzas y se mantiene firme en toda circunstancia.", en: 'Love never gives up, never loses faith, always has hope and stands firm in every situation.',
+              gloss: [['El amor', 'love'], ['nunca', 'never'], ['se da por vencido', 'gives up', 'darse por vencido', 'present · él (it)'], ['jamás', 'never'], ['pierde la fe', 'loses faith', 'perder', 'present · él (it)'], ['siempre', 'always'], ['tiene esperanzas', 'has hope', 'tener', 'present · él (it)'], ['y', 'and'], ['se mantiene firme', 'stays firm', 'mantenerse', 'present · él (it)'], ['en toda circunstancia', 'in every circumstance']],
+              explain: { es: 'El amor no se rinde. Sigue creyendo y esperando en los días buenos y malos.', en: 'Love doesn’t give up. It keeps believing and hoping on good days and bad days.',
+                words: [['no se rinde', 'doesn’t give up'], ['Sigue creyendo', 'it keeps believing'], ['días buenos y malos', 'good and bad days']] } },
+            { ref: '1 Corintios 13:8', es: "La profecía, el hablar en idiomas desconocidos, y el conocimiento especial se volverán inútiles. ¡Pero el amor durará para siempre!", en: 'Prophecy, speaking in unknown languages and special knowledge will become useless. But love will last forever!',
+              gloss: [['La profecía', 'prophecy'], ['el hablar', 'speaking', 'hablar', 'infinitive used as a noun'], ['en idiomas desconocidos', 'in unknown languages'], ['y', 'and'], ['el conocimiento especial', 'special knowledge'], ['se volverán', 'will become', 'volverse', 'future · ellos (they)'], ['inútiles', 'useless'], ['Pero', 'but'], ['el amor', 'love'], ['durará', 'will last', 'durar', 'future · él (it)'], ['para siempre', 'forever']],
+              explain: { es: 'Muchos dones van a terminar un día, pero el amor nunca va a terminar.', en: 'Many gifts are going to end one day, but love is never going to end.',
+                words: [['Muchos dones', 'many gifts'], ['van a terminar', 'are going to end'], ['nunca va a terminar', 'is never going to end']] } }
+          ],
+          words: [
+            ['la verdad', 'truth'],
+            ['la esperanza', 'hope'],
+            ['darse por vencido', 'to give up'],
+            ['firme', 'firm, steady'],
+            ['inútil', 'useless'],
+            ['para siempre', 'forever']
+          ],
+          grammar: [
+            {
+              title: 'alegrarse de / cuando: to be glad',
+              point: 'alegrarse is reflexive: me alegro (I’m glad), se alegra (he / she / it is glad). Use de before a thing or an infinitive and cuando before a sentence: se alegra cuando la verdad triunfa.',
+              rows: [
+                ['me alegro', 'I’m glad'],
+                ['se alegra de', 'is glad about'],
+                ['me alegro de verte', 'I’m glad to see you'],
+                ['se alegra cuando', 'is glad when']
+              ],
+              examples: [
+                ['¡Me alegro mucho!', 'I’m so glad!'],
+                ['Nos alegramos de tu visita.', 'We’re glad about your visit.']
+              ],
+              quiz: { q: '“I’m glad to see you.” Me ___ de verte.', choices: ['alegra', 'alegro', 'alegras'], answer: 1 }
+            },
+            {
+              title: 'no … sino (que): not … but rather',
+              point: 'After a negative, “but (instead)” is sino, not pero. Before a whole new verb, use sino que: No se alegra de la injusticia sino que se alegra cuando la verdad triunfa.',
+              rows: [
+                ['no … sino', 'not … but (rather)'],
+                ['no es rojo sino azul', 'it’s not red but blue'],
+                ['sino que + verb', 'but rather (before a verb)'],
+                ['pero', 'but (adds information)']
+              ],
+              examples: [
+                ['No soy de España sino de México.', 'I’m not from Spain but from Mexico.'],
+                ['No vino a pelear sino a ayudar.', 'He didn’t come to fight but to help.']
+              ],
+              quiz: { q: '“It’s not my car, but my brother’s.” No es mi carro ___ el de mi hermano.', choices: ['pero', 'sino', 'sin'], answer: 1 }
+            },
+            {
+              title: 'nunca, jamás, siempre',
+              point: 'nunca and jamás both mean never (jamás is stronger); siempre means always. Put them before the verb: El amor nunca se da por vencido, jamás pierde la fe, siempre tiene esperanzas.',
+              rows: [
+                ['nunca', 'never'],
+                ['jamás', 'never (stronger)'],
+                ['siempre', 'always'],
+                ['nunca jamás', 'never ever']
+              ],
+              examples: [
+                ['Nunca llego tarde.', 'I never arrive late.'],
+                ['Siempre te ayudo.', 'I always help you.']
+              ],
+              note: 'If nunca comes after the verb, you need no before it: No se da nunca por vencido.',
+              quiz: { q: '“She always prays.” Ella ___ ora.', choices: ['nunca', 'siempre', 'jamás'], answer: 1 }
+            },
+            {
+              title: 'The future tense: will',
+              point: 'Keep the whole infinitive and add -é, -ás, -á, -emos, -án: durar → durará (it will last), volverse → se volverán (they will become). The endings are the same for -ar, -er and -ir verbs.',
+              rows: [
+                ['durará', 'it will last'],
+                ['se volverán', 'they will become'],
+                ['hablaré', 'I will speak'],
+                ['viviremos', 'we will live']
+              ],
+              examples: [
+                ['Mañana lloverá.', 'It will rain tomorrow.'],
+                ['Te llamaré esta noche.', 'I’ll call you tonight.']
+              ],
+              note: 'el hablar = speaking: el + infinitive works like an English -ing noun.',
+              quiz: { q: '“Love will last forever.” El amor ___ para siempre.', choices: ['dura', 'durará', 'duraba'], answer: 1 }
+            },
+            {
+              title: 'Reflexive verbs that change meaning',
+              point: 'Adding se can change the meaning: dar (give) → darse por vencido (give up), mantener (keep) → mantenerse firme (stay firm), volver (return) → volverse (become).',
+              rows: [
+                ['dar → darse por vencido', 'give → give up'],
+                ['mantener → mantenerse', 'keep → stay'],
+                ['volver → volverse', 'return → become'],
+                ['ir → irse', 'go → leave']
+              ],
+              examples: [
+                ['¡No te des por vencido!', 'Don’t give up!'],
+                ['Se volvió muy famoso.', 'He became very famous.']
+              ],
+              quiz: { q: '“Don’t give up!” ¡No te ___ por vencido!', choices: ['das', 'des', 'da'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Running into an old friend.', es: '¡Qué gusto! Me alegro mucho de verte.', en: 'How nice! I’m really glad to see you.', parts: [['¡Qué gusto!', 'how nice!'], ['Me alegro mucho', 'I’m really glad'], ['de verte', 'to see you']], explain: 'alegrarse de + infinitive. verte = ver + te (you), attached to the end of the infinitive.', more: [['¡Cuánto tiempo!', 'Long time no see!'], ['¿Cómo has estado?', 'How have you been?']], reply: ['¡Yo también me alegro!', 'I’m glad too!'] },
+            { kind: 'Everyday', situation: 'Encouraging a friend who is studying for an exam.', es: '¡No te des por vencido! Pronto lo lograrás.', en: 'Don’t give up! You’ll get there soon.', parts: [['¡No te des por vencido!', 'don’t give up!'], ['Pronto', 'soon'], ['lo lograrás', 'you’ll achieve it']], explain: 'The negative tú command of darse is no te des. lograrás is the future of lograr.', more: [['¡Tú puedes!', 'You can do it!'], ['Sigue adelante.', 'Keep going.']], reply: ['Gracias, voy a seguir.', 'Thanks, I’ll keep going.'] },
+            { kind: 'Faith', situation: 'Comforting someone in a hard time.', es: 'El amor de Dios nunca se da por vencido contigo.', en: 'God’s love never gives up on you.', parts: [['El amor de Dios', 'God’s love'], ['nunca se da por vencido', 'never gives up'], ['contigo', 'on you, with you']], explain: 'nunca before the verb = never. contigo = with you (con + ti becomes contigo).', more: [['Siempre hay esperanza.', 'There is always hope.'], ['Dios está contigo.', 'God is with you.']], reply: ['Gracias, necesitaba oír eso.', 'Thanks, I needed to hear that.'] },
+            { kind: 'Faith', situation: 'Talking about what really lasts.', es: 'Todo pasará, pero el amor durará para siempre.', en: 'Everything will pass, but love will last forever.', parts: [['Todo pasará', 'everything will pass'], ['pero el amor', 'but love'], ['durará para siempre', 'will last forever']], explain: 'Future tense: pasar → pasará, durar → durará. para siempre = forever.', more: [['Lo más importante es amar.', 'The most important thing is to love.'], ['Eso no cambia.', 'That doesn’t change.']], reply: ['Es verdad. Amén.', 'It’s true. Amen.'] }
+          ],
+          write: {
+            prompt: 'Write one thing that will pass and one thing that will last, using the future tense.',
+            frame: '___ pasará, pero ___ durará.',
+            sample: 'El dinero pasará, pero el amor de mi familia durará.',
+            sampleEn: 'Money will pass, but my family’s love will last.'
+          }
+        },
+        {
+          id: 'b6_13', num: '6-13', title: 'Faith, hope and love', refs: '1 Corinthians 13:9-13', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=1+Corintios+13&version=NTV',
+          goal: 'I can talk about my childhood with the imperfect, tell it apart from the preterite, and use cuando + subjunctive and the future for what is still to come.',
+          verses: [
+            { ref: '1 Corintios 13:9', es: "Ahora nuestro conocimiento es parcial e incompleto, ¡y aun el don de profecía revela solo una parte de todo el panorama!", en: 'Now our knowledge is partial and incomplete, and even the gift of prophecy shows only one part of the whole picture!',
+              gloss: [['Ahora', 'now'], ['nuestro conocimiento', 'our knowledge'], ['es', 'is', 'ser', 'present · él (it)'], ['parcial', 'partial'], ['e', 'and (before i-)'], ['incompleto', 'incomplete'], ['y', 'and'], ['aun', 'even'], ['el don de profecía', 'the gift of prophecy'], ['revela', 'reveals', 'revelar', 'present · él (it)'], ['solo', 'only'], ['una parte', 'a part'], ['de todo el panorama', 'of the whole picture']],
+              explain: { es: 'Hoy no sabemos todo. Solo vemos una parte pequeña.', en: 'Today we don’t know everything. We only see a small part.',
+                words: [['no sabemos todo', 'we don’t know everything'], ['una parte pequeña', 'a small part']] } },
+            { ref: '1 Corintios 13:10', es: "Sin embargo, cuando llegue el tiempo de la perfección, esas cosas parciales se volverán inútiles.", en: 'But when the time of perfection comes, those partial things will become useless.',
+              gloss: [['Sin embargo', 'however'], ['cuando llegue', 'when … comes', 'llegar', 'present subjunctive · él (after cuando)'], ['el tiempo', 'the time'], ['de la perfección', 'of perfection'], ['esas cosas parciales', 'those partial things'], ['se volverán', 'will become', 'volverse', 'future · ellas (they)'], ['inútiles', 'useless']],
+              explain: { es: 'Un día todo va a ser completo, y lo parcial ya no va a ser necesario.', en: 'One day everything will be complete, and what is partial won’t be needed anymore.',
+                words: [['Un día', 'one day'], ['va a ser completo', 'is going to be complete'], ['ya no va a ser necesario', 'won’t be needed anymore']] } },
+            { ref: '1 Corintios 13:11', es: "Cuando yo era niño, hablaba, pensaba y razonaba como un niño; pero cuando crecí, dejé atrás las cosas de niño.", en: 'When I was a child, I talked, thought and reasoned like a child; but when I grew up, I left childish things behind.',
+              gloss: [['Cuando', 'when'], ['yo', 'I'], ['era', 'was', 'ser', 'imperfect · yo (I)'], ['niño', 'a child'], ['hablaba', 'I talked', 'hablar', 'imperfect · yo (I)'], ['pensaba', 'I thought', 'pensar', 'imperfect · yo (I)'], ['y', 'and'], ['razonaba', 'I reasoned', 'razonar', 'imperfect · yo (I)'], ['como un niño', 'like a child'], ['pero', 'but'], ['crecí', 'I grew up', 'crecer', 'preterite · yo (I)'], ['dejé atrás', 'I left behind', 'dejar', 'preterite · yo (I)'], ['las cosas de niño', 'childish things']],
+              explain: { es: 'Un niño piensa como niño. Cuando crecemos, cambiamos.', en: 'A child thinks like a child. When we grow up, we change.',
+                words: [['piensa como niño', 'thinks like a child'], ['Cuando crecemos', 'when we grow up'], ['cambiamos', 'we change']] } },
+            { ref: '1 Corintios 13:12', es: "Ahora vemos todo de manera imperfecta, como reflejos desconcertantes, pero luego veremos todo con perfecta claridad. Todo lo que ahora conozco es parcial e incompleto, pero luego conoceré todo por completo, tal como Dios ya me conoce a mí completamente.", en: 'Now we see everything imperfectly, like confusing reflections, but later we will see everything with perfect clarity. All that I know now is partial and incomplete, but later I will know everything completely, just as God already knows me completely.',
+              gloss: [['Ahora', 'now'], ['vemos', 'we see', 'ver', 'present · nosotros (we)'], ['todo', 'everything'], ['de manera imperfecta', 'imperfectly'], ['como', 'like'], ['reflejos desconcertantes', 'confusing reflections'], ['pero', 'but'], ['luego', 'later'], ['veremos', 'we will see', 'ver', 'future · nosotros (we)'], ['con perfecta claridad', 'with perfect clarity'], ['Todo lo que', 'everything that'], ['conozco', 'I know', 'conocer', 'present · yo (I)'], ['es', 'is', 'ser', 'present · él (it)'], ['parcial', 'partial'], ['e', 'and (before i-)'], ['incompleto', 'incomplete'], ['conoceré', 'I will know', 'conocer', 'future · yo (I)'], ['por completo', 'completely'], ['tal como', 'just as'], ['Dios', 'God'], ['ya', 'already'], ['me conoce', 'knows me', 'conocer', 'present · él (he)'], ['a mí', 'me (for emphasis)'], ['completamente', 'completely']],
+              explain: { es: 'Ahora entendemos poco, como en un espejo borroso. Un día vamos a ver todo claro.', en: 'Now we understand little, as in a blurry mirror. One day we are going to see everything clearly.',
+                words: [['entendemos poco', 'we understand little'], ['un espejo borroso', 'a blurry mirror'], ['ver todo claro', 'see everything clearly']] } },
+            { ref: '1 Corintios 13:13', es: "Tres cosas durarán para siempre: la fe, la esperanza y el amor; y la mayor de las tres es el amor.", en: 'Three things will last forever: faith, hope and love; and the greatest of the three is love.',
+              gloss: [['Tres cosas', 'three things'], ['durarán', 'will last', 'durar', 'future · ellas (they)'], ['para siempre', 'forever'], ['la fe', 'faith'], ['la esperanza', 'hope'], ['y', 'and'], ['el amor', 'love'], ['la mayor', 'the greatest'], ['de las tres', 'of the three'], ['es', 'is', 'ser', 'present · él (it)']],
+              explain: { es: 'La fe, la esperanza y el amor quedan para siempre. Lo más grande es el amor.', en: 'Faith, hope and love remain forever. The greatest thing is love.',
+                words: [['quedan para siempre', 'remain forever'], ['Lo más grande', 'the greatest thing']] } }
+          ],
+          words: [
+            ['parcial', 'partial'],
+            ['crecer', 'to grow (up)'],
+            ['la claridad', 'clarity'],
+            ['la fe', 'faith'],
+            ['la esperanza', 'hope'],
+            ['mayor', 'greater, the greatest; older']
+          ],
+          grammar: [
+            {
+              title: 'The imperfect: what used to happen',
+              point: 'Use the imperfect for habits and descriptions in the past. -ar verbs add -aba (hablaba, pensaba, razonaba); -er / -ir verbs add -ía (vivía). ser is irregular: era (I was).',
+              rows: [
+                ['hablaba', 'I used to talk, I was talking'],
+                ['pensaba', 'I used to think'],
+                ['era niño', 'I was a child'],
+                ['vivía', 'I used to live']
+              ],
+              examples: [
+                ['Cuando era niño, jugaba fútbol.', 'When I was a kid, I played soccer.'],
+                ['Mi abuela cantaba en la iglesia.', 'My grandma used to sing at church.']
+              ],
+              quiz: { q: '“When I was a kid, I lived in Texas.” Cuando era niño, ___ en Texas.', choices: ['vivía', 'viví', 'vivo'], answer: 0 }
+            },
+            {
+              title: 'Preterite or imperfect?',
+              point: 'The imperfect sets the scene or tells what used to happen (era niño, hablaba). The preterite tells a finished event that moves the story forward (crecí, dejé atrás).',
+              rows: [
+                ['era (imperfect)', 'I was (description)'],
+                ['hablaba (imperfect)', 'I used to talk'],
+                ['crecí (preterite)', 'I grew up (finished)'],
+                ['dejé (preterite)', 'I left (once)']
+              ],
+              examples: [
+                ['Cuando era joven, conocí a mi esposa.', 'When I was young, I met my wife.'],
+                ['Leía cuando sonó el teléfono.', 'I was reading when the phone rang.']
+              ],
+              quiz: { q: '“When I was a child, I was afraid of the dark.” Cuando ___ niño, tenía miedo de la oscuridad.', choices: ['fui', 'era', 'soy'], answer: 1 }
+            },
+            {
+              title: 'cuando + subjunctive for the future',
+              point: 'When cuando talks about something that has not happened yet, the verb is subjunctive: cuando llegue el tiempo (when the time comes). For the past, use the normal past: cuando crecí.',
+              rows: [
+                ['cuando llegue', 'when it comes'],
+                ['cuando tenga tiempo', 'when I have time'],
+                ['cuando crezcas', 'when you grow up'],
+                ['cuando crecí', 'when I grew up (past)']
+              ],
+              examples: [
+                ['Te llamo cuando llegue a casa.', 'I’ll call you when I get home.'],
+                ['Cuando seas grande, entenderás.', 'When you’re older, you’ll understand.']
+              ],
+              quiz: { q: '“I’ll call you when I arrive.” Te llamo cuando ___.', choices: ['llego', 'llegue', 'llegué'], answer: 1 }
+            },
+            {
+              title: 'Now … but later: the future',
+              point: 'Ahora … pero luego … contrasts now with later. The future adds -é, -ás, -á, -emos, -án to the infinitive: veremos (we will see), conoceré (I will know), durarán (they will last).',
+              rows: [
+                ['veremos', 'we will see'],
+                ['conoceré', 'I will know'],
+                ['durarán', 'they will last'],
+                ['seré', 'I will be']
+              ],
+              examples: [
+                ['Ahora estoy cansado, pero luego estudiaré.', 'Now I’m tired, but later I’ll study.'],
+                ['Un día lo entenderás.', 'One day you’ll understand.']
+              ],
+              note: 'me conoce a mí: a mí repeats me for emphasis (God knows ME).',
+              quiz: { q: '“We will see everything.” ___ todo.', choices: ['Vemos', 'Veremos', 'Vimos'], answer: 1 }
+            },
+            {
+              title: 'e for y, and mayor',
+              point: 'y (and) becomes e before a word that starts with an i sound: parcial e incompleto. mayor means greater or older; la mayor de las tres = the greatest of the three.',
+              rows: [
+                ['parcial e incompleto', 'partial and incomplete'],
+                ['padre e hijo', 'father and son'],
+                ['la mayor de las tres', 'the greatest of the three'],
+                ['mi hermano mayor', 'my older brother']
+              ],
+              examples: [
+                ['Ana e Isabel son hermanas.', 'Ana and Isabel are sisters.'],
+                ['Es mi hermana mayor.', 'She’s my older sister.']
+              ],
+              quiz: { q: '“Spanish and English” = español ___ inglés', choices: ['y', 'e', 'o'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Sharing childhood memories with new friends.', es: 'Cuando era niño, vivía con mis abuelos.', en: 'When I was a kid, I lived with my grandparents.', parts: [['Cuando era niño', 'when I was a kid'], ['vivía', 'I lived'], ['con mis abuelos', 'with my grandparents']], explain: 'The imperfect (era, vivía) gives background and habits in the past. A woman says: Cuando era niña.', more: [['Jugaba mucho en la calle.', 'I played a lot in the street.'], ['¿Y tú dónde creciste?', 'And where did you grow up?']], reply: ['Yo crecí en Monterrey.', 'I grew up in Monterrey.'] },
+            { kind: 'Everyday', situation: 'Making a plan that depends on your schedule.', es: 'Cuando tenga tiempo, te llamo.', en: 'When I have time, I’ll call you.', parts: [['Cuando tenga tiempo', 'when I have time'], ['te llamo', 'I’ll call you']], explain: 'cuando + subjunctive (tenga) for something that hasn’t happened yet. The present te llamo often means the near future.', more: [['Cuando llegue, te aviso.', 'When I arrive, I’ll let you know.'], ['Luego hablamos.', 'We’ll talk later.']], reply: ['Está bien, aquí estoy.', 'Okay, I’m here.'] },
+            { kind: 'Faith', situation: 'Talking honestly about faith and questions.', es: 'Ahora no entiendo todo, pero un día lo veré claro.', en: 'Now I don’t understand everything, but one day I’ll see it clearly.', parts: [['Ahora no entiendo todo', 'now I don’t understand everything'], ['pero un día', 'but one day'], ['lo veré claro', 'I’ll see it clearly']], explain: 'Ahora … pero un día … contrasts now and the future. veré is the future of ver.', more: [['Dios me conoce completamente.', 'God knows me completely.'], ['Confío en él.', 'I trust in him.']], reply: ['Yo también tengo preguntas.', 'I have questions too.'] },
+            { kind: 'Faith', situation: 'Asking a question at Bible study.', es: 'La fe, la esperanza y el amor: ¿cuál es la mayor?', en: 'Faith, hope and love: which is the greatest?', parts: [['La fe, la esperanza y el amor', 'faith, hope and love'], ['¿cuál es la mayor?', 'which is the greatest?']], explain: 'la mayor is feminine because it means la mayor cosa (the greatest thing). ¿Cuál? = which one?', more: [['La mayor es el amor.', 'The greatest is love.'], ['¿Por qué crees eso?', 'Why do you think that?']], reply: ['El amor, porque dura para siempre.', 'Love, because it lasts forever.'] }
+          ],
+          write: {
+            prompt: 'Write about your childhood with the imperfect: where you lived and what you used to do.',
+            frame: 'Cuando era niño / niña, vivía en ___ y ___.',
+            sample: 'Cuando era niño, vivía en un pueblo y jugaba fútbol.',
+            sampleEn: 'When I was a kid, I lived in a small town and played soccer.'
+          }
+        },
+        {
+          id: 'b6_14', num: '6-14', title: 'Speak the truth', refs: 'Ephesians 4:25-28', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Efesios+4&version=NTV',
+          goal: 'I can say “stop doing” with dejar de, make let’s-commands (digamos), give tú and ustedes commands, and use no permitir que + subjunctive.',
+          verses: [
+            { ref: 'Efesios 4:25', es: "Así que dejen de decir mentiras. Digamos siempre la verdad a todos porque nosotros somos miembros de un mismo cuerpo.", en: 'So stop telling lies. Let’s always tell everyone the truth, because we are members of one and the same body.',
+              gloss: [['Así que', 'so'], ['dejen de', 'stop', 'dejar', 'command · ustedes'], ['decir', 'telling', 'decir', 'infinitive'], ['mentiras', 'lies'], ['Digamos', 'let’s tell', 'decir', 'command · nosotros (let’s)'], ['siempre', 'always'], ['la verdad', 'the truth'], ['a todos', 'to everyone'], ['porque', 'because'], ['nosotros', 'we'], ['somos', 'are', 'ser', 'present · nosotros (we)'], ['miembros', 'members'], ['de un mismo cuerpo', 'of one and the same body']],
+              explain: { es: 'No mintamos. Somos una familia y tenemos que decir la verdad.', en: 'Let’s not lie. We are one family and we have to tell the truth.',
+                words: [['No mintamos', 'let’s not lie'], ['Somos una familia', 'we are one family'], ['decir la verdad', 'tell the truth']] } },
+            { ref: 'Efesios 4:26', es: "Además, «no pequen al dejar que el enojo los controle». No permitan que el sol se ponga mientras siguen enojados,", en: 'Also, “don’t sin by letting anger control you.” Don’t let the sun go down while you are still angry,',
+              gloss: [['Además', 'also'], ['no pequen', 'don’t sin', 'pecar', 'negative command · ustedes'], ['al dejar que', 'by letting', 'dejar', 'al + infinitive'], ['el enojo', 'anger'], ['los controle', 'controls you', 'controlar', 'present subjunctive · él (it)'], ['No permitan que', 'don’t let', 'permitir', 'negative command · ustedes'], ['el sol', 'the sun'], ['se ponga', 'goes down', 'ponerse', 'present subjunctive · él (it)'], ['mientras', 'while'], ['siguen enojados', 'you are still angry', 'seguir', 'present · ustedes (you all)']],
+              explain: { es: 'Está bien sentir enojo, pero no hay que guardarlo. Arregla el problema antes de dormir.', en: 'It’s okay to feel anger, but you shouldn’t hold on to it. Fix the problem before you sleep.',
+                words: [['sentir enojo', 'feel anger'], ['no hay que guardarlo', 'you shouldn’t hold on to it'], ['antes de dormir', 'before sleeping']] } },
+            { ref: 'Efesios 4:27', es: "porque el enojo da lugar al diablo.", en: 'because anger gives the devil room.',
+              gloss: [['porque', 'because'], ['el enojo', 'anger'], ['da lugar', 'gives room', 'dar', 'present · él (it)'], ['al diablo', 'to the devil']],
+              explain: { es: 'El enojo que guardamos le abre la puerta al mal.', en: 'The anger we hold on to opens the door to evil.',
+                words: [['El enojo que guardamos', 'the anger we hold on to'], ['le abre la puerta', 'opens the door to it'], ['al mal', 'to evil']] } },
+            { ref: 'Efesios 4:28', es: "Si eres ladrón, deja de robar. En cambio, usa tus manos en un buen trabajo digno y luego comparte generosamente con los que tienen necesidad.", en: 'If you are a thief, stop stealing. Instead, use your hands for good, honest work, and then share generously with those in need.',
+              gloss: [['Si', 'if'], ['eres', 'you are', 'ser', 'present · tú (you)'], ['ladrón', 'a thief'], ['deja de', 'stop', 'dejar', 'command · tú'], ['robar', 'stealing', 'robar', 'infinitive'], ['En cambio', 'instead'], ['usa', 'use', 'usar', 'command · tú'], ['tus manos', 'your hands'], ['en un buen trabajo digno', 'in good, honest work'], ['y', 'and'], ['luego', 'then'], ['comparte', 'share', 'compartir', 'command · tú'], ['generosamente', 'generously'], ['con los que', 'with those who'], ['tienen necesidad', 'are in need', 'tener', 'present · ellos (they)']],
+              explain: { es: 'En vez de robar, trabaja bien y ayuda a las personas que necesitan.', en: 'Instead of stealing, work well and help the people who are in need.',
+                words: [['En vez de robar', 'instead of stealing'], ['trabaja bien', 'work well'], ['ayuda a las personas', 'help the people']] } }
+          ],
+          words: [
+            ['la mentira', 'lie'],
+            ['la verdad', 'truth'],
+            ['el enojo', 'anger'],
+            ['dejar de', 'to stop (doing)'],
+            ['compartir', 'to share'],
+            ['el ladrón', 'thief']
+          ],
+          grammar: [
+            {
+              title: 'dejar de + infinitive: stop doing',
+              point: 'dejar de + infinitive = to stop doing something: dejen de decir mentiras (stop telling lies), deja de robar (stop stealing). With no in front it means “don’t stop”: no dejes de orar.',
+              rows: [
+                ['dejen de decir mentiras', 'stop telling lies'],
+                ['deja de robar', 'stop stealing'],
+                ['dejé de fumar', 'I quit smoking'],
+                ['no dejes de orar', 'don’t stop praying']
+              ],
+              examples: [
+                ['Deja de preocuparte.', 'Stop worrying.'],
+                ['Dejé de tomar refresco.', 'I stopped drinking soda.']
+              ],
+              quiz: { q: '“Stop talking!” ¡Deja ___ hablar!', choices: ['a', 'de', 'que'], answer: 1 }
+            },
+            {
+              title: 'Let’s: nosotros commands',
+              point: 'To say “let’s …”, use the nosotros form of the present subjunctive: decir → digamos (let’s tell), orar → oremos, comer → comamos. The one exception is ir → vamos (let’s go).',
+              rows: [
+                ['digamos', 'let’s say, let’s tell'],
+                ['oremos', 'let’s pray'],
+                ['comamos', 'let’s eat'],
+                ['vamos', 'let’s go']
+              ],
+              examples: [
+                ['Oremos juntos.', 'Let’s pray together.'],
+                ['Digamos la verdad.', 'Let’s tell the truth.']
+              ],
+              quiz: { q: '“Let’s eat!” ¡___!', choices: ['Comemos', 'Comamos', 'Comer'], answer: 1 }
+            },
+            {
+              title: 'tú and ustedes commands',
+              point: 'Verse 28 speaks to one person (tú): deja, usa, comparte. A positive tú command looks like the él form of the present. Verses 25–26 speak to a group (ustedes): dejen, no pequen, no permitan. ustedes commands use the subjunctive.',
+              rows: [
+                ['deja (tú)', 'stop'],
+                ['usa (tú)', 'use'],
+                ['comparte (tú)', 'share'],
+                ['dejen (ustedes)', 'stop (you all)']
+              ],
+              examples: [
+                ['Usa tus manos.', 'Use your hands.'],
+                ['Compartan, por favor.', 'Share, please (you all).']
+              ],
+              quiz: { q: '“Share with your brother.” (tú) ___ con tu hermano.', choices: ['Comparte', 'Compartes', 'Compartan'], answer: 0 }
+            },
+            {
+              title: 'no permitir que / dejar que + subjunctive',
+              point: 'After “let” or “allow” (dejar que, permitir que), the next verb is subjunctive: al dejar que el enojo los controle (by letting anger control you), no permitan que el sol se ponga (don’t let the sun go down).',
+              rows: [
+                ['no permitan que el sol se ponga', 'don’t let the sun go down'],
+                ['dejar que el enojo los controle', 'let anger control you'],
+                ['controlar → controle', 'subjunctive (-ar → -e)'],
+                ['ponerse → se ponga', 'subjunctive (irregular)']
+              ],
+              examples: [
+                ['No permitas que eso te afecte.', 'Don’t let that affect you.'],
+                ['Mi mamá no permite que comamos en la sala.', 'My mom doesn’t let us eat in the living room.']
+              ],
+              quiz: { q: '“Don’t let anger control you.” No dejes que el enojo te ___.', choices: ['controla', 'controle', 'controlar'], answer: 1 }
+            },
+            {
+              title: 'ser, estar and seguir',
+              point: 'ser tells who someone is: eres ladrón (you are a thief), somos miembros (we are members). A feeling like enojado (angry) goes with estar, and seguir + feeling = still: siguen enojados (you are still angry).',
+              rows: [
+                ['eres ladrón', 'you are a thief'],
+                ['somos miembros', 'we are members'],
+                ['están enojados', 'they are angry'],
+                ['siguen enojados', 'they are still angry']
+              ],
+              examples: [
+                ['Sigo cansado.', 'I’m still tired.'],
+                ['Somos hermanos en Cristo.', 'We are brothers in Christ.']
+              ],
+              note: 'el sol se pone = the sun sets. al dejar = by letting, when you let (al + infinitive).',
+              quiz: { q: '“I’m still angry.” ___ enojado.', choices: ['Sigo', 'Soy', 'Dejo'], answer: 0 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Calming down a stressed roommate.', es: 'Deja de preocuparte. Todo va a salir bien.', en: 'Stop worrying. Everything is going to turn out fine.', parts: [['Deja de preocuparte', 'stop worrying'], ['Todo va a salir bien', 'everything is going to turn out fine']], explain: 'dejar de + infinitive = stop doing. preocuparte = preocupar + te (yourself), attached to the infinitive.', more: [['Tranquilo, no pasa nada.', 'Relax, it’s fine.'], ['Vamos a ver.', 'We’ll see.']], reply: ['Tienes razón, gracias.', 'You’re right, thanks.'] },
+            { kind: 'Everyday', situation: 'Fixing an argument with your spouse before bed.', es: 'No quiero dormir enojado. Hablemos ahora.', en: 'I don’t want to go to sleep angry. Let’s talk now.', parts: [['No quiero dormir enojado', 'I don’t want to go to sleep angry'], ['Hablemos ahora', 'let’s talk now']], explain: 'Hablemos is a let’s-command (the nosotros subjunctive). A woman says enojada.', more: [['Perdón por lo que dije.', 'Sorry for what I said.'], ['¿Podemos hablar?', 'Can we talk?']], reply: ['Sí, hablemos. Te quiero.', 'Yes, let’s talk. I love you.'] },
+            { kind: 'Faith', situation: 'Encouraging honesty in a youth group.', es: 'Digamos siempre la verdad, aunque sea difícil.', en: 'Let’s always tell the truth, even if it’s hard.', parts: [['Digamos siempre la verdad', 'let’s always tell the truth'], ['aunque sea difícil', 'even if it’s hard']], explain: 'Digamos = let’s tell. aunque + subjunctive (sea) = even if.', more: [['La verdad nos hace libres.', 'The truth sets us free.'], ['Dios ama la honestidad.', 'God loves honesty.']], reply: ['Sí, cuesta, pero vale la pena.', 'Yes, it’s hard, but it’s worth it.'] },
+            { kind: 'Faith', situation: 'Planning a food drive at church.', es: 'Compartamos lo que tenemos con los que tienen necesidad.', en: 'Let’s share what we have with those in need.', parts: [['Compartamos', 'let’s share'], ['lo que tenemos', 'what we have'], ['con los que tienen necesidad', 'with those in need']], explain: 'Compartamos is a let’s-command. lo que = what; los que = those who.', more: [['Podemos llevar comida.', 'We can bring food.'], ['¿Quién quiere ayudar?', 'Who wants to help?']], reply: ['¡Yo! Cuenta conmigo.', 'Me! Count on me.'] }
+          ],
+          write: {
+            prompt: 'Write one thing you will stop doing and one let’s-command.',
+            frame: 'Voy a dejar de ___. ¡___!',
+            sample: 'Voy a dejar de quejarme. ¡Demos gracias!',
+            sampleEn: 'I’m going to stop complaining. Let’s give thanks!'
+          }
+        },
+        {
+          id: 'b6_15', num: '6-15', title: 'Be kind to one another', refs: 'Ephesians 4:29-32', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Efesios+4&version=NTV',
+          goal: 'I can wish someone well with que + subjunctive, say “so that” with para que, give ustedes commands with pronouns, and use the present perfect (ha perdonado).',
+          verses: [
+            { ref: 'Efesios 4:29', es: "No empleen un lenguaje grosero ni ofensivo. Que todo lo que digan sea bueno y útil, a fin de que sus palabras resulten de estímulo para quienes las oigan.", en: 'Don’t use rude or offensive language. Let everything you say be good and helpful, so that your words encourage those who hear them.',
+              gloss: [['No empleen', 'don’t use', 'emplear', 'negative command · ustedes'], ['un lenguaje', 'language'], ['grosero', 'rude, foul'], ['ni', 'nor'], ['ofensivo', 'offensive'], ['Que', 'may, let'], ['todo lo que', 'everything that'], ['digan', 'you say', 'decir', 'present subjunctive · ustedes'], ['sea', 'be', 'ser', 'present subjunctive · él (it)'], ['bueno', 'good'], ['y', 'and'], ['útil', 'useful'], ['a fin de que', 'so that'], ['sus palabras', 'your words'], ['resulten', 'turn out to be', 'resultar', 'present subjunctive · ellas (they)'], ['de estímulo', 'an encouragement'], ['para quienes', 'for those who'], ['las oigan', 'hear them', 'oír', 'present subjunctive · ellos (they)']],
+              explain: { es: 'Usa palabras buenas. Tus palabras pueden ayudar y animar a otros.', en: 'Use good words. Your words can help and encourage others.',
+                words: [['palabras buenas', 'good words'], ['pueden ayudar', 'can help'], ['animar a otros', 'encourage others']] } },
+            { ref: 'Efesios 4:30', es: "No entristezcan al Espíritu Santo de Dios con la forma en que viven. Recuerden que él los identificó como suyos, y así les ha garantizado que serán salvos el día de la redención.", en: 'Don’t make God’s Holy Spirit sad by the way you live. Remember that he marked you as his own, and so he has guaranteed that you will be saved on the day of redemption.',
+              gloss: [['No entristezcan', 'don’t make sad', 'entristecer', 'negative command · ustedes'], ['al Espíritu Santo', 'the Holy Spirit'], ['de Dios', 'of God'], ['con la forma', 'with the way'], ['en que', 'in which'], ['viven', 'you live', 'vivir', 'present · ustedes (you all)'], ['Recuerden', 'remember', 'recordar', 'command · ustedes'], ['que', 'that'], ['él', 'he'], ['los identificó', 'marked you', 'identificar', 'preterite · él (he)'], ['como suyos', 'as his own'], ['y', 'and'], ['así', 'in this way'], ['les ha garantizado', 'has guaranteed you', 'garantizar', 'present perfect · él (he)'], ['serán', 'you will be', 'ser', 'future · ustedes (you all)'], ['salvos', 'saved'], ['el día', 'the day'], ['de la redención', 'of redemption']],
+              explain: { es: 'Dios vive en nosotros por su Espíritu. Vivamos de una forma que no lo ponga triste.', en: 'God lives in us by his Spirit. Let’s live in a way that doesn’t make him sad.',
+                words: [['por su Espíritu', 'by his Spirit'], ['Vivamos', 'let’s live'], ['no lo ponga triste', 'doesn’t make him sad']] } },
+            { ref: 'Efesios 4:31', es: "Líbrense de toda amargura, furia, enojo, palabras ásperas, calumnias y toda clase de mala conducta.", en: 'Get rid of all bitterness, rage, anger, harsh words, slander and every kind of bad behavior.',
+              gloss: [['Líbrense de', 'get rid of', 'librarse', 'command · ustedes'], ['toda amargura', 'all bitterness'], ['furia', 'rage'], ['enojo', 'anger'], ['palabras ásperas', 'harsh words'], ['calumnias', 'slander, lies about others'], ['y', 'and'], ['toda clase de', 'every kind of'], ['mala conducta', 'bad behavior']],
+              explain: { es: 'Deja atrás la amargura y el enojo. No hables mal de otros.', en: 'Leave bitterness and anger behind. Don’t speak badly of others.',
+                words: [['Deja atrás', 'leave behind'], ['la amargura', 'bitterness'], ['No hables mal de otros', 'don’t speak badly of others']] } },
+            { ref: 'Efesios 4:32', es: "Por el contrario, sean amables unos con otros, sean de buen corazón, y perdónense unos a otros, tal como Dios los ha perdonado a ustedes por medio de Cristo.", en: 'Instead, be kind to one another, be tenderhearted, and forgive one another, just as God has forgiven you through Christ.',
+              gloss: [['Por el contrario', 'instead, on the contrary'], ['sean', 'be', 'ser', 'command · ustedes'], ['amables', 'kind'], ['unos con otros', 'with one another'], ['de buen corazón', 'kindhearted'], ['y', 'and'], ['perdónense', 'forgive', 'perdonarse', 'command · ustedes'], ['unos a otros', 'one another'], ['tal como', 'just as'], ['Dios', 'God'], ['los ha perdonado', 'has forgiven you', 'perdonar', 'present perfect · él (he)'], ['a ustedes', 'you (all)'], ['por medio de', 'through'], ['Cristo', 'Christ']],
+              explain: { es: 'Sé amable y perdona, porque Dios ya te perdonó a ti.', en: 'Be kind and forgive, because God already forgave you.',
+                words: [['Sé amable', 'be kind'], ['perdona', 'forgive'], ['ya te perdonó', 'already forgave you']] } }
+          ],
+          words: [
+            ['la palabra', 'word'],
+            ['útil', 'useful'],
+            ['amable', 'kind'],
+            ['la amargura', 'bitterness'],
+            ['perdonar', 'to forgive'],
+            ['unos a otros', 'one another']
+          ],
+          grammar: [
+            {
+              title: 'Que + subjunctive: a wish',
+              point: 'Que + subjunctive at the start of a sentence makes a wish or a gentle command: Que todo lo que digan sea bueno y útil (Let everything you say be good and helpful). You hear it every day in goodbyes.',
+              rows: [
+                ['que sea bueno', 'may it be good'],
+                ['¡Que te vaya bien!', 'hope it goes well for you!'],
+                ['¡Que descanses!', 'rest well!'],
+                ['¡Que Dios te bendiga!', 'God bless you!']
+              ],
+              examples: [
+                ['¡Que tengas un buen día!', 'Have a good day!'],
+                ['Que Dios te bendiga.', 'May God bless you.']
+              ],
+              quiz: { q: '“Have a good day!” ¡Que ___ un buen día!', choices: ['tienes', 'tengas', 'tener'], answer: 1 }
+            },
+            {
+              title: 'a fin de que / para que + subjunctive',
+              point: 'a fin de que and para que both mean “so that”, and the verb after them is always subjunctive: a fin de que sus palabras resulten de estímulo para quienes las oigan. para que is the everyday one.',
+              rows: [
+                ['a fin de que', 'so that (formal)'],
+                ['para que', 'so that'],
+                ['para que entiendas', 'so that you understand'],
+                ['resulten, oigan', 'subjunctive forms']
+              ],
+              examples: [
+                ['Hablo despacio para que me entiendas.', 'I speak slowly so that you understand me.'],
+                ['Te lo digo para que lo sepas.', 'I’m telling you so you know.']
+              ],
+              quiz: { q: '“I’m explaining it so that you understand.” Te lo explico para que ___.', choices: ['entiendes', 'entiendas', 'entender'], answer: 1 }
+            },
+            {
+              title: 'ustedes commands with pronouns',
+              point: 'ustedes commands use the subjunctive: no empleen, no entristezcan, sean, recuerden. Pronouns are attached to the end of a positive command (líbrense, perdónense) but go before a negative one (no se preocupen).',
+              rows: [
+                ['no empleen', 'don’t use'],
+                ['no entristezcan', 'don’t make sad'],
+                ['líbrense', 'get rid of'],
+                ['perdónense', 'forgive each other']
+              ],
+              examples: [
+                ['No se preocupen.', 'Don’t worry (you all).'],
+                ['Siéntense, por favor.', 'Sit down, please (you all).']
+              ],
+              quiz: { q: '“Forgive one another.” ___ unos a otros.', choices: ['Perdonan', 'Perdónense', 'Se perdonen'], answer: 1 }
+            },
+            {
+              title: 'unos a otros: each other',
+              point: 'unos a otros / unos con otros = one another. Spanish also shows “each other” with a reflexive pronoun: se aman (they love each other), nos ayudamos (we help each other).',
+              rows: [
+                ['unos con otros', 'with one another'],
+                ['unos a otros', 'one another'],
+                ['se aman', 'they love each other'],
+                ['nos ayudamos', 'we help each other']
+              ],
+              examples: [
+                ['Ayúdense unos a otros.', 'Help one another.'],
+                ['Nos llamamos cada día.', 'We call each other every day.']
+              ],
+              quiz: { q: '“We help one another.” Nos ayudamos ___.', choices: ['unos a otros', 'a nosotros', 'solos'], answer: 0 }
+            },
+            {
+              title: 'The present perfect: has done',
+              point: 'haber (he, has, ha, hemos, han) + a past participle (-ado / -ido) = “has / have done”: Dios los ha perdonado (God has forgiven you), les ha garantizado (he has guaranteed you).',
+              rows: [
+                ['ha perdonado', 'has forgiven'],
+                ['ha garantizado', 'has guaranteed'],
+                ['he comido', 'I have eaten'],
+                ['hemos orado', 'we have prayed']
+              ],
+              examples: [
+                ['Dios me ha perdonado.', 'God has forgiven me.'],
+                ['¿Has comido?', 'Have you eaten?']
+              ],
+              note: 'ser amable = to be kind. sean amables (you all) / sé amable (tú) are commands.',
+              quiz: { q: '“God has forgiven us.” Dios nos ___ perdonado.', choices: ['ha', 'he', 'has'], answer: 0 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Saying goodbye to a coworker on Friday.', es: '¡Que tengas un buen fin de semana!', en: 'Have a good weekend!', parts: [['Que tengas', 'may you have'], ['un buen fin de semana', 'a good weekend']], explain: 'Que + subjunctive (tengas) expresses a wish. It is a very common way to say goodbye.', more: [['¡Que descanses!', 'Rest well!'], ['¡Que te vaya bien!', 'Hope it goes well!']], reply: ['¡Igualmente!', 'You too!'] },
+            { kind: 'Everyday', situation: 'Explaining why you are talking slowly.', es: 'Hablo despacio para que me entiendas.', en: 'I speak slowly so that you understand me.', parts: [['Hablo despacio', 'I speak slowly'], ['para que me entiendas', 'so that you understand me']], explain: 'para que + subjunctive (entiendas). The pronoun me goes before the verb.', more: [['¿Me entiendes?', 'Do you understand me?'], ['¿Lo repito?', 'Shall I repeat it?']], reply: ['Sí, te entiendo bien.', 'Yes, I understand you well.'] },
+            { kind: 'Faith', situation: 'Ending a phone call with a friend from church.', es: 'Que Dios te bendiga. Nos vemos el domingo.', en: 'God bless you. See you on Sunday.', parts: [['Que Dios te bendiga', 'may God bless you'], ['Nos vemos', 'see you'], ['el domingo', 'on Sunday']], explain: 'Que + subjunctive (bendiga, from bendecir). el domingo = on Sunday; no word for “on” is needed.', more: [['Saludos a tu familia.', 'Greetings to your family.'], ['Cuídate mucho.', 'Take good care.']], reply: ['Amén. Igualmente.', 'Amen. You too.'] },
+            { kind: 'Faith', situation: 'Apologizing after harsh words.', es: 'Perdóname por mis palabras ásperas. No fue amable.', en: 'Forgive me for my harsh words. It wasn’t kind.', parts: [['Perdóname', 'forgive me'], ['por mis palabras ásperas', 'for my harsh words'], ['No fue amable', 'it wasn’t kind']], explain: 'perdóname = perdona + me (a tú command). por = for (the reason).', more: [['Me equivoqué.', 'I was wrong.'], ['No quiero lastimarte.', 'I don’t want to hurt you.']], reply: ['Te perdono. Dios nos ha perdonado a los dos.', 'I forgive you. God has forgiven both of us.'] }
+          ],
+          write: {
+            prompt: 'Write a wish for someone with que + subjunctive.',
+            frame: '¡Que ___!',
+            sample: '¡Que Dios te dé paz y que tengas un buen día!',
+            sampleEn: 'May God give you peace, and have a good day!'
+          }
+        },
+        {
+          id: 'b6_16', num: '6-16', title: 'Rejoice always', refs: 'Philippians 4:4-7', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Filipenses+4&version=NTV',
+          goal: 'I can give reflexive commands to a group (alégrense, no se preocupen), use por with worry, prayer and thanks, and attach le to commands (díganle).',
+          verses: [
+            { ref: 'Filipenses 4:4', es: "Estén siempre llenos de alegría en el Señor. Lo repito, ¡alégrense!", en: 'Always be full of joy in the Lord. I’ll say it again: rejoice!',
+              gloss: [['Estén', 'be', 'estar', 'command · ustedes'], ['siempre', 'always'], ['llenos de alegría', 'full of joy'], ['en el Señor', 'in the Lord'], ['Lo repito', 'I say it again', 'repetir', 'present · yo (I)'], ['alégrense', 'rejoice', 'alegrarse', 'command · ustedes']],
+              explain: { es: 'Dios quiere que estemos felices en él, en todo momento.', en: 'God wants us to be happy in him at every moment.',
+                words: [['estemos felices', 'we be happy'], ['en todo momento', 'at every moment']] } },
+            { ref: 'Filipenses 4:5', es: "Que todo el mundo vea que son considerados en todo lo que hacen. Recuerden que el Señor vuelve pronto.", en: 'Let everyone see that you are considerate in everything you do. Remember that the Lord is coming back soon.',
+              gloss: [['Que', 'let'], ['todo el mundo', 'everyone'], ['vea', 'see', 'ver', 'present subjunctive · él (everyone)'], ['que', 'that'], ['son', 'you are', 'ser', 'present · ustedes (you all)'], ['considerados', 'considerate'], ['en todo lo que', 'in everything that'], ['hacen', 'you do', 'hacer', 'present · ustedes (you all)'], ['Recuerden', 'remember', 'recordar', 'command · ustedes'], ['el Señor', 'the Lord'], ['vuelve', 'is coming back', 'volver', 'present · él (he)'], ['pronto', 'soon']],
+              explain: { es: 'Sé amable con todos. Jesús va a volver pronto.', en: 'Be kind to everyone. Jesus is going to come back soon.',
+                words: [['Sé amable con todos', 'be kind to everyone'], ['va a volver pronto', 'is going to come back soon']] } },
+            { ref: 'Filipenses 4:6', es: "No se preocupen por nada; en cambio, oren por todo. Díganle a Dios lo que necesitan y denle gracias por todo lo que él ha hecho.", en: 'Don’t worry about anything; instead, pray about everything. Tell God what you need, and thank him for all he has done.',
+              gloss: [['No se preocupen', 'don’t worry', 'preocuparse', 'negative command · ustedes'], ['por nada', 'about anything'], ['en cambio', 'instead'], ['oren', 'pray', 'orar', 'command · ustedes'], ['por todo', 'about everything'], ['Díganle', 'tell', 'decir', 'command · ustedes, + le'], ['a Dios', 'God'], ['lo que', 'what'], ['necesitan', 'you need', 'necesitar', 'present · ustedes (you all)'], ['y', 'and'], ['denle gracias', 'thank him', 'dar', 'command · ustedes, + le'], ['por todo lo que', 'for everything that'], ['él', 'he'], ['ha hecho', 'has done', 'hacer', 'present perfect · él (he)']],
+              explain: { es: 'No vivas con miedo. Habla con Dios de todo y dale gracias.', en: 'Don’t live in fear. Talk with God about everything and thank him.',
+                words: [['No vivas con miedo', 'don’t live in fear'], ['Habla con Dios', 'talk with God'], ['dale gracias', 'thank him']] } },
+            { ref: 'Filipenses 4:7', es: "Así experimentarán la paz de Dios, que supera todo lo que podemos entender. La paz de Dios cuidará su corazón y su mente mientras vivan en Cristo Jesús.", en: 'This way you will experience God’s peace, which goes beyond anything we can understand. God’s peace will guard your heart and your mind as you live in Christ Jesus.',
+              gloss: [['Así', 'this way'], ['experimentarán', 'you will experience', 'experimentar', 'future · ustedes (you all)'], ['la paz de Dios', 'the peace of God'], ['que', 'which'], ['supera', 'goes beyond', 'superar', 'present · ella (it)'], ['todo lo que', 'everything that'], ['podemos', 'we can', 'poder', 'present · nosotros (we)'], ['entender', 'understand', 'entender', 'infinitive'], ['cuidará', 'will guard', 'cuidar', 'future · ella (it)'], ['su corazón', 'your heart'], ['y', 'and'], ['su mente', 'your mind'], ['mientras', 'while, as long as'], ['vivan', 'you live', 'vivir', 'present subjunctive · ustedes'], ['en Cristo Jesús', 'in Christ Jesus']],
+              explain: { es: 'Cuando oramos, Dios nos da una paz muy grande que nos cuida.', en: 'When we pray, God gives us a very great peace that protects us.',
+                words: [['Cuando oramos', 'when we pray'], ['una paz muy grande', 'a very great peace'], ['nos cuida', 'protects us']] } }
+          ],
+          words: [
+            ['la alegría', 'joy'],
+            ['alegrarse', 'to rejoice, to be glad'],
+            ['preocuparse', 'to worry'],
+            ['orar', 'to pray'],
+            ['dar gracias', 'to give thanks'],
+            ['la paz', 'peace']
+          ],
+          grammar: [
+            {
+              title: 'Reflexive commands to a group',
+              point: 'For reflexive verbs, a positive ustedes command ends with -se: alégrense (rejoice). A negative command puts se before the verb: No se preocupen (Don’t worry).',
+              rows: [
+                ['alégrense', 'rejoice'],
+                ['no se preocupen', 'don’t worry'],
+                ['siéntense', 'sit down'],
+                ['no se vayan', 'don’t leave']
+              ],
+              examples: [
+                ['¡Alégrense, hermanos!', 'Rejoice, brothers and sisters!'],
+                ['No se preocupen por mí.', 'Don’t worry about me.']
+              ],
+              quiz: { q: '“Don’t worry (you all).” No ___ preocupen.', choices: ['se', 'los', 'les'], answer: 0 }
+            },
+            {
+              title: 'por: about, for',
+              point: 'por goes with worrying, praying and thanking: preocuparse por (worry about), orar por (pray for / about), dar gracias por (give thanks for). No se preocupen por nada; oren por todo.',
+              rows: [
+                ['preocuparse por', 'to worry about'],
+                ['orar por', 'to pray for'],
+                ['dar gracias por', 'to give thanks for'],
+                ['por nada', 'about anything']
+              ],
+              examples: [
+                ['Oro por ti.', 'I pray for you.'],
+                ['Gracias por todo.', 'Thanks for everything.']
+              ],
+              quiz: { q: '“I pray for my family.” Oro ___ mi familia.', choices: ['para', 'por', 'a'], answer: 1 }
+            },
+            {
+              title: 'Commands with le: díganle, denle',
+              point: 'le (to him / her) is attached to the end of a positive command: digan + le → díganle (tell him), den + le → denle (give him). For one person: dile, dale. Add an accent when needed to keep the stress.',
+              rows: [
+                ['díganle', 'tell him / her (you all)'],
+                ['denle gracias', 'thank him (you all)'],
+                ['dile', 'tell him / her (tú)'],
+                ['dale gracias', 'thank him (tú)']
+              ],
+              examples: [
+                ['Dile a tu mamá que la quiero.', 'Tell your mom I love her.'],
+                ['Denle gracias a Dios.', 'Give thanks to God.']
+              ],
+              quiz: { q: '“Tell (tú) God what you need.” ___ a Dios lo que necesitas.', choices: ['Dile', 'Dale', 'Dime'], answer: 0 }
+            },
+            {
+              title: 'lo que / todo lo que: what, everything that',
+              point: 'lo que = what (the thing that); todo lo que = everything that: Díganle a Dios lo que necesitan, y denle gracias por todo lo que él ha hecho.',
+              rows: [
+                ['lo que necesitan', 'what you need'],
+                ['todo lo que hacen', 'everything you do'],
+                ['todo lo que él ha hecho', 'everything he has done'],
+                ['todo lo que podemos entender', 'everything we can understand']
+              ],
+              examples: [
+                ['Eso es lo que quiero.', 'That’s what I want.'],
+                ['Gracias por todo lo que haces.', 'Thanks for everything you do.']
+              ],
+              quiz: { q: '“I don’t know what you need.” No sé ___ necesitas.', choices: ['que', 'lo que', 'todo'], answer: 1 }
+            },
+            {
+              title: 'The future and mientras + subjunctive',
+              point: 'experimentarán (you will experience) and cuidará (it will guard) are future forms. mientras + subjunctive (vivan) means “as long as”, for something still ahead.',
+              rows: [
+                ['experimentarán', 'you will experience'],
+                ['cuidará', 'it will guard'],
+                ['mientras vivan', 'as long as you live'],
+                ['mientras vivimos', 'while we live (a fact)']
+              ],
+              examples: [
+                ['Mientras estés aquí, estás seguro.', 'As long as you’re here, you’re safe.'],
+                ['Dios te cuidará.', 'God will take care of you.']
+              ],
+              note: 'Que todo el mundo vea… = Let everyone see… (que + subjunctive). todo el mundo = everyone, not “the whole world”.',
+              quiz: { q: '“God will take care of you.” Dios te ___.', choices: ['cuida', 'cuidará', 'cuidaba'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Texting your family that you are running late.', es: 'No se preocupen por mí. Llego pronto.', en: 'Don’t worry about me. I’ll be there soon.', parts: [['No se preocupen', 'don’t worry'], ['por mí', 'about me'], ['Llego pronto', 'I’ll be there soon']], explain: 'Negative ustedes command of preocuparse: se goes before the verb. The present llego often means the near future.', more: [['Hay mucho tráfico.', 'There’s a lot of traffic.'], ['Ya voy en camino.', 'I’m on my way.']], reply: ['Está bien, maneja con cuidado.', 'Okay, drive carefully.'] },
+            { kind: 'Everyday', situation: 'Thanking your hosts after dinner.', es: 'Gracias por todo lo que hicieron por nosotros.', en: 'Thank you for everything you did for us.', parts: [['Gracias por', 'thanks for'], ['todo lo que hicieron', 'everything you did'], ['por nosotros', 'for us']], explain: 'por after gracias = for. todo lo que = everything that. hicieron is the ustedes preterite of hacer.', more: [['Estuvo delicioso.', 'It was delicious.'], ['Son muy amables.', 'You’re very kind.']], reply: ['¡De nada! Vuelvan pronto.', 'You’re welcome! Come back soon.'] },
+            { kind: 'Faith', situation: 'Inviting a worried friend to pray.', es: 'En vez de preocuparnos, oremos por esto.', en: 'Instead of worrying, let’s pray about this.', parts: [['En vez de preocuparnos', 'instead of worrying'], ['oremos', 'let’s pray'], ['por esto', 'about this']], explain: 'en vez de + infinitive = instead of. preocuparnos = preocupar + nos. oremos = let’s pray.', more: [['Dios está en control.', 'God is in control.'], ['Démosle gracias.', 'Let’s thank him.']], reply: ['Sí, oremos ahora mismo.', 'Yes, let’s pray right now.'] },
+            { kind: 'Faith', situation: 'Sharing how God gave you peace.', es: 'Oré y sentí la paz de Dios en mi corazón.', en: 'I prayed and felt God’s peace in my heart.', parts: [['Oré', 'I prayed'], ['sentí la paz de Dios', 'I felt God’s peace'], ['en mi corazón', 'in my heart']], explain: 'Preterite yo forms: orar → oré, sentir → sentí. la paz de Dios = God’s peace.', more: [['Ya no tengo miedo.', 'I’m not afraid anymore.'], ['Dios me cuidó.', 'God took care of me.']], reply: ['¡Gloria a Dios!', 'Glory to God!'] }
+          ],
+          write: {
+            prompt: 'Write one thing you won’t worry about and one thing you thank God for.',
+            frame: 'No me voy a preocupar por ___. Le doy gracias a Dios por ___.',
+            sample: 'No me voy a preocupar por el trabajo. Le doy gracias a Dios por mi familia.',
+            sampleEn: 'I’m not going to worry about work. I thank God for my family.'
+          }
+        },
+        {
+          id: 'b6_17', num: '6-17', title: 'Think about these things', refs: 'Philippians 4:8-9', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Filipenses+4&version=NTV',
+          goal: 'I can talk about “the good thing” with lo + adjective, use pensar en / concentrarse en, and tell what a group did with the preterite (aprendieron, vieron).',
+          verses: [
+            { ref: 'Filipenses 4:8', es: "Y ahora, amados hermanos, una cosa más para terminar. Concéntrense en todo lo que es verdadero, todo lo honorable, todo lo justo, todo lo puro, todo lo bello y todo lo admirable. Piensen en cosas excelentes y dignas de alabanza.", en: 'And now, dear brothers and sisters, one more thing to finish. Focus on everything that is true, everything honorable, everything right, everything pure, everything lovely and everything admirable. Think about things that are excellent and worthy of praise.',
+              gloss: [['Y', 'and'], ['ahora', 'now'], ['amados hermanos', 'dear brothers and sisters'], ['una cosa más', 'one more thing'], ['para', 'to, in order to'], ['terminar', 'finish', 'terminar', 'infinitive'], ['Concéntrense en', 'focus on', 'concentrarse', 'command · ustedes'], ['todo lo que', 'everything that'], ['es', 'is', 'ser', 'present · él (it)'], ['verdadero', 'true'], ['todo lo honorable', 'everything honorable'], ['todo lo justo', 'everything right'], ['todo lo puro', 'everything pure'], ['todo lo bello', 'everything lovely'], ['todo lo admirable', 'everything admirable'], ['Piensen en', 'think about', 'pensar', 'command · ustedes'], ['cosas excelentes', 'excellent things'], ['dignas de alabanza', 'worthy of praise']],
+              explain: { es: 'Llena tu mente de cosas buenas, verdaderas y bonitas.', en: 'Fill your mind with good, true and beautiful things.',
+                words: [['Llena tu mente', 'fill your mind'], ['cosas buenas', 'good things'], ['verdaderas y bonitas', 'true and beautiful']] } },
+            { ref: 'Filipenses 4:9', es: "No dejen de poner en práctica todo lo que aprendieron y recibieron de mí, todo lo que oyeron de mis labios y vieron que hice. Entonces el Dios de paz estará con ustedes.", en: 'Keep putting into practice everything you learned and received from me, everything you heard from my lips and saw me do. Then the God of peace will be with you.',
+              gloss: [['No dejen de', 'don’t stop', 'dejar', 'negative command · ustedes'], ['poner en práctica', 'putting into practice', 'poner', 'infinitive'], ['todo lo que', 'everything that'], ['aprendieron', 'you learned', 'aprender', 'preterite · ustedes (you all)'], ['y', 'and'], ['recibieron', 'received', 'recibir', 'preterite · ustedes (you all)'], ['de mí', 'from me'], ['oyeron', 'you heard', 'oír', 'preterite · ustedes (you all)'], ['de mis labios', 'from my lips'], ['vieron', 'you saw', 'ver', 'preterite · ustedes (you all)'], ['que', 'that'], ['hice', 'I did', 'hacer', 'preterite · yo (I)'], ['Entonces', 'then'], ['el Dios de paz', 'the God of peace'], ['estará', 'will be', 'estar', 'future · él (he)'], ['con ustedes', 'with you (all)']],
+              explain: { es: 'No solo escuches. Haz lo que aprendiste, y Dios te dará su paz.', en: 'Don’t only listen. Do what you learned, and God will give you his peace.',
+                words: [['No solo escuches', 'don’t only listen'], ['Haz lo que aprendiste', 'do what you learned'], ['te dará su paz', 'will give you his peace']] } }
+          ],
+          words: [
+            ['concentrarse en', 'to focus on'],
+            ['verdadero', 'true'],
+            ['puro', 'pure'],
+            ['bello', 'beautiful, lovely'],
+            ['poner en práctica', 'to put into practice'],
+            ['la alabanza', 'praise']
+          ],
+          grammar: [
+            {
+              title: 'lo + adjective: the … thing',
+              point: 'lo + a masculine adjective turns it into an idea: lo justo (what is right), lo bello (what is lovely). todo lo puro = everything pure.',
+              rows: [
+                ['lo bueno', 'the good thing, what is good'],
+                ['lo justo', 'what is right'],
+                ['lo bello', 'what is lovely'],
+                ['lo importante', 'the important thing']
+              ],
+              examples: [
+                ['Lo importante es la familia.', 'The important thing is family.'],
+                ['Lo bueno es que ya terminamos.', 'The good thing is that we’re done.']
+              ],
+              quiz: { q: '“The important thing is to love.” ___ importante es amar.', choices: ['El', 'Lo', 'La'], answer: 1 }
+            },
+            {
+              title: 'pensar en / concentrarse en',
+              point: 'Some verbs always take en: pensar en (think about), concentrarse en (focus on), confiar en (trust in), creer en (believe in). Piensen en cosas excelentes.',
+              rows: [
+                ['pensar en', 'to think about'],
+                ['concentrarse en', 'to focus on'],
+                ['confiar en', 'to trust in'],
+                ['creer en', 'to believe in']
+              ],
+              examples: [
+                ['Pienso en ti.', 'I’m thinking about you.'],
+                ['Concéntrate en tu trabajo.', 'Focus on your work.']
+              ],
+              quiz: { q: '“I think about my family.” Pienso ___ mi familia.', choices: ['de', 'en', 'a'], answer: 1 }
+            },
+            {
+              title: 'The preterite for ustedes: -aron / -ieron',
+              point: 'To say what a group did: -ar verbs end in -aron, -er / -ir verbs in -ieron: aprendieron, recibieron, vieron. oír → oyeron (the i becomes y).',
+              rows: [
+                ['aprendieron', 'you (all) learned'],
+                ['recibieron', 'you received'],
+                ['oyeron', 'you heard'],
+                ['vieron', 'you saw']
+              ],
+              examples: [
+                ['¿Ya comieron?', 'Have you (all) eaten yet?'],
+                ['¿Vieron el partido?', 'Did you see the game?']
+              ],
+              note: 'hice = I did, the irregular yo preterite of hacer.',
+              quiz: { q: '“Did you (all) hear the news?” ¿___ la noticia?', choices: ['Oyeron', 'Oyen', 'Oigan'], answer: 0 }
+            },
+            {
+              title: 'Plural adjectives match the noun',
+              point: 'Adjectives become plural with the noun and match its gender: amados hermanos (m), cosas excelentes, dignas de alabanza (f). Adjectives in -e just add -s.',
+              rows: [
+                ['amados hermanos', 'dear brothers and sisters'],
+                ['cosas excelentes', 'excellent things'],
+                ['dignas de alabanza', 'worthy of praise (f, plural)'],
+                ['una cosa más', 'one more thing']
+              ],
+              examples: [
+                ['Son ideas excelentes.', 'They are excellent ideas.'],
+                ['Queridos amigos, bienvenidos.', 'Dear friends, welcome.']
+              ],
+              quiz: { q: '“beautiful things” = cosas ___', choices: ['bello', 'bellas', 'bellos'], answer: 1 }
+            },
+            {
+              title: 'no dejar de: keep doing',
+              point: 'No dejen de + infinitive = don’t stop …, keep … : No dejen de poner en práctica (Keep putting into practice). para + infinitive = to, in order to: para terminar (to finish).',
+              rows: [
+                ['no dejen de', 'don’t stop, keep'],
+                ['para terminar', 'to finish, finally'],
+                ['poner en práctica', 'to put into practice'],
+                ['estará con ustedes', 'will be with you']
+              ],
+              examples: [
+                ['No dejes de llamarme.', 'Be sure to call me.'],
+                ['Para terminar, oremos.', 'To finish, let’s pray.']
+              ],
+              quiz: { q: '“Don’t stop praying.” No dejen ___ orar.', choices: ['a', 'de', 'en'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Helping a friend before an exam.', es: 'Concéntrate en lo importante y no pienses en el resto.', en: 'Focus on what’s important and don’t think about the rest.', parts: [['Concéntrate en', 'focus on'], ['lo importante', 'what’s important'], ['no pienses en el resto', 'don’t think about the rest']], explain: 'concentrarse en and pensar en both use en. no pienses is a negative tú command (subjunctive).', more: [['Respira profundo.', 'Take a deep breath.'], ['Paso a paso.', 'Step by step.']], reply: ['Buena idea, gracias.', 'Good idea, thanks.'] },
+            { kind: 'Everyday', situation: 'Looking on the bright side at a family dinner.', es: 'Lo bueno es que estamos todos juntos.', en: 'The good thing is that we’re all together.', parts: [['Lo bueno', 'the good thing'], ['es que', 'is that'], ['estamos todos juntos', 'we’re all together']], explain: 'lo + adjective = the … thing. Lo bueno es que… is a very common way to see the bright side.', more: [['Lo malo es el tráfico.', 'The bad thing is the traffic.'], ['Lo mejor es la comida.', 'The best part is the food.']], reply: ['¡Es verdad! Eso es lo que importa.', 'It’s true! That’s what matters.'] },
+            { kind: 'Faith', situation: 'Talking about what fills your mind.', es: 'Quiero pensar en cosas buenas y dignas de alabanza.', en: 'I want to think about good things that are worthy of praise.', parts: [['Quiero pensar en', 'I want to think about'], ['cosas buenas', 'good things'], ['y dignas de alabanza', 'and worthy of praise']], explain: 'pensar en = think about. buenas and dignas are feminine plural because cosas is feminine plural.', more: [['Menos noticias, más oración.', 'Less news, more prayer.'], ['Voy a leer la Biblia.', 'I’m going to read the Bible.']], reply: ['Me gusta esa meta.', 'I like that goal.'] },
+            { kind: 'Faith', situation: 'Asking your kids about Sunday school.', es: '¿Qué aprendieron hoy en la iglesia?', en: 'What did you learn at church today?', parts: [['¿Qué aprendieron', 'what did you learn'], ['hoy', 'today'], ['en la iglesia?', 'at church?']], explain: 'aprendieron is the ustedes preterite of aprender. en la iglesia = at church.', more: [['¿Qué historia leyeron?', 'What story did you read?'], ['¿Qué van a poner en práctica?', 'What are you going to put into practice?']], reply: ['Aprendimos a pensar en lo bueno.', 'We learned to think about what is good.'] }
+          ],
+          write: {
+            prompt: 'Write two good things you want to think about, using pensar en and lo + adjective.',
+            frame: 'Quiero pensar en ___ y en ___.',
+            sample: 'Quiero pensar en lo bueno de mi día y en las personas que amo.',
+            sampleEn: 'I want to think about the good things in my day and about the people I love.'
+          }
+        },
+        {
+          id: 'b6_18', num: '6-18', title: 'I can do everything', refs: 'Philippians 4:10-13', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Filipenses+4&version=NTV',
+          goal: 'I can say what I know how to do with saber and what I can do with poder, use the present perfect (he aprendido), and place pronouns with two verbs (lo puedo hacer / puedo hacerlo).',
+          verses: [
+            { ref: 'Filipenses 4:10', es: "¡Cuánto alabo al Señor de que hayan vuelto a preocuparse por mí! Sé que siempre se han preocupado por mí, pero no tenían la oportunidad de ayudarme.", en: 'How I praise the Lord that you have started caring about me again! I know you have always cared about me, but you didn’t have the chance to help me.',
+              gloss: [['Cuánto', 'how much'], ['alabo', 'I praise', 'alabar', 'present · yo (I)'], ['al Señor', 'the Lord'], ['de que', 'that'], ['hayan vuelto a', 'you have … again', 'volver', 'present perfect subjunctive · ustedes'], ['preocuparse', 'care, worry', 'preocuparse', 'infinitive · reflexive verb'], ['por mí', 'about me'], ['Sé', 'I know', 'saber', 'present · yo (I)'], ['que', 'that'], ['siempre', 'always'], ['se han preocupado', 'you have cared', 'preocuparse', 'present perfect · ustedes'], ['pero', 'but'], ['no tenían', 'you didn’t have', 'tener', 'imperfect · ustedes (you all)'], ['la oportunidad', 'the chance'], ['ayudarme', 'help me', 'ayudar', 'infinitive + me']],
+              explain: { es: 'Pablo está feliz porque sus amigos lo ayudan otra vez.', en: 'Paul is happy because his friends are helping him again.',
+                words: [['está feliz', 'is happy'], ['sus amigos', 'his friends'], ['lo ayudan otra vez', 'help him again']] } },
+            { ref: 'Filipenses 4:11', es: "No es que haya pasado necesidad alguna vez, porque he aprendido a estar contento con lo que tengo.", en: 'It’s not that I have ever been in need, because I have learned to be content with what I have.',
+              gloss: [['No es que', 'it’s not that'], ['haya pasado necesidad', 'I have been in need', 'pasar', 'present perfect subjunctive · yo (I)'], ['alguna vez', 'ever'], ['porque', 'because'], ['he aprendido a', 'I have learned to', 'aprender', 'present perfect · yo (I)'], ['estar contento', 'be content', 'estar', 'infinitive'], ['con lo que', 'with what'], ['tengo', 'I have', 'tener', 'present · yo (I)']],
+              explain: { es: 'Pablo no se queja. Está contento con lo que tiene.', en: 'Paul doesn’t complain. He is content with what he has.',
+                words: [['no se queja', 'doesn’t complain'], ['Está contento', 'he is content'], ['con lo que tiene', 'with what he has']] } },
+            { ref: 'Filipenses 4:12', es: "Sé vivir con casi nada o con todo lo necesario. He aprendido el secreto de vivir en cualquier situación, sea con el estómago lleno o vacío, con mucho o con poco.", en: 'I know how to live with almost nothing or with everything I need. I have learned the secret of living in any situation, whether with a full stomach or an empty one, with a lot or with little.',
+              gloss: [['Sé', 'I know how', 'saber', 'present · yo (I)'], ['vivir', 'to live', 'vivir', 'infinitive'], ['con casi nada', 'with almost nothing'], ['o', 'or'], ['con todo lo necesario', 'with everything needed'], ['He aprendido', 'I have learned', 'aprender', 'present perfect · yo (I)'], ['el secreto', 'the secret'], ['de', 'of'], ['en cualquier situación', 'in any situation'], ['sea', 'whether it is', 'ser', 'present subjunctive · él (it)'], ['con el estómago lleno', 'with a full stomach'], ['vacío', 'empty'], ['con mucho', 'with a lot'], ['con poco', 'with little']],
+              explain: { es: 'Con poco o con mucho, Pablo aprendió a vivir en paz.', en: 'With little or with a lot, Paul learned to live in peace.',
+                words: [['Con poco o con mucho', 'with little or with a lot'], ['aprendió a vivir', 'learned to live'], ['en paz', 'in peace']] } },
+            { ref: 'Filipenses 4:13', es: "Pues todo lo puedo hacer por medio de Cristo, quien me da las fuerzas.", en: 'For I can do everything through Christ, who gives me strength.',
+              gloss: [['Pues', 'for'], ['todo', 'everything'], ['lo puedo hacer', 'I can do it', 'poder', 'present · yo (I)'], ['por medio de', 'through'], ['Cristo', 'Christ'], ['quien', 'who'], ['me da', 'gives me', 'dar', 'present · él (he)'], ['las fuerzas', 'strength']],
+              explain: { es: 'Cristo nos da fuerza para enfrentar cualquier situación.', en: 'Christ gives us strength to face any situation.',
+                words: [['nos da fuerza', 'gives us strength'], ['para enfrentar', 'to face'], ['cualquier situación', 'any situation']] } }
+          ],
+          words: [
+            ['contento', 'content, happy'],
+            ['la necesidad', 'need'],
+            ['el secreto', 'secret'],
+            ['cualquier', 'any'],
+            ['lleno / vacío', 'full / empty'],
+            ['las fuerzas', 'strength']
+          ],
+          grammar: [
+            {
+              title: 'saber or poder?',
+              point: 'saber + infinitive = know how to: Sé vivir con casi nada (I know how to live with almost nothing). poder + infinitive = can, be able to: todo lo puedo hacer (I can do everything).',
+              rows: [
+                ['sé vivir', 'I know how to live'],
+                ['sé nadar', 'I know how to swim'],
+                ['puedo hacerlo', 'I can do it'],
+                ['no puedo ir', 'I can’t go']
+              ],
+              examples: [
+                ['¿Sabes cocinar?', 'Do you know how to cook?'],
+                ['Hoy no puedo, estoy ocupado.', 'I can’t today, I’m busy.']
+              ],
+              quiz: { q: '“I know how to drive.” ___ manejar.', choices: ['Puedo', 'Sé', 'Conozco'], answer: 1 }
+            },
+            {
+              title: 'The present perfect: he aprendido',
+              point: 'he / has / ha / hemos / han + participle = have done: he aprendido (I have learned), se han preocupado (you have cared). Reflexive pronouns go before haber.',
+              rows: [
+                ['he aprendido', 'I have learned'],
+                ['se han preocupado', 'you have cared'],
+                ['he vivido', 'I have lived'],
+                ['hemos visto', 'we have seen']
+              ],
+              examples: [
+                ['He aprendido mucho este año.', 'I’ve learned a lot this year.'],
+                ['¿Has estado en México?', 'Have you been to Mexico?']
+              ],
+              quiz: { q: '“I have learned a lot.” ___ aprendido mucho.', choices: ['He', 'Ha', 'Has'], answer: 0 }
+            },
+            {
+              title: 'aprender a / volver a + infinitive',
+              point: 'Some verbs need a before an infinitive: aprender a (learn to): he aprendido a estar contento. volver a + infinitive = do again: hayan vuelto a preocuparse (you have cared again).',
+              rows: [
+                ['aprender a', 'to learn to'],
+                ['he aprendido a estar contento', 'I have learned to be content'],
+                ['volver a', 'to do … again'],
+                ['vuelve a llamar', 'call again']
+              ],
+              examples: [
+                ['Estoy aprendiendo a cocinar.', 'I’m learning to cook.'],
+                ['Vuelve a intentarlo.', 'Try it again.']
+              ],
+              quiz: { q: '“Call me again.” Vuelve ___ llamarme.', choices: ['de', 'a', 'en'], answer: 1 }
+            },
+            {
+              title: 'Pronouns with two verbs',
+              point: 'With two verbs, a pronoun goes before the first verb or is attached to the infinitive. Both are correct: lo puedo hacer = puedo hacerlo (I can do it). Never in the middle.',
+              rows: [
+                ['lo puedo hacer', 'I can do it'],
+                ['puedo hacerlo', 'I can do it'],
+                ['me da', 'gives me'],
+                ['ayudarme', 'to help me']
+              ],
+              examples: [
+                ['Lo quiero ver.', 'I want to see it.'],
+                ['Quiero verlo.', 'I want to see it.']
+              ],
+              quiz: { q: '“I can do it.” Puedo ___.', choices: ['lo hacer', 'hacerlo', 'hacer lo'], answer: 1 }
+            },
+            {
+              title: 'cualquier, casi nada, alguna vez',
+              point: 'cualquier = any (before a noun): en cualquier situación. casi nada = almost nothing. alguna vez = ever, at some time.',
+              rows: [
+                ['cualquier situación', 'any situation'],
+                ['casi nada', 'almost nothing'],
+                ['alguna vez', 'ever'],
+                ['con mucho o con poco', 'with a lot or with little']
+              ],
+              examples: [
+                ['Llámame a cualquier hora.', 'Call me at any time.'],
+                ['¿Has estado alguna vez en Perú?', 'Have you ever been to Peru?']
+              ],
+              note: 'No es que + subjunctive = It’s not that…: No es que haya pasado necesidad. ¡Cuánto…! = How much…!',
+              quiz: { q: '“Call me at any time.” Llámame a ___ hora.', choices: ['cualquier', 'alguna vez', 'casi'], answer: 0 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Talking about dancing at a party.', es: '¿Sabes bailar salsa? Yo estoy aprendiendo.', en: 'Do you know how to dance salsa? I’m learning.', parts: [['¿Sabes bailar salsa?', 'do you know how to dance salsa?'], ['Yo estoy aprendiendo', 'I’m learning']], explain: 'saber + infinitive = know how to. estar + -ndo = be doing something right now.', more: [['Sé un poco.', 'I know a little.'], ['¿Me enseñas?', 'Will you teach me?']], reply: ['¡Sí! Vamos a bailar.', 'Yes! Let’s dance.'] },
+            { kind: 'Everyday', situation: 'Turning down an invitation politely.', es: 'Hoy no puedo, pero gracias por pensar en mí.', en: 'I can’t today, but thanks for thinking of me.', parts: [['Hoy no puedo', 'I can’t today'], ['pero gracias', 'but thanks'], ['por pensar en mí', 'for thinking of me']], explain: 'poder = can. gracias por + infinitive = thanks for doing. pensar en = to think of.', more: [['¿Qué tal el sábado?', 'How about Saturday?'], ['La próxima vez, sí.', 'Next time, yes.']], reply: ['No te preocupes, otro día.', 'Don’t worry, another day.'] },
+            { kind: 'Faith', situation: 'Facing a hard week.', es: 'Todo lo puedo hacer por medio de Cristo.', en: 'I can do everything through Christ.', parts: [['Todo lo puedo hacer', 'I can do everything'], ['por medio de Cristo', 'through Christ']], explain: 'In Todo lo puedo hacer, lo repeats todo before the verb. por medio de = through.', more: [['Él me da fuerzas.', 'He gives me strength.'], ['No estoy solo.', 'I’m not alone.']], reply: ['¡Así es! Tú puedes.', 'That’s right! You can do it.'] },
+            { kind: 'Faith', situation: 'Sharing what God has taught you.', es: 'He aprendido a estar contento con lo que tengo.', en: 'I have learned to be content with what I have.', parts: [['He aprendido a', 'I have learned to'], ['estar contento', 'be content'], ['con lo que tengo', 'with what I have']], explain: 'he aprendido is the present perfect. A woman says contenta. lo que = what.', more: [['No necesito más.', 'I don’t need more.'], ['Dios me da lo necesario.', 'God gives me what I need.']], reply: ['Ese es un gran secreto.', 'That’s a great secret.'] }
+          ],
+          write: {
+            prompt: 'Write one thing you know how to do (saber) and one thing you have learned (he aprendido).',
+            frame: 'Sé ___. He aprendido a ___.',
+            sample: 'Sé cocinar arroz. He aprendido a dar gracias cada día.',
+            sampleEn: 'I know how to cook rice. I have learned to give thanks every day.'
+          }
+        },
+        {
+          id: 'b6_19', num: '6-19', title: 'Clothe yourselves with love', refs: 'Colossians 3:12-14', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Colosenses+3&version=NTV',
+          goal: 'I can say what I have to do with tener que and deber, name qualities like bondad and paciencia, and use vestirse (to get dressed, to clothe oneself).',
+          verses: [
+            { ref: 'Colosenses 3:12', es: "Dado que Dios los eligió para que sean su pueblo santo y amado por él, ustedes tienen que vestirse de tierna compasión, bondad, humildad, gentileza y paciencia.", en: 'Since God chose you to be his holy people, loved by him, you must clothe yourselves with tender compassion, kindness, humility, gentleness and patience.',
+              gloss: [['Dado que', 'since'], ['Dios', 'God'], ['los eligió', 'chose you', 'elegir', 'preterite · él (he)'], ['para que', 'so that'], ['sean', 'you would be', 'ser', 'present subjunctive · ustedes'], ['su pueblo santo', 'his holy people'], ['y', 'and'], ['amado por él', 'loved by him'], ['ustedes', 'you (all)'], ['tienen que', 'have to', 'tener', 'present · ustedes (you all)'], ['vestirse de', 'clothe yourselves with', 'vestirse', 'infinitive · reflexive verb'], ['tierna compasión', 'tender compassion'], ['bondad', 'kindness'], ['humildad', 'humility'], ['gentileza', 'gentleness'], ['paciencia', 'patience']],
+              explain: { es: 'Dios nos ama. Por eso, cada día nos ponemos la bondad y la paciencia como ropa.', en: 'God loves us. That’s why every day we put on kindness and patience like clothes.',
+                words: [['Dios nos ama', 'God loves us'], ['nos ponemos', 'we put on'], ['como ropa', 'like clothes']] } },
+            { ref: 'Colosenses 3:13', es: "Sean comprensivos con las faltas de los demás y perdonen a todo el que los ofenda. Recuerden que el Señor los perdonó a ustedes, así que ustedes deben perdonar a otros.", en: 'Be understanding with other people’s faults, and forgive anyone who offends you. Remember that the Lord forgave you, so you must forgive others.',
+              gloss: [['Sean', 'be', 'ser', 'command · ustedes'], ['comprensivos', 'understanding'], ['con las faltas', 'with the faults'], ['de los demás', 'of others'], ['y', 'and'], ['perdonen', 'forgive', 'perdonar', 'command · ustedes'], ['a todo el que', 'anyone who'], ['los ofenda', 'offends you', 'ofender', 'present subjunctive · él (he)'], ['Recuerden', 'remember', 'recordar', 'command · ustedes'], ['que', 'that'], ['el Señor', 'the Lord'], ['los perdonó', 'forgave you', 'perdonar', 'preterite · él (he)'], ['a ustedes', 'you (all)'], ['así que', 'so'], ['ustedes', 'you (all)'], ['deben', 'must', 'deber', 'present · ustedes (you all)'], ['perdonar', 'forgive', 'perdonar', 'infinitive'], ['a otros', 'others']],
+              explain: { es: 'Todos cometemos errores. Dios nos perdonó, y nosotros también perdonamos.', en: 'We all make mistakes. God forgave us, and we forgive too.',
+                words: [['cometemos errores', 'we make mistakes'], ['Dios nos perdonó', 'God forgave us'], ['también perdonamos', 'we forgive too']] } },
+            { ref: 'Colosenses 3:14', es: "Sobre todo, vístanse de amor, lo cual nos une a todos en perfecta armonía.", en: 'Above all, clothe yourselves with love, which unites all of us in perfect harmony.',
+              gloss: [['Sobre todo', 'above all'], ['vístanse de', 'clothe yourselves with', 'vestirse', 'command · ustedes'], ['amor', 'love'], ['lo cual', 'which'], ['nos une', 'unites us', 'unir', 'present · él (it)'], ['a todos', 'all'], ['en perfecta armonía', 'in perfect harmony']],
+              explain: { es: 'Lo más importante es el amor. El amor nos mantiene unidos.', en: 'The most important thing is love. Love keeps us united.',
+                words: [['Lo más importante', 'the most important thing'], ['nos mantiene unidos', 'keeps us united']] } }
+          ],
+          words: [
+            ['vestirse de', 'to clothe oneself with'],
+            ['la bondad', 'kindness'],
+            ['la humildad', 'humility'],
+            ['la paciencia', 'patience'],
+            ['comprensivo', 'understanding'],
+            ['la falta', 'fault, mistake']
+          ],
+          grammar: [
+            {
+              title: 'tener que and deber: have to, must',
+              point: 'tener que + infinitive = have to: ustedes tienen que vestirse (you have to clothe yourselves). deber + infinitive = must, should: ustedes deben perdonar (you must forgive).',
+              rows: [
+                ['tienen que vestirse', 'you have to clothe yourselves'],
+                ['tengo que trabajar', 'I have to work'],
+                ['deben perdonar', 'you must forgive'],
+                ['debes descansar', 'you should rest']
+              ],
+              examples: [
+                ['Tengo que irme.', 'I have to go.'],
+                ['Debemos ayudar.', 'We should help.']
+              ],
+              quiz: { q: '“I have to work today.” ___ que trabajar hoy.', choices: ['Tengo', 'Debo', 'Hay'], answer: 0 }
+            },
+            {
+              title: 'Words for qualities: -dad, -ción, -eza, -ia',
+              point: 'Many words for qualities end in -dad, -ción, -eza or -ia, and they are feminine: la bondad (kindness), la humildad (humility), la compasión (compassion), la gentileza (gentleness), la paciencia (patience).',
+              rows: [
+                ['la bondad', 'kindness'],
+                ['la humildad', 'humility'],
+                ['la compasión', 'compassion'],
+                ['la gentileza', 'gentleness']
+              ],
+              examples: [
+                ['La paciencia es importante.', 'Patience is important.'],
+                ['Gracias por tu bondad.', 'Thanks for your kindness.']
+              ],
+              quiz: { q: '“humility” = ___ humildad', choices: ['el', 'la', 'los'], answer: 1 }
+            },
+            {
+              title: 'vestirse: to get dressed',
+              point: 'vestirse is reflexive and changes e → i: me visto (I get dressed). vestirse de = to dress in, to clothe oneself with: vístanse de amor (clothe yourselves with love).',
+              rows: [
+                ['me visto', 'I get dressed'],
+                ['vístanse de amor', 'clothe yourselves with love'],
+                ['vestirse de blanco', 'to dress in white'],
+                ['ponerse la chaqueta', 'to put on a jacket']
+              ],
+              examples: [
+                ['Me visto rápido.', 'I get dressed fast.'],
+                ['Ponte el suéter, hace frío.', 'Put on your sweater, it’s cold.']
+              ],
+              quiz: { q: '“I get dressed at seven.” Me ___ a las siete.', choices: ['visto', 'vista', 'viste'], answer: 0 }
+            },
+            {
+              title: 'todo el que + subjunctive: anyone who',
+              point: 'When “who” means anyone at all, not one known person, the verb is subjunctive: perdonen a todo el que los ofenda (forgive anyone who offends you). lo cual = which (the whole idea).',
+              rows: [
+                ['todo el que los ofenda', 'anyone who offends you'],
+                ['el que quiera', 'whoever wants'],
+                ['lo cual', 'which'],
+                ['dado que', 'since']
+              ],
+              examples: [
+                ['El que quiera venir, puede venir.', 'Whoever wants to come can come.'],
+                ['Ayudamos a todo el que llegue.', 'We help anyone who comes.']
+              ],
+              quiz: { q: '“Whoever wants can come.” El que ___ puede venir.', choices: ['quiere', 'quiera', 'querer'], answer: 1 }
+            },
+            {
+              title: 'para que and por: so that, by',
+              point: 'para que + subjunctive = so that: los eligió para que sean su pueblo (he chose you to be his people). por after a participle = by: amado por él (loved by him).',
+              rows: [
+                ['para que sean', 'so that you would be'],
+                ['amado por él', 'loved by him'],
+                ['sobre todo', 'above all'],
+                ['así que', 'so']
+              ],
+              examples: [
+                ['Te llamo para que lo sepas.', 'I’m calling so you know.'],
+                ['Es una casa construida por mi papá.', 'It’s a house built by my dad.']
+              ],
+              quiz: { q: '“loved by God” = amado ___ Dios', choices: ['para', 'por', 'de'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Getting ready in the morning.', es: 'Me visto y salgo en cinco minutos.', en: 'I’ll get dressed and leave in five minutes.', parts: [['Me visto', 'I get dressed'], ['y salgo', 'and I leave'], ['en cinco minutos', 'in five minutes']], explain: 'vestirse is reflexive and changes e → i: me visto. The present tense often means the near future.', more: [['Ya casi estoy listo.', 'I’m almost ready.'], ['¿Qué me pongo?', 'What should I wear?']], reply: ['Apúrate, que es tarde.', 'Hurry up, it’s late.'] },
+            { kind: 'Everyday', situation: 'Thanking a patient coworker.', es: 'Gracias por tu paciencia. Eres muy comprensiva.', en: 'Thank you for your patience. You’re very understanding.', parts: [['Gracias por tu paciencia', 'thank you for your patience'], ['Eres muy comprensiva', 'you’re very understanding']], explain: 'paciencia is a feminine noun: tu paciencia. comprensiva ends in -a for a woman (comprensivo for a man).', more: [['Tienes mucha paciencia.', 'You have a lot of patience.'], ['Te lo agradezco.', 'I appreciate it.']], reply: ['Para eso estamos.', 'That’s what we’re here for.'] },
+            { kind: 'Faith', situation: 'Deciding to forgive someone.', es: 'Tengo que perdonar, porque el Señor me perdonó a mí.', en: 'I have to forgive, because the Lord forgave me.', parts: [['Tengo que perdonar', 'I have to forgive'], ['porque el Señor', 'because the Lord'], ['me perdonó a mí', 'forgave me']], explain: 'tener que + infinitive = have to. a mí adds emphasis: me, yes, even me.', more: [['No es fácil.', 'It’s not easy.'], ['Dios me ayuda.', 'God helps me.']], reply: ['Eso es amor de verdad.', 'That’s real love.'] },
+            { kind: 'Faith', situation: 'Talking about your church family.', es: 'El amor nos une a todos en la iglesia.', en: 'Love unites all of us at church.', parts: [['El amor', 'love'], ['nos une', 'unites us'], ['a todos', 'all'], ['en la iglesia', 'at church']], explain: 'unir = to unite; une is the él form. nos … a todos = all of us.', more: [['Somos una familia.', 'We are a family.'], ['Aquí todos son bienvenidos.', 'Everyone is welcome here.']], reply: ['Sí, me siento en casa.', 'Yes, I feel at home.'] }
+          ],
+          write: {
+            prompt: 'Write two qualities you want to “put on” this week, using tener que.',
+            frame: 'Esta semana tengo que vestirme de ___ y de ___.',
+            sample: 'Esta semana tengo que vestirme de paciencia y de bondad.',
+            sampleEn: 'This week I have to clothe myself with patience and kindness.'
+          }
+        },
+        {
+          id: 'b6_20', num: '6-20', title: 'Let peace rule your heart', refs: 'Colossians 3:15-17', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Colosenses+3&version=NTV',
+          goal: 'I can make wishes with que + subjunctive, tell a group to do things for each other (enséñense), say “whatever you do” with todo lo que + subjunctive, and attach lo to commands (háganlo).',
+          verses: [
+            { ref: 'Colosenses 3:15', es: "Y que la paz que viene de Cristo gobierne en sus corazones. Pues, como miembros de un mismo cuerpo, ustedes son llamados a vivir en paz. Y sean siempre agradecidos.", en: 'And let the peace that comes from Christ rule in your hearts. For as members of one body, you are called to live in peace. And always be thankful.',
+              gloss: [['Y', 'and'], ['que', 'may, let'], ['la paz', 'the peace'], ['que viene', 'that comes', 'venir', 'present · ella (it)'], ['de Cristo', 'from Christ'], ['gobierne', 'rule', 'gobernar', 'present subjunctive · ella (it)'], ['en sus corazones', 'in your hearts'], ['Pues', 'for'], ['como miembros', 'as members'], ['de un mismo cuerpo', 'of one body'], ['ustedes', 'you (all)'], ['son llamados', 'are called', 'ser', 'present · ustedes (with a participle)'], ['a vivir en paz', 'to live in peace'], ['sean', 'be', 'ser', 'command · ustedes'], ['siempre', 'always'], ['agradecidos', 'thankful']],
+              explain: { es: 'Deja que la paz de Cristo decida en tu corazón, y da gracias siempre.', en: 'Let the peace of Christ decide in your heart, and always give thanks.',
+                words: [['la paz de Cristo', 'the peace of Christ'], ['decida en tu corazón', 'decides in your heart'], ['da gracias siempre', 'always give thanks']] } },
+            { ref: 'Colosenses 3:16', es: "Que el mensaje de Cristo, con toda su riqueza, llene sus vidas. Enséñense y aconséjense unos a otros con toda la sabiduría que él da. Canten salmos e himnos y canciones espirituales a Dios con un corazón agradecido.", en: 'Let the message of Christ, in all its richness, fill your lives. Teach and counsel one another with all the wisdom he gives. Sing psalms and hymns and spiritual songs to God with a thankful heart.',
+              gloss: [['Que', 'may, let'], ['el mensaje', 'the message'], ['de Cristo', 'of Christ'], ['con toda su riqueza', 'with all its richness'], ['llene', 'fill', 'llenar', 'present subjunctive · él (it)'], ['sus vidas', 'your lives'], ['Enséñense', 'teach (one another)', 'enseñar', 'command · ustedes, + se'], ['y', 'and'], ['aconséjense', 'counsel (one another)', 'aconsejar', 'command · ustedes, + se'], ['unos a otros', 'one another'], ['con toda la sabiduría', 'with all the wisdom'], ['él', 'he'], ['da', 'gives', 'dar', 'present · él (he)'], ['Canten', 'sing', 'cantar', 'command · ustedes'], ['salmos', 'psalms'], ['e', 'and (before hi-)'], ['himnos', 'hymns'], ['canciones espirituales', 'spiritual songs'], ['a Dios', 'to God'], ['con un corazón agradecido', 'with a thankful heart']],
+              explain: { es: 'Lee la palabra de Cristo, ayuda a otros con ella y canta a Dios con alegría.', en: 'Read the word of Christ, help others with it and sing to God with joy.',
+                words: [['Lee la palabra', 'read the word'], ['ayuda a otros', 'help others'], ['canta a Dios', 'sing to God']] } },
+            { ref: 'Colosenses 3:17', es: "Y todo lo que hagan o digan, háganlo como representantes del Señor Jesús y den gracias a Dios Padre por medio de él.", en: 'And whatever you do or say, do it as representatives of the Lord Jesus, and give thanks to God the Father through him.',
+              gloss: [['Y', 'and'], ['todo lo que', 'everything that, whatever'], ['hagan', 'you do', 'hacer', 'present subjunctive · ustedes'], ['o', 'or'], ['digan', 'say', 'decir', 'present subjunctive · ustedes'], ['háganlo', 'do it', 'hacer', 'command · ustedes, + lo'], ['como representantes', 'as representatives'], ['del Señor Jesús', 'of the Lord Jesus'], ['den gracias', 'give thanks', 'dar', 'command · ustedes'], ['a Dios Padre', 'to God the Father'], ['por medio de él', 'through him']],
+              explain: { es: 'En todo lo que haces o dices, muestra a Jesús y da gracias.', en: 'In everything you do or say, show Jesus and give thanks.',
+                words: [['todo lo que haces', 'everything you do'], ['muestra a Jesús', 'show Jesus'], ['da gracias', 'give thanks']] } }
+          ],
+          words: [
+            ['agradecido', 'thankful'],
+            ['el mensaje', 'message'],
+            ['la sabiduría', 'wisdom'],
+            ['cantar', 'to sing'],
+            ['el himno', 'hymn'],
+            ['dar gracias', 'to give thanks']
+          ],
+          grammar: [
+            {
+              title: 'Que + subjunctive: let …, may …',
+              point: 'Que + subjunctive gives a wish or a blessing: que la paz… gobierne en sus corazones (let peace rule in your hearts), que el mensaje de Cristo… llene sus vidas (let the message fill your lives).',
+              rows: [
+                ['que la paz gobierne', 'let peace rule'],
+                ['que el mensaje llene', 'let the message fill'],
+                ['gobernar → gobierne', 'subjunctive (e → ie)'],
+                ['llenar → llene', 'subjunctive (-ar → -e)']
+              ],
+              examples: [
+                ['Que Dios te dé paz.', 'May God give you peace.'],
+                ['Que todo salga bien.', 'I hope everything goes well.']
+              ],
+              quiz: { q: '“Let peace rule.” Que la paz ___.', choices: ['gobierna', 'gobierne', 'gobernar'], answer: 1 }
+            },
+            {
+              title: 'Each other: enséñense, aconséjense',
+              point: 'A plural command + se can mean “each other”: Enséñense y aconséjense unos a otros (Teach and counsel one another). unos a otros makes it extra clear.',
+              rows: [
+                ['enséñense', 'teach one another'],
+                ['aconséjense', 'counsel one another'],
+                ['ámense', 'love one another'],
+                ['ayúdense', 'help one another']
+              ],
+              examples: [
+                ['Ámense unos a otros.', 'Love one another.'],
+                ['Llámense más seguido.', 'Call each other more often.']
+              ],
+              quiz: { q: '“Help one another.” ___ unos a otros.', choices: ['Ayuden', 'Ayúdense', 'Se ayudan'], answer: 1 }
+            },
+            {
+              title: 'todo lo que + subjunctive: whatever',
+              point: 'todo lo que + subjunctive = whatever (no specific thing): todo lo que hagan o digan (whatever you do or say). With the indicative it is something known: todo lo que hacen (everything you do).',
+              rows: [
+                ['todo lo que hagan', 'whatever you do'],
+                ['todo lo que digan', 'whatever you say'],
+                ['lo que quieras', 'whatever you want'],
+                ['todo lo que hacen', 'everything you do (known)']
+              ],
+              examples: [
+                ['Haz lo que quieras.', 'Do whatever you want.'],
+                ['Come lo que te guste.', 'Eat whatever you like.']
+              ],
+              quiz: { q: '“Order whatever you want.” Pide lo que ___.', choices: ['quieres', 'quieras', 'querer'], answer: 1 }
+            },
+            {
+              title: 'Commands + lo: háganlo',
+              point: 'lo (it) is attached to the end of a positive command: hagan + lo → háganlo (do it, you all), haz + lo → hazlo (do it, tú). In a negative command it goes before: no lo hagan.',
+              rows: [
+                ['háganlo', 'do it (you all)'],
+                ['hazlo', 'do it (tú)'],
+                ['dilo', 'say it (tú)'],
+                ['no lo hagan', 'don’t do it']
+              ],
+              examples: [
+                ['Hazlo con amor.', 'Do it with love.'],
+                ['Díganlo otra vez.', 'Say it again (you all).']
+              ],
+              note: 'When you attach a pronoun, add an accent to keep the stress: hagan → háganlo.',
+              quiz: { q: '“Do it now!” (tú) ¡___ ahora!', choices: ['Lo haz', 'Hazlo', 'Hácelo'], answer: 1 }
+            },
+            {
+              title: 'ser + participle: son llamados',
+              point: 'ser + a participle describes what is done to someone: ustedes son llamados (you are called). The participle matches like an adjective: llamados, llamadas.',
+              rows: [
+                ['son llamados', 'are called'],
+                ['es amado', 'is loved'],
+                ['fue escrito', 'was written'],
+                ['agradecidos', 'thankful (adjective)']
+              ],
+              examples: [
+                ['Somos llamados a servir.', 'We are called to serve.'],
+                ['El libro fue escrito por Lucas.', 'The book was written by Luke.']
+              ],
+              quiz: { q: '“We are called to love.” Somos ___ a amar.', choices: ['llamamos', 'llamados', 'llamando'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'A parent encouraging the kids to do chores well.', es: 'Todo lo que hagan, háganlo bien.', en: 'Whatever you do, do it well.', parts: [['Todo lo que hagan', 'whatever you do'], ['háganlo bien', 'do it well']], explain: 'todo lo que + subjunctive (hagan) = whatever. háganlo = hagan + lo (it).', more: [['Sin prisa.', 'No rush.'], ['Ayúdense entre ustedes.', 'Help each other.']], reply: ['Sí, mamá.', 'Yes, Mom.'] },
+            { kind: 'Everyday', situation: 'Treating a friend to lunch.', es: 'Pide lo que quieras. Yo invito.', en: 'Order whatever you want. It’s my treat.', parts: [['Pide', 'order'], ['lo que quieras', 'whatever you want'], ['Yo invito', 'it’s my treat']], explain: 'lo que + subjunctive (quieras) = whatever. Yo invito = I’m paying, a very common phrase.', more: [['¿Qué se te antoja?', 'What do you feel like?'], ['Aquí los tacos son buenos.', 'The tacos are good here.']], reply: ['¡Gracias! La próxima invito yo.', 'Thanks! Next time it’s on me.'] },
+            { kind: 'Faith', situation: 'Opening a time of worship.', es: 'Cantemos a Dios con un corazón agradecido.', en: 'Let’s sing to God with a thankful heart.', parts: [['Cantemos', 'let’s sing'], ['a Dios', 'to God'], ['con un corazón agradecido', 'with a thankful heart']], explain: 'Cantemos = let’s sing (the nosotros subjunctive). agradecido = thankful.', more: [['Pónganse de pie.', 'Please stand up.'], ['Demos gracias juntos.', 'Let’s give thanks together.']], reply: ['¡Amén! Vamos a cantar.', 'Amen! Let’s sing.'] },
+            { kind: 'Faith', situation: 'Giving a blessing to friends.', es: 'Que la paz de Cristo gobierne en sus corazones.', en: 'May the peace of Christ rule in your hearts.', parts: [['Que la paz de Cristo', 'may the peace of Christ'], ['gobierne', 'rule'], ['en sus corazones', 'in your hearts']], explain: 'Que + subjunctive (gobierne, from gobernar, e → ie) gives a blessing or a wish.', more: [['Sean siempre agradecidos.', 'Always be thankful.'], ['Dios los bendiga.', 'God bless you all.']], reply: ['Amén, y también en el tuyo.', 'Amen, and in yours too.'] }
+          ],
+          write: {
+            prompt: 'Write a blessing for your friends with que + subjunctive.',
+            frame: 'Que ___ sus ___.',
+            sample: 'Que la alegría de Dios llene sus casas.',
+            sampleEn: 'May God’s joy fill your homes.'
+          }
+        },
+        {
+          id: 'b6_21', num: '6-21', title: 'Quick to listen', refs: 'James 1:19-21', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Santiago+1&version=NTV',
+          goal: 'I can say what I want someone else to do with querer que + subjunctive, describe with adjective + para + infinitive, and give advice with deber.',
+          verses: [
+            { ref: 'Santiago 1:19', es: "Mis amados hermanos, quiero que entiendan lo siguiente: todos ustedes deben ser rápidos para escuchar, lentos para hablar y lentos para enojarse.", en: 'My dear brothers and sisters, I want you to understand this: all of you should be quick to listen, slow to speak and slow to get angry.',
+              gloss: [['Mis amados hermanos', 'my dear brothers and sisters'], ['quiero que', 'I want … to', 'querer', 'present · yo (I)'], ['entiendan', 'you understand', 'entender', 'present subjunctive · ustedes'], ['lo siguiente', 'the following'], ['todos ustedes', 'all of you'], ['deben ser', 'should be', 'deber', 'present · ustedes (you all)'], ['rápidos', 'quick'], ['para escuchar', 'to listen'], ['lentos', 'slow'], ['para hablar', 'to speak'], ['y', 'and'], ['para enojarse', 'to get angry']],
+              explain: { es: 'Escucha mucho, habla poco y no te enojes rápido.', en: 'Listen a lot, speak little and don’t get angry quickly.',
+                words: [['Escucha mucho', 'listen a lot'], ['habla poco', 'speak little'], ['no te enojes rápido', 'don’t get angry quickly']] } },
+            { ref: 'Santiago 1:20', es: "El enojo humano no produce la rectitud que Dios desea.", en: 'Human anger doesn’t produce the righteousness that God wants.',
+              gloss: [['El enojo humano', 'human anger'], ['no produce', 'does not produce', 'producir', 'present · él (it)'], ['la rectitud', 'righteousness, right living'], ['que', 'that'], ['Dios', 'God'], ['desea', 'wants', 'desear', 'present · él (he)']],
+              explain: { es: 'Cuando nos enojamos, no hacemos lo que Dios quiere.', en: 'When we get angry, we don’t do what God wants.',
+                words: [['nos enojamos', 'we get angry'], ['lo que Dios quiere', 'what God wants']] } },
+            { ref: 'Santiago 1:21', es: "Así que quiten de su vida todo lo malo y lo sucio, y acepten con humildad la palabra que Dios les ha sembrado en el corazón, porque tiene el poder para salvar su alma.", en: 'So remove everything bad and dirty from your life, and humbly accept the word God has planted in your heart, because it has the power to save your soul.',
+              gloss: [['Así que', 'so'], ['quiten', 'remove', 'quitar', 'command · ustedes'], ['de su vida', 'from your life'], ['todo lo malo', 'everything bad'], ['y', 'and'], ['lo sucio', 'what is dirty'], ['acepten', 'accept', 'aceptar', 'command · ustedes'], ['con humildad', 'with humility'], ['la palabra', 'the word'], ['que', 'that'], ['Dios', 'God'], ['les ha sembrado', 'has planted (for you)', 'sembrar', 'present perfect · él (he)'], ['en el corazón', 'in the heart'], ['porque', 'because'], ['tiene el poder', 'it has the power', 'tener', 'present · ella (it)'], ['para salvar', 'to save', 'salvar', 'infinitive'], ['su alma', 'your soul']],
+              explain: { es: 'Saca lo malo de tu vida y recibe la palabra de Dios con un corazón humilde.', en: 'Take what is bad out of your life and receive God’s word with a humble heart.',
+                words: [['Saca lo malo', 'take out what is bad'], ['recibe la palabra de Dios', 'receive God’s word'], ['un corazón humilde', 'a humble heart']] } }
+          ],
+          words: [
+            ['rápido', 'quick, fast'],
+            ['lento', 'slow'],
+            ['escuchar', 'to listen'],
+            ['enojarse', 'to get angry'],
+            ['la humildad', 'humility'],
+            ['el alma', 'soul']
+          ],
+          grammar: [
+            {
+              title: 'querer que + subjunctive',
+              point: 'When you want someone else to do something, use querer que + subjunctive: quiero que entiendan (I want you to understand). For yourself, use the infinitive: quiero entender (I want to understand).',
+              rows: [
+                ['quiero que entiendan', 'I want you to understand'],
+                ['quiero que vengas', 'I want you to come'],
+                ['quiero entender', 'I want to understand'],
+                ['Dios desea', 'God wants']
+              ],
+              examples: [
+                ['Quiero que sepas la verdad.', 'I want you to know the truth.'],
+                ['Mi mamá quiere que estudie.', 'My mom wants me to study.']
+              ],
+              quiz: { q: '“I want you to listen.” Quiero que ___.', choices: ['escuchas', 'escuches', 'escuchar'], answer: 1 }
+            },
+            {
+              title: 'adjective + para + infinitive',
+              point: 'rápido / lento para + infinitive = quick / slow to do something: rápidos para escuchar, lentos para hablar y lentos para enojarse. The adjective matches the people: rápidos (plural).',
+              rows: [
+                ['rápidos para escuchar', 'quick to listen'],
+                ['lentos para hablar', 'slow to speak'],
+                ['lentos para enojarse', 'slow to get angry'],
+                ['listo para salir', 'ready to leave']
+              ],
+              examples: [
+                ['Soy lento para despertarme.', 'I’m slow to wake up.'],
+                ['Estamos listos para empezar.', 'We are ready to start.']
+              ],
+              quiz: { q: '“quick to forgive” = rápido ___ perdonar', choices: ['de', 'para', 'a'], answer: 1 }
+            },
+            {
+              title: 'lo + adjective: lo malo, lo sucio',
+              point: 'lo + adjective = the … thing, what is …: todo lo malo y lo sucio (everything bad and dirty), lo siguiente (the following).',
+              rows: [
+                ['lo malo', 'what is bad'],
+                ['lo sucio', 'what is dirty'],
+                ['lo siguiente', 'the following'],
+                ['lo bueno', 'what is good']
+              ],
+              examples: [
+                ['Olvida lo malo.', 'Forget the bad stuff.'],
+                ['Lo siguiente es importante.', 'The following is important.']
+              ],
+              quiz: { q: '“the bad (thing)” = ___ malo', choices: ['el', 'lo', 'la'], answer: 1 }
+            },
+            {
+              title: 'deber + infinitive: should',
+              point: 'deber + infinitive = should, ought to: todos ustedes deben ser rápidos para escuchar (all of you should be quick to listen). It is softer than tener que.',
+              rows: [
+                ['deben ser', 'you should be'],
+                ['debo escuchar', 'I should listen'],
+                ['debes descansar', 'you should rest'],
+                ['no debemos', 'we shouldn’t']
+              ],
+              examples: [
+                ['Debes tomar agua.', 'You should drink water.'],
+                ['No debo comer tanto.', 'I shouldn’t eat so much.']
+              ],
+              quiz: { q: '“You should rest.” ___ descansar.', choices: ['Debes', 'Tienes', 'Quieres'], answer: 0 }
+            },
+            {
+              title: 'el alma: el before a stressed a',
+              point: 'Feminine nouns that start with a stressed a use el in the singular: el alma (the soul), el agua (the water). They are still feminine: el agua fría, las almas.',
+              rows: [
+                ['el alma', 'the soul'],
+                ['el agua', 'the water'],
+                ['el águila', 'the eagle'],
+                ['las almas', 'the souls']
+              ],
+              examples: [
+                ['El agua está fría.', 'The water is cold.'],
+                ['Mi alma te alaba.', 'My soul praises you.']
+              ],
+              note: 'les ha sembrado en el corazón = has planted in your heart (les = for you).',
+              quiz: { q: '“the soul” = ___ alma', choices: ['la', 'el', 'lo'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Asking a coworker for attention.', es: 'Quiero que me escuches un momento, por favor.', en: 'I want you to listen to me for a moment, please.', parts: [['Quiero que', 'I want'], ['me escuches', 'you to listen to me'], ['un momento', 'for a moment'], ['por favor', 'please']], explain: 'querer que + subjunctive (escuches) when you want someone else to do something.', more: [['¿Tienes un minuto?', 'Do you have a minute?'], ['Es importante.', 'It’s important.']], reply: ['Claro, te escucho.', 'Sure, I’m listening.'] },
+            { kind: 'Everyday', situation: 'Giving advice to a friend who is sick.', es: 'Debes descansar y tomar mucha agua.', en: 'You should rest and drink a lot of water.', parts: [['Debes descansar', 'you should rest'], ['y tomar mucha agua', 'and drink a lot of water']], explain: 'deber + infinitive = should. One deber covers both verbs (descansar, tomar).', more: [['Cuídate mucho.', 'Take good care of yourself.'], ['¿Quieres sopa?', 'Do you want soup?']], reply: ['Gracias, eso haré.', 'Thanks, I’ll do that.'] },
+            { kind: 'Faith', situation: 'Thinking it over after an argument.', es: 'Quiero ser rápido para escuchar y lento para enojarme.', en: 'I want to be quick to listen and slow to get angry.', parts: [['Quiero ser', 'I want to be'], ['rápido para escuchar', 'quick to listen'], ['y lento para enojarme', 'and slow to get angry']], explain: 'adjective + para + infinitive. enojarme = enojarse with me. A woman says rápida and lenta.', more: [['Hablo demasiado rápido.', 'I speak too fast.'], ['Necesito más paciencia.', 'I need more patience.']], reply: ['Todos estamos aprendiendo.', 'We’re all learning.'] },
+            { kind: 'Faith', situation: 'Talking about reading the Bible.', es: 'La palabra de Dios tiene poder para cambiar mi vida.', en: 'God’s word has the power to change my life.', parts: [['La palabra de Dios', 'God’s word'], ['tiene poder', 'has power'], ['para cambiar mi vida', 'to change my life']], explain: 'tener poder para + infinitive = to have the power to. la palabra = the word.', more: [['La leo cada mañana.', 'I read it every morning.'], ['Me da paz.', 'It gives me peace.']], reply: ['A mí también me ha cambiado.', 'It has changed me too.'] }
+          ],
+          write: {
+            prompt: 'Write what you want someone to do, using quiero que + subjunctive.',
+            frame: 'Quiero que ___.',
+            sample: 'Quiero que mi familia sepa que la amo.',
+            sampleEn: 'I want my family to know that I love them.'
+          }
+        },
+        {
+          id: 'b6_22', num: '6-22', title: 'Doers of the word', refs: 'James 1:22-24', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Santiago+1&version=NTV',
+          goal: 'I can use reflexive verbs for daily actions (me miro, me olvido), replace nouns with lo / la, and ask what someone is like with ¿Cómo es?',
+          verses: [
+            { ref: 'Santiago 1:22', es: "No solo escuchen la palabra de Dios; tienen que ponerla en práctica. De lo contrario, solamente se engañan a sí mismos.", en: 'Don’t just listen to God’s word; you have to put it into practice. Otherwise, you are only fooling yourselves.',
+              gloss: [['No solo', 'not only'], ['escuchen', 'listen to', 'escuchar', 'command · ustedes'], ['la palabra de Dios', 'God’s word'], ['tienen que', 'you have to', 'tener', 'present · ustedes (you all)'], ['ponerla en práctica', 'put it into practice', 'poner', 'infinitive + la'], ['De lo contrario', 'otherwise'], ['solamente', 'only'], ['se engañan', 'you fool', 'engañarse', 'present · ustedes (you all)'], ['a sí mismos', 'yourselves']],
+              explain: { es: 'Escuchar la Biblia es bueno, pero también hay que vivirla.', en: 'Listening to the Bible is good, but you also have to live it.',
+                words: [['Escuchar la Biblia', 'listening to the Bible'], ['hay que vivirla', 'you have to live it']] } },
+            { ref: 'Santiago 1:23', es: "Pues, si escuchas la palabra pero no la obedeces, sería como ver tu cara en un espejo;", en: 'For if you listen to the word but don’t obey it, it would be like seeing your face in a mirror;',
+              gloss: [['Pues', 'for'], ['si', 'if'], ['escuchas', 'you listen to', 'escuchar', 'present · tú (you)'], ['la palabra', 'the word'], ['pero', 'but'], ['no la obedeces', 'you don’t obey it', 'obedecer', 'present · tú (you)'], ['sería', 'it would be', 'ser', 'conditional · él (it)'], ['como', 'like'], ['ver', 'seeing', 'ver', 'infinitive'], ['tu cara', 'your face'], ['en un espejo', 'in a mirror']],
+              explain: { es: 'Oír y no obedecer es como mirarte en un espejo sin cambiar nada.', en: 'Hearing and not obeying is like looking at yourself in a mirror without changing anything.',
+                words: [['Oír y no obedecer', 'hearing and not obeying'], ['un espejo', 'a mirror'], ['sin cambiar nada', 'without changing anything']] } },
+            { ref: 'Santiago 1:24', es: "te ves a ti mismo, luego te alejas y te olvidas cómo eres.", en: 'you see yourself, then you walk away and forget what you look like.',
+              gloss: [['te ves', 'you see', 'verse', 'present · tú (you)'], ['a ti mismo', 'yourself'], ['luego', 'then'], ['te alejas', 'you walk away', 'alejarse', 'present · tú (you)'], ['y', 'and'], ['te olvidas', 'you forget', 'olvidarse', 'present · tú (you)'], ['cómo eres', 'what you are like', 'ser', 'present · tú (you)']],
+              explain: { es: 'Te miras, te vas y olvidas todo. Así es oír sin hacer.', en: 'You look at yourself, you leave and you forget everything. That’s what hearing without doing is like.',
+                words: [['Te miras', 'you look at yourself'], ['te vas', 'you leave'], ['oír sin hacer', 'hearing without doing']] } }
+          ],
+          words: [
+            ['poner en práctica', 'to put into practice'],
+            ['obedecer', 'to obey'],
+            ['el espejo', 'mirror'],
+            ['la cara', 'face'],
+            ['olvidarse de', 'to forget'],
+            ['engañarse', 'to fool oneself']
+          ],
+          grammar: [
+            {
+              title: 'Reflexive verbs for daily actions',
+              point: 'Many everyday actions are reflexive: verse (see yourself), alejarse (walk away), olvidarse (forget). The pronoun matches the person: te ves, te alejas, te olvidas (you).',
+              rows: [
+                ['te ves', 'you see yourself'],
+                ['te alejas', 'you walk away'],
+                ['te olvidas', 'you forget'],
+                ['me miro', 'I look at myself']
+              ],
+              examples: [
+                ['Me miro en el espejo.', 'I look at myself in the mirror.'],
+                ['Siempre me olvido de las llaves.', 'I always forget my keys.']
+              ],
+              quiz: { q: '“You forget everything.” ___ olvidas de todo.', choices: ['Te', 'Se', 'Me'], answer: 0 }
+            },
+            {
+              title: 'lo / la: it',
+              point: 'la (it) replaces a feminine noun like la palabra: ponerla en práctica (put it into practice), no la obedeces (you don’t obey it). lo replaces a masculine noun. Attach it to an infinitive or put it before a conjugated verb.',
+              rows: [
+                ['ponerla en práctica', 'put it into practice'],
+                ['no la obedeces', 'you don’t obey it'],
+                ['la leo', 'I read it (f)'],
+                ['lo veo', 'I see it (m)']
+              ],
+              examples: [
+                ['¿La Biblia? La leo cada día.', 'The Bible? I read it every day.'],
+                ['¿El libro? No lo tengo.', 'The book? I don’t have it.']
+              ],
+              quiz: { q: '“The word? I obey it.” ¿La palabra? ___ obedezco.', choices: ['Lo', 'La', 'Le'], answer: 1 }
+            },
+            {
+              title: 'a mí mismo / a ti mismo: myself, yourself',
+              point: 'mismo adds “-self” for emphasis: te ves a ti mismo (you see yourself), se engañan a sí mismos (you fool yourselves). It matches gender and number: a sí misma, a sí mismos.',
+              rows: [
+                ['a sí mismos', 'yourselves, themselves'],
+                ['a ti mismo', 'yourself'],
+                ['a mí mismo', 'myself'],
+                ['a sí misma', 'herself']
+              ],
+              examples: [
+                ['Háblate a ti mismo con amor.', 'Talk to yourself with love.'],
+                ['Se engaña a sí mismo.', 'He fools himself.']
+              ],
+              quiz: { q: '“I fool myself.” Me engaño a ___.', choices: ['ti mismo', 'mí mismo', 'sí mismo'], answer: 1 }
+            },
+            {
+              title: 'no solo … / de lo contrario',
+              point: 'No solo + verb = don’t only …: No solo escuchen (Don’t just listen). no solo … sino también = not only … but also. de lo contrario = otherwise.',
+              rows: [
+                ['no solo escuchen', 'don’t just listen'],
+                ['no solo … sino también', 'not only … but also'],
+                ['de lo contrario', 'otherwise'],
+                ['tienen que', 'you have to']
+              ],
+              examples: [
+                ['No solo canta, sino también baila.', 'She not only sings but also dances.'],
+                ['Apúrate; de lo contrario, llegamos tarde.', 'Hurry; otherwise, we’ll be late.']
+              ],
+              quiz: { q: '“Hurry; otherwise we’ll be late.” Apúrate; de lo ___, llegamos tarde.', choices: ['contrario', 'cambio', 'siguiente'], answer: 0 }
+            },
+            {
+              title: '¿Cómo es? — what someone is like',
+              point: 'cómo + ser asks what someone is like: cómo eres (what you are like). cómo + estar asks how someone is right now. Question words keep their accent inside a sentence: te olvidas cómo eres.',
+              rows: [
+                ['cómo eres', 'what you are like'],
+                ['¿Cómo eres?', 'what are you like?'],
+                ['¿Cómo estás?', 'how are you (now)?'],
+                ['sé dónde vive', 'I know where he lives']
+              ],
+              examples: [
+                ['No sé cómo se llama.', 'I don’t know what his name is.'],
+                ['¿Cómo es tu mamá?', 'What is your mom like?']
+              ],
+              note: 'sería = it would be (conditional of ser).',
+              quiz: { q: '“What is your brother like?” ¿Cómo ___ tu hermano?', choices: ['está', 'es', 'son'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Looking for your keys again.', es: 'Siempre me olvido de dónde pongo las llaves.', en: 'I always forget where I put my keys.', parts: [['Siempre me olvido', 'I always forget'], ['de dónde', 'where'], ['pongo las llaves', 'I put my keys']], explain: 'olvidarse de = to forget. dónde has an accent because it is a question word inside the sentence.', more: [['¿Las has visto?', 'Have you seen them?'], ['Las dejé aquí.', 'I left them here.']], reply: ['Están en la mesa.', 'They’re on the table.'] },
+            { kind: 'Everyday', situation: 'Asking about a new friend.', es: '¿Cómo es tu nueva amiga? Es muy simpática.', en: 'What is your new friend like? She’s very nice.', parts: [['¿Cómo es', 'what is … like'], ['tu nueva amiga?', 'your new friend?'], ['Es muy simpática', 'she’s very nice']], explain: '¿Cómo es? asks about character (ser). ¿Cómo está? asks how someone is feeling right now.', more: [['Es alta y divertida.', 'She’s tall and fun.'], ['Te va a caer bien.', 'You’re going to like her.']], reply: ['¡Quiero conocerla!', 'I want to meet her!'] },
+            { kind: 'Faith', situation: 'Making a resolution after a sermon.', es: 'No solo quiero escuchar la palabra; quiero ponerla en práctica.', en: 'I don’t just want to hear the word; I want to put it into practice.', parts: [['No solo quiero escuchar la palabra', 'I don’t just want to hear the word'], ['quiero ponerla en práctica', 'I want to put it into practice']], explain: 'la attached to poner replaces la palabra. poner en práctica = to put into practice.', more: [['Empiezo hoy.', 'I’m starting today.'], ['¿Me ayudas a recordar?', 'Will you help me remember?']], reply: ['Sí, te pregunto el domingo.', 'Yes, I’ll ask you on Sunday.'] },
+            { kind: 'Faith', situation: 'Being honest in a small group.', es: 'A veces me engaño a mí mismo. Escucho, pero no obedezco.', en: 'Sometimes I fool myself. I listen, but I don’t obey.', parts: [['A veces', 'sometimes'], ['me engaño a mí mismo', 'I fool myself'], ['Escucho, pero no obedezco', 'I listen, but I don’t obey']], explain: 'a mí mismo = myself (a woman says a mí misma). obedecer becomes obedezco in the yo form.', more: [['Quiero cambiar.', 'I want to change.'], ['Oren por mí.', 'Pray for me.']], reply: ['Gracias por ser honesto.', 'Thanks for being honest.'] }
+          ],
+          write: {
+            prompt: 'Write something you hear but forget to do, and what you will do today.',
+            frame: 'A veces escucho ___, pero me olvido de ___. Hoy voy a ___.',
+            sample: 'A veces escucho que debo descansar, pero me olvido de dormir temprano. Hoy voy a apagar el teléfono.',
+            sampleEn: 'Sometimes I hear that I should rest, but I forget to sleep early. Today I’m going to turn off my phone.'
+          }
+        },
+        {
+          id: 'b6_23', num: '6-23', title: 'Real faith', refs: 'James 1:25-27', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Santiago+1&version=NTV',
+          goal: 'I can use si + present with the future, say what makes me feel something (me hace feliz), and use verbs with fixed prepositions like ocuparse de and consistir en.',
+          verses: [
+            { ref: 'Santiago 1:25', es: "Pero si miras atentamente en la ley perfecta que te hace libre y la pones en práctica y no olvidas lo que escuchaste, entonces Dios te bendecirá por tu obediencia.", en: 'But if you look closely into the perfect law that sets you free, and you put it into practice and don’t forget what you heard, then God will bless you for your obedience.',
+              gloss: [['Pero', 'but'], ['si', 'if'], ['miras', 'you look', 'mirar', 'present · tú (you)'], ['atentamente', 'closely'], ['en la ley perfecta', 'into the perfect law'], ['que', 'that'], ['te hace libre', 'makes you free', 'hacer', 'present · ella (it)'], ['y', 'and'], ['la pones en práctica', 'you put it into practice', 'poner', 'present · tú (you)'], ['no olvidas', 'you don’t forget', 'olvidar', 'present · tú (you)'], ['lo que', 'what'], ['escuchaste', 'you heard', 'escuchar', 'preterite · tú (you)'], ['entonces', 'then'], ['Dios', 'God'], ['te bendecirá', 'will bless you', 'bendecir', 'future · él (he)'], ['por tu obediencia', 'for your obedience']],
+              explain: { es: 'Si lees la palabra de Dios y la vives, Dios te bendice.', en: 'If you read God’s word and live it, God blesses you.',
+                words: [['lees la palabra de Dios', 'you read God’s word'], ['la vives', 'you live it'], ['Dios te bendice', 'God blesses you']] } },
+            { ref: 'Santiago 1:26', es: "Si afirmas ser religioso pero no controlas tu lengua, te engañas a ti mismo y tu religión no vale nada.", en: 'If you claim to be religious but don’t control your tongue, you are fooling yourself, and your religion is worth nothing.',
+              gloss: [['Si', 'if'], ['afirmas', 'you claim', 'afirmar', 'present · tú (you)'], ['ser religioso', 'to be religious', 'ser', 'infinitive'], ['pero', 'but'], ['no controlas', 'you don’t control', 'controlar', 'present · tú (you)'], ['tu lengua', 'your tongue'], ['te engañas', 'you fool', 'engañarse', 'present · tú (you)'], ['a ti mismo', 'yourself'], ['y', 'and'], ['tu religión', 'your religion'], ['no vale nada', 'is worth nothing', 'valer', 'present · ella (it)']],
+              explain: { es: 'Si hablas mal de otros, tu fe no sirve de mucho.', en: 'If you speak badly of others, your faith isn’t worth much.',
+                words: [['hablas mal de otros', 'you speak badly of others'], ['tu fe', 'your faith'], ['no sirve de mucho', 'isn’t worth much']] } },
+            { ref: 'Santiago 1:27', es: "La religión pura y verdadera a los ojos de Dios Padre consiste en ocuparse de los huérfanos y de las viudas en sus aflicciones, y no dejar que el mundo te corrompa.", en: 'Pure and true religion in the eyes of God the Father means caring for orphans and widows in their troubles, and not letting the world corrupt you.',
+              gloss: [['La religión', 'religion'], ['pura', 'pure'], ['y', 'and'], ['verdadera', 'true'], ['a los ojos de', 'in the eyes of'], ['Dios Padre', 'God the Father'], ['consiste en', 'consists of', 'consistir', 'present · ella (it)'], ['ocuparse de', 'taking care of', 'ocuparse', 'infinitive · reflexive verb'], ['los huérfanos', 'orphans'], ['de las viudas', 'of widows'], ['en sus aflicciones', 'in their troubles'], ['no dejar que', 'not letting', 'dejar', 'infinitive'], ['el mundo', 'the world'], ['te corrompa', 'corrupts you', 'corromper', 'present subjunctive · él (it)']],
+              explain: { es: 'La fe verdadera ayuda a los que sufren y vive limpia en el mundo.', en: 'True faith helps those who suffer and lives clean in the world.',
+                words: [['La fe verdadera', 'true faith'], ['ayuda a los que sufren', 'helps those who suffer'], ['vive limpia', 'lives clean']] } }
+          ],
+          words: [
+            ['la ley', 'law'],
+            ['libre', 'free'],
+            ['la lengua', 'tongue; language'],
+            ['ocuparse de', 'to take care of'],
+            ['el huérfano', 'orphan'],
+            ['la viuda', 'widow']
+          ],
+          grammar: [
+            {
+              title: 'si + present → future',
+              point: 'For a real condition, use si + present, then the future for the result: si la pones en práctica… Dios te bendecirá (if you put it into practice… God will bless you). Never use the future after si.',
+              rows: [
+                ['si miras', 'if you look'],
+                ['Dios te bendecirá', 'God will bless you'],
+                ['si estudias, aprenderás', 'if you study, you’ll learn'],
+                ['si llueve, no iremos', 'if it rains, we won’t go']
+              ],
+              examples: [
+                ['Si vienes, te presentaré a mi familia.', 'If you come, I’ll introduce you to my family.'],
+                ['Si oras, tendrás paz.', 'If you pray, you’ll have peace.']
+              ],
+              quiz: { q: '“If you call me, I will come.” Si me llamas, ___.', choices: ['vengo', 'vendré', 'vendría'], answer: 1 }
+            },
+            {
+              title: 'hacer + adjective: makes you …',
+              point: 'hacer + person + adjective = to make someone …: la ley perfecta que te hace libre (the perfect law that makes you free).',
+              rows: [
+                ['te hace libre', 'makes you free'],
+                ['me hace feliz', 'makes me happy'],
+                ['nos hace fuertes', 'makes us strong'],
+                ['la hace sonreír', 'makes her smile']
+              ],
+              examples: [
+                ['La música me hace feliz.', 'Music makes me happy.'],
+                ['Tu amistad me hace bien.', 'Your friendship is good for me.']
+              ],
+              quiz: { q: '“You make me happy.” Me ___ feliz.', choices: ['haces', 'eres', 'das'], answer: 0 }
+            },
+            {
+              title: 'Verbs with fixed prepositions',
+              point: 'Some verbs always take the same small word: ocuparse de (take care of), consistir en (consist of). afirmar + infinitive = claim to: afirmas ser religioso.',
+              rows: [
+                ['ocuparse de', 'to take care of'],
+                ['consistir en', 'to consist of'],
+                ['afirmar ser', 'to claim to be'],
+                ['a los ojos de', 'in the eyes of']
+              ],
+              examples: [
+                ['Yo me ocupo de la comida.', 'I’ll take care of the food.'],
+                ['El trabajo consiste en ayudar.', 'The job consists of helping.']
+              ],
+              quiz: { q: '“I’ll take care of the kids.” Me ocupo ___ los niños.', choices: ['en', 'de', 'a'], answer: 1 }
+            },
+            {
+              title: 'no dejar que + subjunctive',
+              point: 'dejar que (let) is followed by the subjunctive: no dejar que el mundo te corrompa (not letting the world corrupt you). corromper → corrompa.',
+              rows: [
+                ['no dejar que el mundo te corrompa', 'not letting the world corrupt you'],
+                ['corromper → corrompa', 'subjunctive (-er → -a)'],
+                ['no dejes que te engañen', 'don’t let them fool you'],
+                ['deja que te ayude', 'let me help you']
+              ],
+              examples: [
+                ['No dejes que te desanimen.', 'Don’t let them discourage you.'],
+                ['No dejo que mis hijos vean eso.', 'I don’t let my kids watch that.']
+              ],
+              quiz: { q: '“Don’t let it change you.” No dejes que te ___.', choices: ['cambia', 'cambie', 'cambiar'], answer: 1 }
+            },
+            {
+              title: 'Adjectives with feminine nouns',
+              point: 'la ley and la religión are feminine, so their adjectives end in -a: la ley perfecta, la religión pura y verdadera. An adjective ending in -e, like libre, stays the same for both.',
+              rows: [
+                ['la ley perfecta', 'the perfect law'],
+                ['la religión pura', 'pure religion'],
+                ['verdadera', 'true (f)'],
+                ['libre', 'free (m / f)']
+              ],
+              examples: [
+                ['Es una amistad verdadera.', 'It’s a true friendship.'],
+                ['Soy libre.', 'I am free.']
+              ],
+              note: 'la lengua = tongue, and also language: la lengua española.',
+              quiz: { q: '“a true friend (f)” = una amiga ___', choices: ['verdadero', 'verdadera', 'verdaderos'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Dividing tasks for a party.', es: 'Yo me ocupo de la comida. ¿Tú te ocupas de la música?', en: 'I’ll take care of the food. Will you take care of the music?', parts: [['Yo me ocupo de la comida', 'I’ll take care of the food'], ['¿Tú te ocupas de la música?', 'will you take care of the music?']], explain: 'ocuparse de = to take care of. The present tense is used here for a plan.', more: [['Yo traigo los platos.', 'I’ll bring the plates.'], ['¿Qué falta?', 'What’s missing?']], reply: ['Sí, yo me ocupo.', 'Yes, I’ll take care of it.'] },
+            { kind: 'Everyday', situation: 'Telling someone what makes you happy.', es: 'Pasar tiempo con mi familia me hace feliz.', en: 'Spending time with my family makes me happy.', parts: [['Pasar tiempo', 'spending time'], ['con mi familia', 'with my family'], ['me hace feliz', 'makes me happy']], explain: 'An infinitive (pasar) can be the subject, like “spending” in English. hacer + me + adjective = makes me …', more: [['¿Y a ti qué te hace feliz?', 'And what makes you happy?'], ['Me encanta cocinar.', 'I love cooking.']], reply: ['A mí me hace feliz la música.', 'Music makes me happy.'] },
+            { kind: 'Faith', situation: 'Planning a visit to a widow from church.', es: 'Vamos a visitar a la hermana Rosa. Ella es viuda y está sola.', en: 'Let’s visit Sister Rosa. She’s a widow and she’s alone.', parts: [['Vamos a visitar', 'let’s visit'], ['a la hermana Rosa', 'Sister Rosa'], ['Ella es viuda', 'she’s a widow'], ['y está sola', 'and she’s alone']], explain: 'Vamos a + infinitive = let’s. ser viuda (who she is) but estar sola (her situation now).', more: [['Le llevamos pan.', 'We’ll bring her bread.'], ['¿Vienes con nosotros?', 'Are you coming with us?']], reply: ['Sí, me encantaría ir.', 'Yes, I would love to go.'] },
+            { kind: 'Faith', situation: 'Talking about controlling your words.', es: 'Si no controlo mi lengua, mi fe no vale nada.', en: 'If I don’t control my tongue, my faith is worth nothing.', parts: [['Si no controlo mi lengua', 'if I don’t control my tongue'], ['mi fe', 'my faith'], ['no vale nada', 'is worth nothing']], explain: 'si + present for a real condition. no vale nada = is worth nothing (no … nada).', more: [['Quiero hablar con amor.', 'I want to speak with love.'], ['Pienso antes de hablar.', 'I think before I speak.']], reply: ['Es difícil, pero Dios ayuda.', 'It’s hard, but God helps.'] }
+          ],
+          write: {
+            prompt: 'Write a real condition with si + present and a result in the future.',
+            frame: 'Si ___, ___.',
+            sample: 'Si oro cada mañana, tendré más paz.',
+            sampleEn: 'If I pray every morning, I will have more peace.'
+          }
+        },
+        {
+          id: 'b6_24', num: '6-24', title: 'God is love', refs: '1 John 4:7-9', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=1+Juan+4&version=NTV',
+          goal: 'I can say “keep doing” with seguir + gerund, attach pronouns to a gerund (amándonos), use el que / los que, and choose between conocer and saber.',
+          verses: [
+            { ref: '1 Juan 4:7', es: "Queridos amigos, sigamos amándonos unos a otros, porque el amor viene de Dios. Todo el que ama es un hijo de Dios y conoce a Dios;", en: 'Dear friends, let’s keep loving one another, because love comes from God. Everyone who loves is a child of God and knows God;',
+              gloss: [['Queridos amigos', 'dear friends'], ['sigamos', 'let’s keep', 'seguir', 'command · nosotros (let’s)'], ['amándonos', 'loving (each other)', 'amarse', 'gerund (-ing) + nos'], ['unos a otros', 'one another'], ['porque', 'because'], ['el amor', 'love'], ['viene', 'comes', 'venir', 'present · él (it)'], ['de Dios', 'from God'], ['Todo el que', 'everyone who'], ['ama', 'loves', 'amar', 'present · él (he)'], ['es', 'is', 'ser', 'present · él (he)'], ['un hijo de Dios', 'a child of God'], ['y', 'and'], ['conoce', 'knows', 'conocer', 'present · él (he)'], ['a Dios', 'God']],
+              explain: { es: 'El amor nace en Dios. Cuando amamos, mostramos que somos de su familia.', en: 'Love is born in God. When we love, we show that we belong to his family.',
+                words: [['nace en Dios', 'is born in God'], ['Cuando amamos', 'when we love'], ['somos de su familia', 'we belong to his family']] } },
+            { ref: '1 Juan 4:8', es: "pero el que no ama no conoce a Dios, porque Dios es amor.", en: 'but whoever does not love does not know God, because God is love.',
+              gloss: [['pero', 'but'], ['el que', 'the one who'], ['no ama', 'does not love', 'amar', 'present · él (he)'], ['no conoce', 'does not know', 'conocer', 'present · él (he)'], ['a Dios', 'God'], ['porque', 'because'], ['Dios', 'God'], ['es', 'is', 'ser', 'present · él (he)'], ['amor', 'love']],
+              explain: { es: 'Dios es amor. Si no amamos, no conocemos bien a Dios.', en: 'God is love. If we don’t love, we don’t really know God.',
+                words: [['Dios es amor', 'God is love'], ['Si no amamos', 'if we don’t love'], ['no conocemos bien', 'we don’t really know']] } },
+            { ref: '1 Juan 4:9', es: "Dios mostró cuánto nos ama al enviar a su único Hijo al mundo, para que tengamos vida eterna por medio de él.", en: 'God showed how much he loves us by sending his only Son into the world, so that we might have eternal life through him.',
+              gloss: [['Dios', 'God'], ['mostró', 'showed', 'mostrar', 'preterite · él (he)'], ['cuánto', 'how much'], ['nos ama', 'he loves us', 'amar', 'present · él (he)'], ['al enviar', 'by sending', 'enviar', 'al + infinitive'], ['a su único Hijo', 'his only Son'], ['al mundo', 'into the world'], ['para que', 'so that'], ['tengamos', 'we may have', 'tener', 'present subjunctive · nosotros (we)'], ['vida eterna', 'eternal life'], ['por medio de él', 'through him']],
+              explain: { es: 'Dios nos mostró su amor cuando envió a Jesús para darnos vida.', en: 'God showed us his love when he sent Jesus to give us life.',
+                words: [['nos mostró su amor', 'showed us his love'], ['envió a Jesús', 'sent Jesus'], ['para darnos vida', 'to give us life']] } }
+          ],
+          words: [
+            ['querido', 'dear'],
+            ['amar', 'to love'],
+            ['conocer', 'to know (a person)'],
+            ['mostrar', 'to show'],
+            ['enviar', 'to send'],
+            ['la vida eterna', 'eternal life']
+          ],
+          grammar: [
+            {
+              title: 'seguir + gerund: keep doing',
+              point: 'seguir + gerund (-ando / -iendo) = keep doing, still be doing: sigamos amándonos (let’s keep loving one another). seguir changes e → i: sigo, sigues, sigue.',
+              rows: [
+                ['sigamos amándonos', 'let’s keep loving one another'],
+                ['sigo trabajando', 'I keep working, I’m still working'],
+                ['siguen orando', 'they keep praying'],
+                ['sigue lloviendo', 'it keeps raining']
+              ],
+              examples: [
+                ['Sigue intentando.', 'Keep trying.'],
+                ['Seguimos aprendiendo español.', 'We’re still learning Spanish.']
+              ],
+              quiz: { q: '“Keep trying!” ¡Sigue ___!', choices: ['intentar', 'intentando', 'intentado'], answer: 1 }
+            },
+            {
+              title: 'Gerund + pronoun: amándonos',
+              point: 'A pronoun can be attached to the end of a gerund, with an accent to keep the stress: amando + nos → amándonos (loving each other), ayudando + te → ayudándote.',
+              rows: [
+                ['amándonos', 'loving each other'],
+                ['ayudándote', 'helping you'],
+                ['diciéndole', 'telling him'],
+                ['mirándome', 'looking at me']
+              ],
+              examples: [
+                ['Estoy esperándote.', 'I’m waiting for you.'],
+                ['Sigan amándose.', 'Keep loving each other.']
+              ],
+              quiz: { q: '“I’m calling you.” Estoy ___.', choices: ['llamándote', 'te llamando', 'llamarte'], answer: 0 }
+            },
+            {
+              title: 'el que / todo el que: the one who',
+              point: 'el que = the one who, whoever: el que no ama no conoce a Dios. todo el que = everyone who. It changes with gender and number: la que, los que, las que.',
+              rows: [
+                ['el que no ama', 'whoever does not love'],
+                ['todo el que ama', 'everyone who loves'],
+                ['la que', 'the one (f) who'],
+                ['los que', 'those who']
+              ],
+              examples: [
+                ['El que busca, encuentra.', 'Whoever seeks, finds.'],
+                ['Los que quieran pueden quedarse.', 'Those who want can stay.']
+              ],
+              quiz: { q: '“Those who love know God.” ___ aman conocen a Dios.', choices: ['El que', 'Los que', 'Lo que'], answer: 1 }
+            },
+            {
+              title: 'conocer or saber?',
+              point: 'conocer = to know a person or place, to be familiar with (with a before people): conoce a Dios. saber = to know a fact or how to do something: sé la respuesta.',
+              rows: [
+                ['conoce a Dios', 'knows God'],
+                ['conozco a María', 'I know María'],
+                ['sé la respuesta', 'I know the answer'],
+                ['sé nadar', 'I know how to swim']
+              ],
+              examples: [
+                ['¿Conoces a mi hermano?', 'Do you know my brother?'],
+                ['No sé dónde está.', 'I don’t know where he is.']
+              ],
+              quiz: { q: '“Do you know Juan?” (tú) ¿___ a Juan?', choices: ['Sabes', 'Conoces', 'Sabe'], answer: 1 }
+            },
+            {
+              title: 'cuánto, al + infinitive, para que',
+              point: 'cuánto = how much: mostró cuánto nos ama. al + infinitive = by / when doing: al enviar (by sending). para que + subjunctive = so that: para que tengamos vida (so that we may have life).',
+              rows: [
+                ['cuánto nos ama', 'how much he loves us'],
+                ['al enviar', 'by sending'],
+                ['para que tengamos', 'so that we may have'],
+                ['su único Hijo', 'his only Son']
+              ],
+              examples: [
+                ['No sabes cuánto te quiero.', 'You don’t know how much I love you.'],
+                ['Te lo doy para que lo uses.', 'I’m giving it to you so you can use it.']
+              ],
+              note: 'Queridos amigos = Dear friends, a warm way to start a message. To one woman: Querida amiga.',
+              quiz: { q: '“so that we may have life” = para que ___ vida', choices: ['tenemos', 'tengamos', 'tener'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Encouraging a friend who is learning to drive.', es: 'Sigue practicando. Cada día manejas mejor.', en: 'Keep practicing. You drive better every day.', parts: [['Sigue practicando', 'keep practicing'], ['Cada día', 'every day'], ['manejas mejor', 'you drive better']], explain: 'seguir + gerund (practicando) = keep doing. manejar = to drive in Mexico.', more: [['¡Vas muy bien!', 'You’re doing great!'], ['Poco a poco.', 'Little by little.']], reply: ['Gracias por tu paciencia.', 'Thanks for your patience.'] },
+            { kind: 'Everyday', situation: 'Introducing a friend at a party.', es: '¿Conoces a mi amiga Ana? Es de Guadalajara.', en: 'Do you know my friend Ana? She’s from Guadalajara.', parts: [['¿Conoces a mi amiga Ana?', 'do you know my friend Ana?'], ['Es de Guadalajara', 'she’s from Guadalajara']], explain: 'conocer + a for people. ser de = to be from (a place).', more: [['Te presento a Ana.', 'Let me introduce Ana.'], ['Mucho gusto.', 'Nice to meet you.']], reply: ['¡Mucho gusto, Ana!', 'Nice to meet you, Ana!'] },
+            { kind: 'Faith', situation: 'Writing a message to your church group.', es: 'Queridos amigos, sigamos amándonos unos a otros.', en: 'Dear friends, let’s keep loving one another.', parts: [['Queridos amigos', 'dear friends'], ['sigamos', 'let’s keep'], ['amándonos unos a otros', 'loving one another']], explain: 'sigamos = let’s keep (from seguir). amándonos = amando + nos, with an added accent.', more: [['Dios es amor.', 'God is love.'], ['Los quiero mucho.', 'I love you all very much.']], reply: ['¡Amén! Nosotros también te queremos.', 'Amen! We love you too.'] },
+            { kind: 'Faith', situation: 'Explaining the gospel simply to a friend.', es: 'Dios nos ama tanto que envió a su Hijo.', en: 'God loves us so much that he sent his Son.', parts: [['Dios nos ama tanto', 'God loves us so much'], ['que envió a su Hijo', 'that he sent his Son']], explain: 'tanto que = so much that. envió is the él preterite of enviar.', more: [['Él te ama a ti también.', 'He loves you too.'], ['Por medio de él tenemos vida.', 'Through him we have life.']], reply: ['Quiero saber más.', 'I want to know more.'] }
+          ],
+          write: {
+            prompt: 'Write a short message that starts with Queridos amigos and uses seguir + gerund.',
+            frame: 'Queridos amigos, sigamos ___.',
+            sample: 'Queridos amigos, sigamos orando unos por otros.',
+            sampleEn: 'Dear friends, let’s keep praying for one another.'
+          }
+        },
+        {
+          id: 'b6_25', num: '6-25', title: 'Love one another', refs: '1 John 4:10-12', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=1+Juan+4&version=NTV',
+          goal: 'I can tell what someone did with the preterite (amó, envió), say “each other” with nos amamos, use negatives like nadie and jamás, and link ideas with ya que and por eso.',
+          verses: [
+            { ref: '1 Juan 4:10', es: "En esto consiste el amor verdadero: no en que nosotros hayamos amado a Dios, sino en que él nos amó a nosotros y envió a su Hijo como sacrificio para quitar nuestros pecados.", en: 'This is what real love is: not that we have loved God, but that he loved us and sent his Son as a sacrifice to take away our sins.',
+              gloss: [['En esto', 'in this'], ['consiste', 'consists', 'consistir', 'present · él (it)'], ['el amor verdadero', 'true love'], ['no en que', 'not in that'], ['nosotros', 'we'], ['hayamos amado', 'we have loved', 'amar', 'present perfect subjunctive · nosotros (we)'], ['a Dios', 'God'], ['sino en que', 'but in that'], ['él', 'he'], ['nos amó', 'loved us', 'amar', 'preterite · él (he)'], ['a nosotros', 'us'], ['y', 'and'], ['envió', 'sent', 'enviar', 'preterite · él (he)'], ['a su Hijo', 'his Son'], ['como sacrificio', 'as a sacrifice'], ['para quitar', 'to take away', 'quitar', 'infinitive'], ['nuestros pecados', 'our sins']],
+              explain: { es: 'El amor verdadero empezó con Dios, no con nosotros. Él dio a Jesús por nuestros pecados.', en: 'True love began with God, not with us. He gave Jesus for our sins.',
+                words: [['empezó con Dios', 'began with God'], ['no con nosotros', 'not with us'], ['por nuestros pecados', 'for our sins']] } },
+            { ref: '1 Juan 4:11', es: "Queridos amigos, ya que Dios nos amó tanto, sin duda nosotros también debemos amarnos unos a otros.", en: 'Dear friends, since God loved us so much, surely we should also love one another.',
+              gloss: [['Queridos amigos', 'dear friends'], ['ya que', 'since'], ['Dios', 'God'], ['nos amó', 'loved us', 'amar', 'preterite · él (he)'], ['tanto', 'so much'], ['sin duda', 'surely'], ['nosotros', 'we'], ['también', 'also'], ['debemos', 'we should', 'deber', 'present · nosotros (we)'], ['amarnos', 'love (each other)', 'amarse', 'infinitive + nos'], ['unos a otros', 'one another']],
+              explain: { es: 'Dios nos amó mucho. Por eso, nosotros también nos amamos.', en: 'God loved us a lot. That’s why we love each other too.',
+                words: [['nos amó mucho', 'loved us a lot'], ['Por eso', 'that’s why'], ['nos amamos', 'we love each other']] } },
+            { ref: '1 Juan 4:12', es: "Nadie jamás ha visto a Dios; pero si nos amamos unos a otros, Dios vive en nosotros y su amor llega a la máxima expresión en nosotros.", en: 'No one has ever seen God; but if we love one another, God lives in us, and his love reaches its fullest expression in us.',
+              gloss: [['Nadie', 'no one'], ['jamás', 'ever'], ['ha visto', 'has seen', 'ver', 'present perfect · él (he)'], ['a Dios', 'God'], ['pero', 'but'], ['si', 'if'], ['nos amamos', 'we love (each other)', 'amarse', 'present · nosotros (we)'], ['unos a otros', 'one another'], ['Dios', 'God'], ['vive', 'lives', 'vivir', 'present · él (he)'], ['en nosotros', 'in us'], ['y', 'and'], ['su amor', 'his love'], ['llega a', 'reaches', 'llegar', 'present · él (it)'], ['la máxima expresión', 'its fullest expression']],
+              explain: { es: 'No vemos a Dios, pero la gente puede ver su amor cuando nos amamos.', en: 'We don’t see God, but people can see his love when we love each other.',
+                words: [['No vemos a Dios', 'we don’t see God'], ['la gente puede ver', 'people can see'], ['su amor', 'his love']] } }
+          ],
+          words: [
+            ['el amor verdadero', 'true love'],
+            ['el sacrificio', 'sacrifice'],
+            ['el pecado', 'sin'],
+            ['ya que', 'since, because'],
+            ['sin duda', 'surely, without a doubt'],
+            ['nadie', 'no one']
+          ],
+          grammar: [
+            {
+              title: 'The preterite: amó, envió',
+              point: 'For one finished action by él / ella, -ar verbs end in -ó with an accent: amar → amó (he loved), enviar → envió (he sent), mostrar → mostró (he showed).',
+              rows: [
+                ['amó', 'he loved'],
+                ['envió', 'he sent'],
+                ['mostró', 'he showed'],
+                ['quitó', 'he took away']
+              ],
+              examples: [
+                ['Mi papá me llamó ayer.', 'My dad called me yesterday.'],
+                ['Jesús nos amó primero.', 'Jesus loved us first.']
+              ],
+              quiz: { q: '“God sent his Son.” Dios ___ a su Hijo.', choices: ['envía', 'envió', 'enviará'], answer: 1 }
+            },
+            {
+              title: 'Each other: amarnos, nos amamos',
+              point: 'A plural reflexive verb can mean “each other”: nos amamos (we love each other), debemos amarnos (we should love each other). unos a otros makes it clearer.',
+              rows: [
+                ['amarnos', 'to love each other'],
+                ['nos amamos', 'we love each other'],
+                ['se aman', 'they love each other'],
+                ['ámense', 'love each other (you all)']
+              ],
+              examples: [
+                ['Nos llamamos cada semana.', 'We call each other every week.'],
+                ['Se abrazaron.', 'They hugged each other.']
+              ],
+              quiz: { q: '“We love each other.” ___ amamos.', choices: ['Nos', 'Se', 'Los'], answer: 0 }
+            },
+            {
+              title: 'nadie, jamás before the verb',
+              point: 'When a negative word like nadie (no one) or jamás (never) comes before the verb, you don’t need no: Nadie jamás ha visto a Dios. After the verb, you do: No ha visto nadie.',
+              rows: [
+                ['Nadie jamás ha visto', 'no one has ever seen'],
+                ['No vino nadie', 'nobody came'],
+                ['Nadie sabe', 'nobody knows'],
+                ['Jamás te olvidaré', 'I will never forget you']
+              ],
+              examples: [
+                ['Nadie es perfecto.', 'Nobody is perfect.'],
+                ['No llamó nadie.', 'Nobody called.']
+              ],
+              quiz: { q: '“Nobody knows.” ___ sabe.', choices: ['Nadie', 'Nada', 'Nunca'], answer: 0 }
+            },
+            {
+              title: 'no es que + subjunctive',
+              point: 'After a denial like no en que / no es que (it’s not that), the verb is subjunctive: no en que nosotros hayamos amado a Dios (not that we have loved God). The true part (sino en que él nos amó) uses the normal past.',
+              rows: [
+                ['no en que hayamos amado', 'not that we have loved'],
+                ['sino en que él nos amó', 'but that he loved us'],
+                ['hayamos amado', 'present perfect subjunctive'],
+                ['no es que no quiera', 'it’s not that I don’t want to']
+              ],
+              examples: [
+                ['No es que no te quiera ayudar.', 'It’s not that I don’t want to help you.'],
+                ['No es que sea difícil; es que no tengo tiempo.', 'It’s not that it’s hard; it’s that I don’t have time.']
+              ],
+              quiz: { q: '“It’s not that I don’t want to.” No es que no ___.', choices: ['quiero', 'quiera', 'querer'], answer: 1 }
+            },
+            {
+              title: 'ya que, sin duda, tanto, por eso',
+              point: 'Link ideas with ya que (since, because), sin duda (surely), tanto (so much) and por eso (that’s why): ya que Dios nos amó tanto, sin duda nosotros también debemos amarnos.',
+              rows: [
+                ['ya que', 'since, because'],
+                ['sin duda', 'surely'],
+                ['tanto', 'so much'],
+                ['por eso', 'that’s why']
+              ],
+              examples: [
+                ['Ya que estás aquí, quédate a comer.', 'Since you’re here, stay and eat.'],
+                ['Te quiero tanto.', 'I love you so much.']
+              ],
+              note: 'para quitar = in order to take away (para + infinitive shows purpose).',
+              quiz: { q: '“Since it’s raining, let’s stay home.” ___ llueve, quedémonos en casa.', choices: ['Ya que', 'Sin duda', 'Tanto'], answer: 0 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Inviting a visitor to stay.', es: 'Ya que estás aquí, quédate a cenar.', en: 'Since you’re here, stay for dinner.', parts: [['Ya que estás aquí', 'since you’re here'], ['quédate a cenar', 'stay for dinner']], explain: 'ya que = since. quédate is the tú command of quedarse; a + infinitive = for (doing).', more: [['Hay suficiente comida.', 'There’s enough food.'], ['No es molestia.', 'It’s no trouble.']], reply: ['Bueno, si insistes. ¡Gracias!', 'Well, if you insist. Thanks!'] },
+            { kind: 'Everyday', situation: 'Reassuring a friend after a mistake.', es: 'Tranquilo, nadie es perfecto.', en: 'Relax, nobody is perfect.', parts: [['Tranquilo', 'relax'], ['nadie es perfecto', 'nobody is perfect']], explain: 'nadie at the start of the sentence needs no other no. Say Tranquila to a woman.', more: [['A todos nos pasa.', 'It happens to all of us.'], ['No te preocupes.', 'Don’t worry.']], reply: ['Gracias, me siento mejor.', 'Thanks, I feel better.'] },
+            { kind: 'Faith', situation: 'Explaining why Christians love others.', es: 'Dios nos amó primero; por eso nos amamos unos a otros.', en: 'God loved us first; that’s why we love one another.', parts: [['Dios nos amó primero', 'God loved us first'], ['por eso', 'that’s why'], ['nos amamos unos a otros', 'we love one another']], explain: 'nos amó = he loved us (preterite). nos amamos = we love each other (reflexive, present).', more: [['Su amor es el ejemplo.', 'His love is the example.'], ['Amar es un regalo.', 'Loving is a gift.']], reply: ['Qué bonita manera de verlo.', 'What a beautiful way to see it.'] },
+            { kind: 'Faith', situation: 'Talking about showing God to others.', es: 'Nadie ha visto a Dios, pero pueden ver su amor en nosotros.', en: 'No one has seen God, but they can see his love in us.', parts: [['Nadie ha visto a Dios', 'no one has seen God'], ['pero pueden ver', 'but they can see'], ['su amor en nosotros', 'his love in us']], explain: 'ha visto is the present perfect of ver (irregular participle: visto). pueden ver = they can see.', more: [['Vamos a mostrar su amor.', 'Let’s show his love.'], ['Empecemos en casa.', 'Let’s start at home.']], reply: ['Sí, con acciones, no solo palabras.', 'Yes, with actions, not just words.'] }
+          ],
+          write: {
+            prompt: 'Write what God did in the preterite and what we do because of it, using por eso.',
+            frame: 'Dios ___; por eso nosotros ___.',
+            sample: 'Dios nos perdonó; por eso nosotros perdonamos a otros.',
+            sampleEn: 'God forgave us; that’s why we forgive others.'
+          }
+        }
       ]
     },
     { id: 'u7', num: 7, title: 'Seasonal special: Christmas and Easter', focus: 'Reading a story', planned: 53, refs: 'Luke 2:1-20 · Matthew 28:1-10 · Luke 24:13-35',
       lessons: [
-        { id: 'b7_1', num: '7-1', title: 'A census', refs: 'Luke 2:1-3', link: 'https://www.biblegateway.com/passage/?search=Lucas+2&version=NTV', ready: false },
-        { id: 'b7_2', num: '7-2', title: 'No room for them', refs: 'Luke 2:4-7', link: 'https://www.biblegateway.com/passage/?search=Lucas+2&version=NTV', ready: false },
-        { id: 'b7_3', num: '7-3', title: 'Shepherds in the fields', refs: 'Luke 2:8-10', link: 'https://www.biblegateway.com/passage/?search=Lucas+2&version=NTV', ready: false },
-        { id: 'b7_4', num: '7-4', title: 'A Savior is born', refs: 'Luke 2:11-14', link: 'https://www.biblegateway.com/passage/?search=Lucas+2&version=NTV', ready: false },
-        { id: 'b7_5', num: '7-5', title: 'Let’s go to Bethlehem', refs: 'Luke 2:15-17', link: 'https://www.biblegateway.com/passage/?search=Lucas+2&version=NTV', ready: false },
-        { id: 'b7_6', num: '7-6', title: 'Mary kept these things in her heart', refs: 'Luke 2:18-20', link: 'https://www.biblegateway.com/passage/?search=Lucas+2&version=NTV', ready: false },
-        { id: 'b7_7', num: '7-7', title: 'The stone is rolled away', refs: 'Matthew 28:1-4', link: 'https://www.biblegateway.com/passage/?search=Mateo+28&version=NTV', ready: false },
-        { id: 'b7_8', num: '7-8', title: 'He isn’t here', refs: 'Matthew 28:5-7', link: 'https://www.biblegateway.com/passage/?search=Mateo+28&version=NTV', ready: false },
-        { id: 'b7_9', num: '7-9', title: 'Jesus meets the women', refs: 'Matthew 28:8-10', link: 'https://www.biblegateway.com/passage/?search=Mateo+28&version=NTV', ready: false },
-        { id: 'b7_10', num: '7-10', title: 'On the road to Emmaus', refs: 'Luke 24:13-16', link: 'https://www.biblegateway.com/passage/?search=Lucas+24&version=NTV', ready: false },
-        { id: 'b7_11', num: '7-11', title: 'What are you talking about?', refs: 'Luke 24:17-20', link: 'https://www.biblegateway.com/passage/?search=Lucas+24&version=NTV', ready: false },
-        { id: 'b7_12', num: '7-12', title: 'We had hoped', refs: 'Luke 24:21-24', link: 'https://www.biblegateway.com/passage/?search=Lucas+24&version=NTV', ready: false },
-        { id: 'b7_13', num: '7-13', title: 'Beginning with Moses', refs: 'Luke 24:25-27', link: 'https://www.biblegateway.com/passage/?search=Lucas+24&version=NTV', ready: false },
-        { id: 'b7_14', num: '7-14', title: 'Stay with us', refs: 'Luke 24:28-31', link: 'https://www.biblegateway.com/passage/?search=Lucas+24&version=NTV', ready: false },
-        { id: 'b7_15', num: '7-15', title: 'Our hearts were burning', refs: 'Luke 24:32-35', link: 'https://www.biblegateway.com/passage/?search=Lucas+24&version=NTV', ready: false }
+        {
+          id: 'b7_1', num: '7-1', title: 'A census', refs: 'Luke 2:1-3', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Lucas+2&version=NTV',
+          goal: 'I can tell a story in the past with the preterite and the imperfect, say “in order to” with a fin de / para, and use se for things that were done.',
+          verses: [
+            { ref: 'Lucas 2:1', es: "En esos días, Augusto, el emperador de Roma, decretó que se hiciera un censo en todo el Imperio romano.", en: 'In those days Augustus, the emperor of Rome, ordered that a census be taken in the whole Roman Empire.',
+              gloss: [['En esos días', 'in those days'], ['Augusto', 'Augustus'], ['el emperador', 'the emperor'], ['de Roma', 'of Rome'], ['decretó', 'ordered', 'decretar', 'preterite · él (he)'], ['que', 'that'], ['se hiciera', 'be taken, be done', 'hacer', 'past subjunctive · él (it), with se'], ['un censo', 'a census'], ['en todo el Imperio romano', 'in the whole Roman Empire']],
+              explain: { es: 'El emperador de Roma quería contar a todas las personas de su imperio.', en: 'The emperor of Rome wanted to count all the people in his empire.',
+                words: [['El emperador de Roma', 'the emperor of Rome'], ['quería contar', 'wanted to count'], ['todas las personas', 'all the people']] } },
+            { ref: 'Lucas 2:2', es: "(Este fue el primer censo que se hizo cuando Cirenio era gobernador de Siria).", en: '(This was the first census taken when Quirinius was governor of Syria.)',
+              gloss: [['Este', 'this'], ['fue', 'was', 'ser', 'preterite · él (it)'], ['el primer censo', 'the first census'], ['que', 'that'], ['se hizo', 'was taken', 'hacer', 'preterite · él (it), with se'], ['cuando', 'when'], ['Cirenio', 'Quirinius'], ['era', 'was', 'ser', 'imperfect · él (he)'], ['gobernador', 'governor'], ['de Siria', 'of Syria']],
+              explain: { es: 'Fue el primer censo, cuando Cirenio mandaba en Siria.', en: 'It was the first census, when Quirinius was in charge in Syria.',
+                words: [['el primer censo', 'the first census'], ['mandaba en Siria', 'was in charge in Syria']] } },
+            { ref: 'Lucas 2:3', es: "Todos regresaron a los pueblos de sus antepasados a fin de inscribirse para el censo.", en: 'Everyone went back to the towns of their ancestors to register for the census.',
+              gloss: [['Todos', 'everyone'], ['regresaron', 'went back', 'regresar', 'preterite · ellos (they)'], ['a los pueblos', 'to the towns'], ['de sus antepasados', 'of their ancestors'], ['a fin de', 'in order to'], ['inscribirse', 'register', 'inscribirse', 'infinitive · reflexive verb'], ['para el censo', 'for the census']],
+              explain: { es: 'Cada persona tenía que ir al pueblo de su familia para registrarse.', en: 'Each person had to go to their family’s town to register.',
+                words: [['Cada persona', 'each person'], ['tenía que ir', 'had to go'], ['para registrarse', 'to register']] } }
+          ],
+          words: [
+            ['el emperador', 'emperor'],
+            ['el censo', 'census'],
+            ['el pueblo', 'town; people'],
+            ['los antepasados', 'ancestors'],
+            ['regresar', 'to go back, to return'],
+            ['inscribirse', 'to register, to sign up']
+          ],
+          grammar: [
+            {
+              title: 'Preterite and imperfect in a story',
+              point: 'In a story, the preterite tells the events (decretó, se hizo, regresaron) and the imperfect gives the background (Cirenio era gobernador = Quirinius was governor at that time).',
+              rows: [
+                ['decretó', 'he ordered (event)'],
+                ['regresaron', 'they went back (event)'],
+                ['era gobernador', 'he was governor (background)'],
+                ['fue el primer censo', 'it was the first census (finished fact)']
+              ],
+              examples: [
+                ['Cuando era niño, mi familia se mudó.', 'When I was a kid, my family moved.'],
+                ['Hacía frío cuando llegamos.', 'It was cold when we arrived.']
+              ],
+              quiz: { q: '“When Quirinius was governor…” Cuando Cirenio ___ gobernador…', choices: ['fue', 'era', 'es'], answer: 1 }
+            },
+            {
+              title: 'Past verb + que + past subjunctive',
+              point: 'After a past verb of ordering or wanting, the second verb is past subjunctive: decretó que se hiciera un censo (he ordered that a census be taken). hacer → hiciera.',
+              rows: [
+                ['decretó que se hiciera', 'he ordered that it be done'],
+                ['pidió que viniera', 'she asked him to come'],
+                ['quería que estudiara', 'she wanted me to study'],
+                ['hacer → hiciera', 'past subjunctive']
+              ],
+              examples: [
+                ['Mi mamá quería que yo estudiara.', 'My mom wanted me to study.'],
+                ['El jefe pidió que llegáramos temprano.', 'The boss asked us to arrive early.']
+              ],
+              quiz: { q: '“She asked me to come.” Me pidió que ___.', choices: ['vengo', 'viniera', 'vine'], answer: 1 }
+            },
+            {
+              title: 'se + verb: something was done',
+              point: 'se + verb says something was done without saying who did it: el primer censo que se hizo (the first census that was taken).',
+              rows: [
+                ['se hizo un censo', 'a census was taken'],
+                ['se hiciera', 'be done (past subjunctive)'],
+                ['se construyó', 'was built'],
+                ['se vende', 'is sold, for sale']
+              ],
+              examples: [
+                ['La iglesia se construyó en 1950.', 'The church was built in 1950.'],
+                ['Aquí se habla español.', 'Spanish is spoken here.']
+              ],
+              quiz: { q: '“The house was sold.” La casa ___ vendió.', choices: ['se', 'le', 'lo'], answer: 0 }
+            },
+            {
+              title: 'a fin de / para + infinitive: in order to',
+              point: 'a fin de + infinitive = in order to (a bit formal): a fin de inscribirse (in order to register). In everyday speech, para + infinitive: para inscribirse.',
+              rows: [
+                ['a fin de inscribirse', 'in order to register'],
+                ['para inscribirse', 'to register'],
+                ['para el censo', 'for the census'],
+                ['inscribirse', 'to sign up']
+              ],
+              examples: [
+                ['Fui a la oficina para inscribirme.', 'I went to the office to sign up.'],
+                ['Ahorro a fin de viajar.', 'I’m saving in order to travel.']
+              ],
+              quiz: { q: '“I study to learn.” Estudio ___ aprender.', choices: ['para', 'por', 'de'], answer: 0 }
+            },
+            {
+              title: 'esos, este: this and that',
+              point: 'este / esta = this; ese / esa = that; esos / esas = those. En esos días (in those days) is a classic way to start a story.',
+              rows: [
+                ['en esos días', 'in those days'],
+                ['este censo', 'this census'],
+                ['ese hombre', 'that man'],
+                ['esa noche', 'that night']
+              ],
+              examples: [
+                ['En esos días no había teléfonos.', 'In those days there were no phones.'],
+                ['Este es mi hermano.', 'This is my brother.']
+              ],
+              note: 'primer = first, before a masculine noun: el primer censo, el primer día (but la primera vez).',
+              quiz: { q: '“in those days” = en ___ días', choices: ['esos', 'esas', 'este'], answer: 0 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Telling a new friend where your family is from.', es: 'Mis antepasados eran de Oaxaca, pero mis papás se mudaron a Texas.', en: 'My ancestors were from Oaxaca, but my parents moved to Texas.', parts: [['Mis antepasados eran de Oaxaca', 'my ancestors were from Oaxaca'], ['pero mis papás', 'but my parents'], ['se mudaron a Texas', 'moved to Texas']], explain: 'eran (imperfect) gives the background; se mudaron (preterite) tells a finished event.', more: [['¿De dónde es tu familia?', 'Where is your family from?'], ['Nací aquí.', 'I was born here.']], reply: ['¡Qué interesante! Mi familia es de Puebla.', 'How interesting! My family is from Puebla.'] },
+            { kind: 'Everyday', situation: 'Signing up for a class at a community center.', es: 'Vine a inscribirme para la clase de inglés.', en: 'I came to sign up for the English class.', parts: [['Vine a inscribirme', 'I came to sign up'], ['para la clase de inglés', 'for the English class']], explain: 'venir a + infinitive = to come to do something. inscribirme = inscribirse with me.', more: [['¿Dónde me inscribo?', 'Where do I sign up?'], ['¿Cuánto cuesta?', 'How much does it cost?']], reply: ['Aquí está el formulario.', 'Here is the form.'] },
+            { kind: 'Faith', situation: 'Starting the Christmas story with children.', es: 'En esos días, María y José viajaron a Belén.', en: 'In those days, Mary and Joseph traveled to Bethlehem.', parts: [['En esos días', 'in those days'], ['María y José', 'Mary and Joseph'], ['viajaron a Belén', 'traveled to Bethlehem']], explain: 'viajaron is the ellos preterite of viajar. En esos días is a classic way to open a story.', more: [['Había una vez…', 'Once upon a time…'], ['¿Saben qué pasó?', 'Do you know what happened?']], reply: ['¡Cuéntanos más!', 'Tell us more!'] },
+            { kind: 'Faith', situation: 'Thinking about God’s plan in the Christmas story.', es: 'Dios usó un censo para cumplir su promesa.', en: 'God used a census to keep his promise.', parts: [['Dios usó un censo', 'God used a census'], ['para cumplir su promesa', 'to keep his promise']], explain: 'usó is the preterite of usar. para + infinitive = in order to.', more: [['Dios está en control.', 'God is in control.'], ['Nada es casualidad.', 'Nothing is a coincidence.']], reply: ['Es verdad, él tiene un plan.', 'It’s true, he has a plan.'] }
+          ],
+          write: {
+            prompt: 'Write about a trip in the past: one sentence with background (imperfect) and an event (preterite).',
+            frame: 'Cuando ___, ___.',
+            sample: 'Cuando era niño, mi familia viajó a México.',
+            sampleEn: 'When I was a kid, my family traveled to Mexico.'
+          }
+        },
+        {
+          id: 'b7_2', num: '7-2', title: 'No room for them', refs: 'Luke 2:4-7', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Lucas+2&version=NTV',
+          goal: 'I can say what someone had to do (tuvo que), set the scene with estaba / había, and tell what happened while something else was going on (mientras + imperfect).',
+          verses: [
+            { ref: 'Lucas 2:4', es: "Como José era descendiente del rey David, tuvo que ir a Belén de Judea, el antiguo hogar de David. Viajó hacia allí desde la aldea de Nazaret de Galilea.", en: 'Since Joseph was a descendant of King David, he had to go to Bethlehem in Judea, David’s old home. He traveled there from the village of Nazareth in Galilee.',
+              gloss: [['Como', 'since'], ['José', 'Joseph'], ['era', 'was', 'ser', 'imperfect · él (he)'], ['descendiente', 'a descendant'], ['del rey David', 'of King David'], ['tuvo que', 'had to', 'tener', 'preterite · él (he)'], ['ir', 'go', 'ir', 'infinitive'], ['a Belén de Judea', 'to Bethlehem in Judea'], ['el antiguo hogar', 'the old home'], ['de David', 'of David'], ['Viajó', 'he traveled', 'viajar', 'preterite · él (he)'], ['hacia allí', 'there, toward there'], ['desde', 'from'], ['la aldea', 'the village'], ['de Nazaret', 'of Nazareth'], ['de Galilea', 'in Galilee']],
+              explain: { es: 'José era de la familia de David. Por eso viajó de Nazaret a Belén.', en: 'Joseph was from David’s family. That’s why he traveled from Nazareth to Bethlehem.',
+                words: [['de la familia de David', 'from David’s family'], ['Por eso', 'that’s why'], ['viajó de Nazaret a Belén', 'traveled from Nazareth to Bethlehem']] } },
+            { ref: 'Lucas 2:5', es: "Llevó consigo a María, su prometida, quien estaba embarazada.", en: 'He took Mary with him, his fiancée, who was pregnant.',
+              gloss: [['Llevó', 'he took', 'llevar', 'preterite · él (he)'], ['consigo', 'with him'], ['a María', 'Mary'], ['su prometida', 'his fiancée'], ['quien', 'who'], ['estaba embarazada', 'was pregnant', 'estar', 'imperfect · ella (she)']],
+              explain: { es: 'María iba con José. Ella esperaba un bebé.', en: 'Mary was going with Joseph. She was expecting a baby.',
+                words: [['iba con José', 'was going with Joseph'], ['esperaba un bebé', 'was expecting a baby']] } },
+            { ref: 'Lucas 2:6', es: "Mientras estaban allí, llegó el momento para que naciera el bebé.", en: 'While they were there, the time came for the baby to be born.',
+              gloss: [['Mientras', 'while'], ['estaban', 'they were', 'estar', 'imperfect · ellos (they)'], ['allí', 'there'], ['llegó', 'came', 'llegar', 'preterite · él (it)'], ['el momento', 'the time'], ['para que', 'for'], ['naciera', 'to be born', 'nacer', 'past subjunctive · él (he)'], ['el bebé', 'the baby']],
+              explain: { es: 'Estando en Belén, llegó la hora de tener al bebé.', en: 'While they were in Bethlehem, the time came to have the baby.',
+                words: [['Estando en Belén', 'while in Bethlehem'], ['llegó la hora', 'the time came'], ['tener al bebé', 'have the baby']] } },
+            { ref: 'Lucas 2:7', es: "María dio a luz a su primer hijo varón. Lo envolvió en tiras de tela y lo acostó en un pesebre, porque no había alojamiento disponible para ellos.", en: 'Mary gave birth to her first son. She wrapped him in strips of cloth and laid him in a manger, because there was no lodging available for them.',
+              gloss: [['María', 'Mary'], ['dio a luz', 'gave birth', 'dar', 'preterite · ella (she)'], ['a su primer hijo varón', 'to her first son'], ['Lo envolvió', 'she wrapped him', 'envolver', 'preterite · ella (she)'], ['en tiras de tela', 'in strips of cloth'], ['y', 'and'], ['lo acostó', 'laid him down', 'acostar', 'preterite · ella (she)'], ['en un pesebre', 'in a manger'], ['porque', 'because'], ['no había', 'there was no', 'haber', 'imperfect · there was'], ['alojamiento', 'lodging, a place to stay'], ['disponible', 'available'], ['para ellos', 'for them']],
+              explain: { es: 'Jesús nació en un lugar muy humilde, porque no había otro lugar para ellos.', en: 'Jesus was born in a very humble place, because there was no other place for them.',
+                words: [['Jesús nació', 'Jesus was born'], ['un lugar muy humilde', 'a very humble place'], ['no había otro lugar', 'there was no other place']] } }
+          ],
+          words: [
+            ['el hogar', 'home'],
+            ['la aldea', 'village'],
+            ['embarazada', 'pregnant'],
+            ['dar a luz', 'to give birth'],
+            ['el pesebre', 'manger'],
+            ['disponible', 'available']
+          ],
+          grammar: [
+            {
+              title: 'tuvo que: had to',
+              point: 'tener que in the preterite tells one thing someone had to do: José… tuvo que ir a Belén (Joseph had to go to Bethlehem). The imperfect tenía que is for something you regularly had to do.',
+              rows: [
+                ['tuvo que ir', 'he had to go'],
+                ['tuve que trabajar', 'I had to work'],
+                ['tenía que estudiar', 'I had to study (regularly)'],
+                ['tienes que ir', 'you have to go']
+              ],
+              examples: [
+                ['Ayer tuve que trabajar tarde.', 'Yesterday I had to work late.'],
+                ['Tuvimos que esperar mucho.', 'We had to wait a long time.']
+              ],
+              quiz: { q: '“He had to go to Bethlehem.” ___ que ir a Belén.', choices: ['Tiene', 'Tuvo', 'Tendrá'], answer: 1 }
+            },
+            {
+              title: 'estar in the imperfect: estaba, estaban',
+              point: 'Use the imperfect of estar for a condition or place in the past: estaba embarazada (she was pregnant), estaban allí (they were there).',
+              rows: [
+                ['estaba embarazada', 'she was pregnant'],
+                ['estaban allí', 'they were there'],
+                ['estaba cansado', 'I was tired'],
+                ['estábamos en casa', 'we were at home']
+              ],
+              examples: [
+                ['Estaba en la cocina cuando llamaste.', 'I was in the kitchen when you called.'],
+                ['Estábamos muy contentos.', 'We were very happy.']
+              ],
+              quiz: { q: '“While they were there…” Mientras ___ allí…', choices: ['estaban', 'están', 'estarán'], answer: 0 }
+            },
+            {
+              title: 'mientras + imperfect, then preterite',
+              point: 'mientras (while) + imperfect sets the scene, and the preterite tells what happened: Mientras estaban allí, llegó el momento (While they were there, the time came).',
+              rows: [
+                ['mientras estaban allí', 'while they were there'],
+                ['llegó el momento', 'the time came'],
+                ['mientras comía', 'while I was eating'],
+                ['sonó el teléfono', 'the phone rang']
+              ],
+              examples: [
+                ['Mientras dormía, llovió mucho.', 'While I was sleeping, it rained a lot.'],
+                ['Mientras manejaba, vi un accidente.', 'While I was driving, I saw an accident.']
+              ],
+              quiz: { q: '“While I was cooking, he arrived.” Mientras ___, él llegó.', choices: ['cociné', 'cocinaba', 'cocino'], answer: 1 }
+            },
+            {
+              title: 'lo / la before the verb',
+              point: 'lo (him, it) and la (her, it) go right before a conjugated verb: Lo envolvió… y lo acostó (She wrapped him… and laid him down).',
+              rows: [
+                ['lo envolvió', 'she wrapped him'],
+                ['lo acostó', 'she laid him down'],
+                ['la llevó', 'he took her'],
+                ['los vio', 'he saw them']
+              ],
+              examples: [
+                ['Lo vi ayer.', 'I saw him yesterday.'],
+                ['La llamé anoche.', 'I called her last night.']
+              ],
+              quiz: { q: '“She wrapped him.” ___ envolvió.', choices: ['Le', 'Lo', 'La'], answer: 1 }
+            },
+            {
+              title: 'había: there was, there were',
+              point: 'había is the past of hay (there is / there are). It never changes for plural: no había alojamiento (there was no room), había muchas personas (there were many people).',
+              rows: [
+                ['no había alojamiento', 'there was no room'],
+                ['había mucha gente', 'there were many people'],
+                ['hay', 'there is, there are (now)'],
+                ['habrá', 'there will be']
+              ],
+              examples: [
+                ['Había mucho tráfico.', 'There was a lot of traffic.'],
+                ['No había nadie en casa.', 'There was nobody at home.']
+              ],
+              note: 'dar a luz = to give birth (literally “to give to the light”). consigo = with himself / herself.',
+              quiz: { q: '“There were many people.” ___ mucha gente.', choices: ['Había', 'Habían', 'Hay'], answer: 0 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Explaining why you missed a party.', es: 'Lo siento, tuve que trabajar hasta tarde.', en: 'I’m sorry, I had to work late.', parts: [['Lo siento', 'I’m sorry'], ['tuve que trabajar', 'I had to work'], ['hasta tarde', 'until late']], explain: 'tuve que is the preterite of tener que, for one finished situation.', more: [['¿Cómo estuvo la fiesta?', 'How was the party?'], ['La próxima vez voy.', 'Next time I’ll go.']], reply: ['No te preocupes, te extrañamos.', 'Don’t worry, we missed you.'] },
+            { kind: 'Everyday', situation: 'Telling about a full hotel on vacation.', es: 'No había habitaciones disponibles en el hotel.', en: 'There were no rooms available at the hotel.', parts: [['No había', 'there were no'], ['habitaciones disponibles', 'rooms available'], ['en el hotel', 'at the hotel']], explain: 'había (the past of hay) describes a situation in the past. disponible = available.', more: [['Todo estaba lleno.', 'Everything was full.'], ['Buscamos otro lugar.', 'We looked for another place.']], reply: ['¡Qué mala suerte!', 'What bad luck!'] },
+            { kind: 'Faith', situation: 'Telling the Christmas story.', es: 'No había lugar para ellos, así que Jesús nació en un establo.', en: 'There was no room for them, so Jesus was born in a stable.', parts: [['No había lugar para ellos', 'there was no room for them'], ['así que', 'so'], ['Jesús nació en un establo', 'Jesus was born in a stable']], explain: 'había gives the background; nació (preterite of nacer) tells the event. así que = so.', more: [['Lo acostaron en un pesebre.', 'They laid him in a manger.'], ['Dios vino con humildad.', 'God came humbly.']], reply: ['Qué humilde fue su llegada.', 'How humble his arrival was.'] },
+            { kind: 'Faith', situation: 'Talking about making room for Jesus.', es: 'Quiero que en mi corazón siempre haya lugar para Jesús.', en: 'I want there to always be room for Jesus in my heart.', parts: [['Quiero que', 'I want'], ['en mi corazón', 'in my heart'], ['siempre haya lugar', 'there always to be room'], ['para Jesús', 'for Jesus']], explain: 'querer que + subjunctive: haya is the subjunctive of hay.', more: [['Esta Navidad quiero estar cerca de él.', 'This Christmas I want to be close to him.'], ['Él es el centro.', 'He is the center.']], reply: ['Amén, yo también.', 'Amen, me too.'] }
+          ],
+          write: {
+            prompt: 'Write a past scene with mientras + imperfect and an event in the preterite.',
+            frame: 'Mientras ___, ___.',
+            sample: 'Mientras estábamos en la iglesia, empezó a nevar.',
+            sampleEn: 'While we were at church, it started to snow.'
+          }
+        },
+        {
+          id: 'b7_3', num: '7-3', title: 'Shepherds in the fields', refs: 'Luke 2:8-10', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Lucas+2&version=NTV',
+          goal: 'I can describe what was happening with the past progressive (estaban cuidando), tell a sudden event with de repente + preterite, and tell someone not to be afraid.',
+          verses: [
+            { ref: 'Lucas 2:8', es: "Esa noche había unos pastores en los campos cercanos, que estaban cuidando sus rebaños de ovejas.", en: 'That night there were some shepherds in the nearby fields, who were watching over their flocks of sheep.',
+              gloss: [['Esa noche', 'that night'], ['había', 'there were', 'haber', 'imperfect · there was / were'], ['unos pastores', 'some shepherds'], ['en los campos cercanos', 'in the nearby fields'], ['que', 'who'], ['estaban cuidando', 'were watching over', 'cuidar', 'past progressive · ellos (they)'], ['sus rebaños', 'their flocks'], ['de ovejas', 'of sheep']],
+              explain: { es: 'Era de noche. Unos pastores cuidaban sus ovejas en el campo.', en: 'It was night. Some shepherds were taking care of their sheep in the field.',
+                words: [['Era de noche', 'it was night'], ['cuidaban sus ovejas', 'were taking care of their sheep'], ['en el campo', 'in the field']] } },
+            { ref: 'Lucas 2:9', es: "De repente, apareció entre ellos un ángel del Señor, y el resplandor de la gloria del Señor los rodeó. Los pastores estaban aterrados,", en: 'Suddenly an angel of the Lord appeared among them, and the radiance of the Lord’s glory surrounded them. The shepherds were terrified,',
+              gloss: [['De repente', 'suddenly'], ['apareció', 'appeared', 'aparecer', 'preterite · él (he)'], ['entre ellos', 'among them'], ['un ángel', 'an angel'], ['del Señor', 'of the Lord'], ['y', 'and'], ['el resplandor', 'the radiance'], ['de la gloria', 'of the glory'], ['los rodeó', 'surrounded them', 'rodear', 'preterite · él (it)'], ['Los pastores', 'the shepherds'], ['estaban aterrados', 'were terrified', 'estar', 'imperfect · ellos (they)']],
+              explain: { es: 'Un ángel apareció con una luz muy fuerte, y los pastores tuvieron mucho miedo.', en: 'An angel appeared with a very strong light, and the shepherds were very afraid.',
+                words: [['Un ángel apareció', 'an angel appeared'], ['una luz muy fuerte', 'a very strong light'], ['tuvieron mucho miedo', 'were very afraid']] } },
+            { ref: 'Lucas 2:10', es: "pero el ángel los tranquilizó. «No tengan miedo—dijo—. Les traigo buenas noticias que darán gran alegría a toda la gente.", en: 'but the angel calmed them. “Don’t be afraid,” he said. “I bring you good news that will give great joy to all the people.',
+              gloss: [['pero', 'but'], ['el ángel', 'the angel'], ['los tranquilizó', 'calmed them', 'tranquilizar', 'preterite · él (he)'], ['No tengan miedo', 'don’t be afraid', 'tener', 'negative command · ustedes'], ['dijo', 'he said', 'decir', 'preterite · él (he)'], ['Les traigo', 'I bring you', 'traer', 'present · yo (I)'], ['buenas noticias', 'good news'], ['que', 'that'], ['darán', 'will give', 'dar', 'future · ellas (they)'], ['gran alegría', 'great joy'], ['a toda la gente', 'to all the people']],
+              explain: { es: 'El ángel les dijo que no tuvieran miedo. Traía una noticia que da mucha alegría.', en: 'The angel told them not to be afraid. He was bringing news that gives a lot of joy.',
+                words: [['no tuvieran miedo', 'not to be afraid'], ['una noticia', 'a piece of news'], ['da mucha alegría', 'gives a lot of joy']] } }
+          ],
+          words: [
+            ['el pastor', 'shepherd'],
+            ['la oveja', 'sheep'],
+            ['el campo', 'field'],
+            ['de repente', 'suddenly'],
+            ['tener miedo', 'to be afraid'],
+            ['las buenas noticias', 'good news']
+          ],
+          grammar: [
+            {
+              title: 'The past progressive: estaban cuidando',
+              point: 'estaba / estaban + gerund = was / were doing: estaban cuidando sus rebaños (they were watching over their flocks). It describes an action in progress in the past.',
+              rows: [
+                ['estaban cuidando', 'they were watching over'],
+                ['estaba durmiendo', 'I was sleeping'],
+                ['estábamos comiendo', 'we were eating'],
+                ['cuidar → cuidando', '-ar → -ando']
+              ],
+              examples: [
+                ['Estaba leyendo cuando llamaste.', 'I was reading when you called.'],
+                ['¿Qué estabas haciendo?', 'What were you doing?']
+              ],
+              quiz: { q: '“We were eating.” ___ comiendo.', choices: ['Estábamos', 'Estamos', 'Estuvimos'], answer: 0 }
+            },
+            {
+              title: 'de repente + preterite',
+              point: 'de repente (suddenly) introduces a new event in the preterite: De repente, apareció… un ángel (Suddenly an angel appeared). States and feelings around it stay imperfect: estaban aterrados.',
+              rows: [
+                ['de repente', 'suddenly'],
+                ['apareció', 'appeared'],
+                ['los rodeó', 'surrounded them'],
+                ['estaban aterrados', 'they were terrified (state)']
+              ],
+              examples: [
+                ['De repente, se fue la luz.', 'Suddenly, the power went out.'],
+                ['De repente, empezó a llover.', 'Suddenly, it started to rain.']
+              ],
+              quiz: { q: '“Suddenly an angel appeared.” De repente, ___ un ángel.', choices: ['aparecía', 'apareció', 'aparece'], answer: 1 }
+            },
+            {
+              title: 'tener miedo: to be afraid',
+              point: 'Spanish “has” fear: tener miedo = to be afraid. To tell someone not to be afraid: No tengan miedo (you all), No tengas miedo (tú).',
+              rows: [
+                ['No tengan miedo', 'don’t be afraid (you all)'],
+                ['No tengas miedo', 'don’t be afraid (tú)'],
+                ['tengo miedo', 'I’m afraid'],
+                ['tener miedo de', 'to be afraid of']
+              ],
+              examples: [
+                ['No tengas miedo, estoy aquí.', 'Don’t be afraid, I’m here.'],
+                ['Mi hijo tiene miedo de los perros.', 'My son is afraid of dogs.']
+              ],
+              quiz: { q: '“Don’t be afraid!” (tú) ¡No ___ miedo!', choices: ['tienes', 'tengas', 'tengan'], answer: 1 }
+            },
+            {
+              title: 'les: to you all, to them',
+              point: 'les = to them / to you all, before the verb: Les traigo buenas noticias (I bring you good news). traer is irregular in the yo form: traigo.',
+              rows: [
+                ['Les traigo buenas noticias', 'I bring you good news'],
+                ['les dijo', 'he told them'],
+                ['te traigo', 'I bring you (tú)'],
+                ['traer → traigo', 'yo form (irregular)']
+              ],
+              examples: [
+                ['Te traigo café.', 'I’m bringing you coffee.'],
+                ['Les escribo pronto.', 'I’ll write to you all soon.']
+              ],
+              quiz: { q: '“I bring you (all) good news.” ___ traigo buenas noticias.', choices: ['Los', 'Les', 'Le'], answer: 1 }
+            },
+            {
+              title: 'gran or grande?',
+              point: 'grande becomes gran before a singular noun and then means great: gran alegría (great joy). After the noun it means big: una casa grande (a big house).',
+              rows: [
+                ['gran alegría', 'great joy'],
+                ['un gran hombre', 'a great man'],
+                ['una casa grande', 'a big house'],
+                ['darán', 'they will give']
+              ],
+              examples: [
+                ['Es un gran amigo.', 'He’s a great friend.'],
+                ['Tienen una casa grande.', 'They have a big house.']
+              ],
+              note: 'la gente (people) is singular in Spanish: toda la gente está aquí.',
+              quiz: { q: '“a great joy” = una ___ alegría', choices: ['grande', 'gran', 'grandes'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Telling about a power outage.', es: 'Estábamos cenando cuando, de repente, se fue la luz.', en: 'We were having dinner when, suddenly, the power went out.', parts: [['Estábamos cenando', 'we were having dinner'], ['cuando, de repente', 'when, suddenly'], ['se fue la luz', 'the power went out']], explain: 'The past progressive gives the background; the preterite (se fue) tells the sudden event. irse la luz = the power goes out.', more: [['¡Qué susto!', 'What a scare!'], ['Prendimos velas.', 'We lit candles.']], reply: ['¿Y cuánto tiempo duró?', 'And how long did it last?'] },
+            { kind: 'Everyday', situation: 'Comforting a child during a storm.', es: 'No tengas miedo, aquí estoy contigo.', en: 'Don’t be afraid, I’m right here with you.', parts: [['No tengas miedo', 'don’t be afraid'], ['aquí estoy contigo', 'I’m here with you']], explain: 'The negative tú command of tener is no tengas. contigo = with you.', more: [['Es solo un trueno.', 'It’s only thunder.'], ['Ya va a pasar.', 'It’s going to pass soon.']], reply: ['¿Me das un abrazo?', 'Will you give me a hug?'] },
+            { kind: 'Faith', situation: 'Inviting a neighbor to a Christmas service.', es: 'Te traigo buenas noticias: el domingo celebramos la Navidad en la iglesia.', en: 'I bring you good news: on Sunday we’re celebrating Christmas at church.', parts: [['Te traigo buenas noticias', 'I bring you good news'], ['el domingo', 'on Sunday'], ['celebramos la Navidad', 'we celebrate Christmas'], ['en la iglesia', 'at church']], explain: 'traer → traigo (yo). The present celebramos is used for a planned event.', more: [['¿Quieres venir?', 'Do you want to come?'], ['Habrá comida y música.', 'There will be food and music.']], reply: ['¡Me encantaría! ¿A qué hora?', 'I’d love to! What time?'] },
+            { kind: 'Faith', situation: 'Sharing why Christmas brings you joy.', es: 'La Navidad me da gran alegría porque Jesús vino por nosotros.', en: 'Christmas gives me great joy because Jesus came for us.', parts: [['La Navidad me da gran alegría', 'Christmas gives me great joy'], ['porque Jesús vino', 'because Jesus came'], ['por nosotros', 'for us']], explain: 'gran before a noun = great. vino is the él preterite of venir.', more: [['Es la mejor noticia.', 'It’s the best news.'], ['Dios está con nosotros.', 'God is with us.']], reply: ['¡Feliz Navidad!', 'Merry Christmas!'] }
+          ],
+          write: {
+            prompt: 'Write a past scene with the past progressive and a sudden event with de repente.',
+            frame: 'Estaba ___ cuando, de repente, ___.',
+            sample: 'Estaba durmiendo cuando, de repente, sonó el teléfono.',
+            sampleEn: 'I was sleeping when, suddenly, the phone rang.'
+          }
+        },
+        {
+          id: 'b7_4', num: '7-4', title: 'A Savior is born', refs: 'Luke 2:11-14', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Lucas+2&version=NTV',
+          goal: 'I can announce news with the present perfect (ha nacido), predict with the future (encontrarán), and use participles like envuelto and acostado as adjectives.',
+          verses: [
+            { ref: 'Lucas 2:11', es: "¡El Salvador—sí, el Mesías, el Señor—ha nacido hoy en Belén, la ciudad de David!", en: 'The Savior — yes, the Messiah, the Lord — has been born today in Bethlehem, the city of David!',
+              gloss: [['El Salvador', 'the Savior'], ['sí', 'yes'], ['el Mesías', 'the Messiah'], ['el Señor', 'the Lord'], ['ha nacido', 'has been born', 'nacer', 'present perfect · él (he)'], ['hoy', 'today'], ['en Belén', 'in Bethlehem'], ['la ciudad de David', 'the city of David']],
+              explain: { es: 'Hoy nació Jesús, el Salvador que Dios prometió.', en: 'Today Jesus was born, the Savior God promised.',
+                words: [['Hoy nació Jesús', 'today Jesus was born'], ['el Salvador', 'the Savior'], ['Dios prometió', 'God promised']] } },
+            { ref: 'Lucas 2:12', es: "Y lo reconocerán por la siguiente señal: encontrarán a un niño envuelto en tiras de tela, acostado en un pesebre».", en: 'And you will recognize him by this sign: you will find a baby wrapped in strips of cloth, lying in a manger.”',
+              gloss: [['Y', 'and'], ['lo reconocerán', 'you will recognize him', 'reconocer', 'future · ustedes (you all)'], ['por la siguiente señal', 'by the following sign'], ['encontrarán', 'you will find', 'encontrar', 'future · ustedes (you all)'], ['a un niño', 'a baby'], ['envuelto', 'wrapped'], ['en tiras de tela', 'in strips of cloth'], ['acostado', 'lying'], ['en un pesebre', 'in a manger']],
+              explain: { es: 'La señal es simple: un bebé en un pesebre.', en: 'The sign is simple: a baby in a manger.',
+                words: [['La señal', 'the sign'], ['es simple', 'is simple'], ['un bebé en un pesebre', 'a baby in a manger']] } },
+            { ref: 'Lucas 2:13', es: "De pronto, se unió a ese ángel una inmensa multitud—los ejércitos celestiales—que alababan a Dios y decían:", en: 'Suddenly a huge crowd — the armies of heaven — joined that angel, praising God and saying:',
+              gloss: [['De pronto', 'suddenly'], ['se unió', 'joined', 'unirse', 'preterite · ella (it)'], ['a ese ángel', 'that angel'], ['una inmensa multitud', 'a huge crowd'], ['los ejércitos celestiales', 'the armies of heaven'], ['que', 'who'], ['alababan', 'were praising', 'alabar', 'imperfect · ellos (they)'], ['a Dios', 'God'], ['y', 'and'], ['decían', 'were saying', 'decir', 'imperfect · ellos (they)']],
+              explain: { es: 'Muchos ángeles llegaron y empezaron a alabar a Dios.', en: 'Many angels came and began to praise God.',
+                words: [['Muchos ángeles', 'many angels'], ['empezaron a alabar', 'began to praise']] } },
+            { ref: 'Lucas 2:14', es: "«Gloria a Dios en el cielo más alto y paz en la tierra para aquellos en quienes Dios se complace».", en: '“Glory to God in the highest heaven, and peace on earth to those with whom God is pleased.”',
+              gloss: [['Gloria', 'glory'], ['a Dios', 'to God'], ['en el cielo más alto', 'in the highest heaven'], ['y', 'and'], ['paz', 'peace'], ['en la tierra', 'on earth'], ['para aquellos', 'for those'], ['en quienes', 'in whom'], ['Dios', 'God'], ['se complace', 'is pleased', 'complacerse', 'present · él (he)']],
+              explain: { es: 'Los ángeles cantan que Dios merece la gloria, y que él trae paz a la gente.', en: 'The angels sing that God deserves the glory and that he brings peace to people.',
+                words: [['Dios merece la gloria', 'God deserves the glory'], ['trae paz', 'brings peace'], ['a la gente', 'to people']] } }
+          ],
+          words: [
+            ['el Salvador', 'Savior'],
+            ['nacer', 'to be born'],
+            ['la señal', 'sign'],
+            ['reconocer', 'to recognize'],
+            ['la multitud', 'crowd'],
+            ['la gloria', 'glory']
+          ],
+          grammar: [
+            {
+              title: 'ha nacido: the present perfect for news',
+              point: 'The present perfect is often used for fresh news: ha nacido hoy (has been born today). haber + participle: nacer → nacido, llegar → llegado.',
+              rows: [
+                ['ha nacido', 'has been born'],
+                ['ha llegado', 'has arrived'],
+                ['han venido', 'they have come'],
+                ['nacer → nacido', 'participle']
+              ],
+              examples: [
+                ['¡Ha nacido mi sobrina!', 'My niece has been born!'],
+                ['El paquete ha llegado.', 'The package has arrived.']
+              ],
+              quiz: { q: '“The baby has been born!” ¡El bebé ha ___!', choices: ['nació', 'nacido', 'nacer'], answer: 1 }
+            },
+            {
+              title: 'The future: reconocerán, encontrarán',
+              point: 'The angel tells what the shepherds will do: lo reconocerán (you will recognize him), encontrarán (you will find). For ustedes, add -án to the infinitive.',
+              rows: [
+                ['reconocerán', 'you will recognize'],
+                ['encontrarán', 'you will find'],
+                ['lo verán', 'you will see him'],
+                ['iremos', 'we will go']
+              ],
+              examples: [
+                ['Allí encontrarán la iglesia.', 'You will find the church there.'],
+                ['Lo reconocerás por su sombrero.', 'You’ll recognize him by his hat.']
+              ],
+              quiz: { q: '“You (all) will find a baby.” ___ a un niño.', choices: ['Encuentran', 'Encontrarán', 'Encontraron'], answer: 1 }
+            },
+            {
+              title: 'Participles as adjectives: envuelto, acostado',
+              point: 'A participle can describe a noun like an adjective: un niño envuelto… acostado en un pesebre (a baby wrapped… lying in a manger). It matches the noun: envuelta, acostada.',
+              rows: [
+                ['envuelto', 'wrapped'],
+                ['acostado', 'lying down'],
+                ['cansado', 'tired'],
+                ['sentado', 'sitting']
+              ],
+              examples: [
+                ['El niño está acostado.', 'The child is lying down.'],
+                ['La puerta está cerrada.', 'The door is closed.']
+              ],
+              quiz: { q: '“The baby girl is lying in bed.” La bebé está ___ en la cama.', choices: ['acostado', 'acostada', 'acostando'], answer: 1 }
+            },
+            {
+              title: 'The imperfect for ongoing actions',
+              point: 'The imperfect tells what was going on: alababan a Dios y decían (they were praising God and saying). The sudden start (se unió) is preterite.',
+              rows: [
+                ['alababan', 'they were praising'],
+                ['decían', 'they were saying'],
+                ['cantaban', 'they were singing'],
+                ['de pronto', 'suddenly']
+              ],
+              examples: [
+                ['Los niños cantaban y bailaban.', 'The children were singing and dancing.'],
+                ['Todos decían lo mismo.', 'Everyone was saying the same thing.']
+              ],
+              quiz: { q: '“They were praising God.” ___ a Dios.', choices: ['Alabaron', 'Alababan', 'Alaban'], answer: 1 }
+            },
+            {
+              title: 'quien / quienes: who, whom',
+              point: 'After a preposition, use quien / quienes for people: aquellos en quienes Dios se complace (those in whom God is pleased). aquellos = those.',
+              rows: [
+                ['aquellos', 'those (people)'],
+                ['en quienes', 'in whom'],
+                ['con quien', 'with whom'],
+                ['para quienes', 'for whom']
+              ],
+              examples: [
+                ['Es la persona con quien hablé.', 'He’s the person I talked to.'],
+                ['Son amigos en quienes confío.', 'They are friends I trust.']
+              ],
+              note: 'Gloria a Dios is a common phrase of praise. el cielo = the sky and heaven.',
+              quiz: { q: '“the friend I live with” = el amigo con ___ vivo', choices: ['quien', 'que', 'cual'], answer: 0 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Announcing a birth to your coworkers.', es: '¡Ha nacido mi sobrino! Se llama Mateo.', en: 'My nephew has been born! His name is Mateo.', parts: [['¡Ha nacido mi sobrino!', 'my nephew has been born!'], ['Se llama Mateo', 'his name is Mateo']], explain: 'ha nacido is the present perfect, used for fresh news. llamarse = to be named.', more: [['Está muy sano.', 'He’s very healthy.'], ['Pesó tres kilos.', 'He weighed three kilos.']], reply: ['¡Felicidades a toda la familia!', 'Congratulations to the whole family!'] },
+            { kind: 'Everyday', situation: 'Giving directions to your house.', es: 'Encontrarán una casa azul con una puerta blanca.', en: 'You’ll find a blue house with a white door.', parts: [['Encontrarán', 'you’ll find'], ['una casa azul', 'a blue house'], ['con una puerta blanca', 'with a white door']], explain: 'encontrarán is the ustedes future of encontrar. Colors come after the noun.', more: [['Está al lado del parque.', 'It’s next to the park.'], ['Llámenme si se pierden.', 'Call me if you get lost.']], reply: ['Perfecto, allí nos vemos.', 'Perfect, see you there.'] },
+            { kind: 'Faith', situation: 'Sharing what Christmas means.', es: 'Hoy celebramos que el Salvador ha nacido.', en: 'Today we celebrate that the Savior has been born.', parts: [['Hoy celebramos', 'today we celebrate'], ['que el Salvador', 'that the Savior'], ['ha nacido', 'has been born']], explain: 'celebrar que + indicative for a fact. ha nacido is the present perfect.', more: [['¡Gloria a Dios!', 'Glory to God!'], ['Él es nuestra paz.', 'He is our peace.']], reply: ['¡Feliz Navidad, hermano!', 'Merry Christmas, brother!'] },
+            { kind: 'Faith', situation: 'Praying for peace at Christmas.', es: 'Señor, trae paz a nuestra tierra y a nuestras familias.', en: 'Lord, bring peace to our land and to our families.', parts: [['Señor, trae paz', 'Lord, bring peace'], ['a nuestra tierra', 'to our land'], ['y a nuestras familias', 'and to our families']], explain: 'trae is the tú command of traer, spoken to God. nuestra / nuestras match the noun.', more: [['Que haya paz en la tierra.', 'May there be peace on earth.'], ['Gloria a Dios en las alturas.', 'Glory to God in the highest.']], reply: ['Amén.', 'Amen.'] }
+          ],
+          write: {
+            prompt: 'Write a piece of good news with the present perfect.',
+            frame: '¡___ ha ___!',
+            sample: '¡Mi hermana ha llegado de México!',
+            sampleEn: 'My sister has arrived from Mexico!'
+          }
+        },
+        {
+          id: 'b7_5', num: '7-5', title: 'Let’s go to Bethlehem', refs: 'Luke 2:15-17', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Lucas+2&version=NTV',
+          goal: 'I can say let’s go / let’s see (vayamos, veamos), use the preterite of ir (fueron), and tell what had happened with the past perfect (había sucedido).',
+          verses: [
+            { ref: 'Lucas 2:15', es: "Cuando los ángeles regresaron al cielo, los pastores se dijeron unos a otros: «¡Vayamos a Belén! Veamos esto que ha sucedido y que el Señor nos anunció».", en: 'When the angels went back to heaven, the shepherds said to one another, “Let’s go to Bethlehem! Let’s see this thing that has happened, which the Lord told us about.”',
+              gloss: [['Cuando', 'when'], ['los ángeles', 'the angels'], ['regresaron', 'went back', 'regresar', 'preterite · ellos (they)'], ['al cielo', 'to heaven'], ['los pastores', 'the shepherds'], ['se dijeron', 'said to each other', 'decir', 'preterite · ellos (they), with se'], ['unos a otros', 'one another'], ['Vayamos', 'let’s go', 'ir', 'command · nosotros (let’s)'], ['a Belén', 'to Bethlehem'], ['Veamos', 'let’s see', 'ver', 'command · nosotros (let’s)'], ['esto', 'this'], ['que', 'that'], ['ha sucedido', 'has happened', 'suceder', 'present perfect · él (it)'], ['y', 'and'], ['el Señor', 'the Lord'], ['nos anunció', 'announced to us', 'anunciar', 'preterite · él (he)']],
+              explain: { es: 'Los pastores no esperaron. Decidieron ir a ver a Jesús.', en: 'The shepherds didn’t wait. They decided to go see Jesus.',
+                words: [['no esperaron', 'didn’t wait'], ['Decidieron ir', 'they decided to go'], ['ver a Jesús', 'see Jesus']] } },
+            { ref: 'Lucas 2:16', es: "Fueron de prisa a la aldea y encontraron a María y a José. Y allí estaba el niño, acostado en el pesebre.", en: 'They hurried to the village and found Mary and Joseph. And there was the baby, lying in the manger.',
+              gloss: [['Fueron', 'they went', 'ir', 'preterite · ellos (they)'], ['de prisa', 'quickly, in a hurry'], ['a la aldea', 'to the village'], ['y', 'and'], ['encontraron', 'found', 'encontrar', 'preterite · ellos (they)'], ['a María', 'Mary'], ['a José', 'Joseph'], ['allí', 'there'], ['estaba', 'was', 'estar', 'imperfect · él (he)'], ['el niño', 'the baby'], ['acostado', 'lying'], ['en el pesebre', 'in the manger']],
+              explain: { es: 'Corrieron y encontraron al bebé, tal como dijo el ángel.', en: 'They ran and found the baby, just as the angel said.',
+                words: [['Corrieron', 'they ran'], ['encontraron al bebé', 'found the baby'], ['tal como dijo el ángel', 'just as the angel said']] } },
+            { ref: 'Lucas 2:17', es: "Después de verlo, los pastores contaron a todos lo que había sucedido y lo que el ángel les había dicho acerca del niño.", en: 'After seeing him, the shepherds told everyone what had happened and what the angel had told them about the child.',
+              gloss: [['Después de', 'after'], ['verlo', 'seeing him', 'ver', 'infinitive + lo'], ['los pastores', 'the shepherds'], ['contaron', 'told', 'contar', 'preterite · ellos (they)'], ['a todos', 'everyone'], ['lo que', 'what'], ['había sucedido', 'had happened', 'suceder', 'past perfect · él (it)'], ['y', 'and'], ['el ángel', 'the angel'], ['les había dicho', 'had told them', 'decir', 'past perfect · él (he)'], ['acerca del niño', 'about the child']],
+              explain: { es: 'Después, contaron a todos la buena noticia de Jesús.', en: 'Afterward, they told everyone the good news about Jesus.',
+                words: [['Después', 'afterward'], ['contaron a todos', 'they told everyone'], ['la buena noticia', 'the good news']] } }
+          ],
+          words: [
+            ['suceder', 'to happen'],
+            ['anunciar', 'to announce'],
+            ['de prisa', 'quickly, in a hurry'],
+            ['contar', 'to tell; to count'],
+            ['después de', 'after'],
+            ['acerca de', 'about']
+          ],
+          grammar: [
+            {
+              title: 'Let’s go, let’s see: vayamos, veamos',
+              point: 'The nosotros subjunctive means “let’s …”: ¡Vayamos a Belén! Veamos esto (Let’s go to Bethlehem! Let’s see this). In everyday speech, “let’s go” is usually vamos.',
+              rows: [
+                ['vayamos', 'let’s go'],
+                ['vamos', 'let’s go (everyday)'],
+                ['veamos', 'let’s see'],
+                ['busquemos', 'let’s look for']
+              ],
+              examples: [
+                ['¡Vamos a la playa!', 'Let’s go to the beach!'],
+                ['Veamos qué pasa.', 'Let’s see what happens.']
+              ],
+              quiz: { q: '“Let’s see!” ¡___!', choices: ['Vemos', 'Veamos', 'Ver'], answer: 1 }
+            },
+            {
+              title: 'The preterite of ir: fueron',
+              point: 'ir is irregular in the preterite: fui, fuiste, fue, fuimos, fueron. Fueron de prisa a la aldea (They went quickly to the village). ser has the same forms; the meaning shows which verb it is.',
+              rows: [
+                ['fui', 'I went'],
+                ['fue', 'he / she went'],
+                ['fuimos', 'we went'],
+                ['fueron', 'they went']
+              ],
+              examples: [
+                ['Fuimos al cine ayer.', 'We went to the movies yesterday.'],
+                ['¿A dónde fueron?', 'Where did they go?']
+              ],
+              quiz: { q: '“They went quickly.” ___ de prisa.', choices: ['Fueron', 'Iban', 'Van'], answer: 0 }
+            },
+            {
+              title: 'The past perfect: había sucedido',
+              point: 'había + participle = had done, for something that happened before another past moment: contaron… lo que había sucedido y lo que el ángel les había dicho (they told what had happened and what the angel had told them).',
+              rows: [
+                ['había sucedido', 'had happened'],
+                ['había dicho', 'had said'],
+                ['había visto', 'had seen'],
+                ['habían llegado', 'they had arrived']
+              ],
+              examples: [
+                ['Cuando llegué, ya habían comido.', 'When I arrived, they had already eaten.'],
+                ['Nunca había visto la nieve.', 'I had never seen snow.']
+              ],
+              quiz: { q: '“I had never seen it.” Nunca lo ___ visto.', choices: ['he', 'había', 'habría'], answer: 1 }
+            },
+            {
+              title: 'después de / antes de + infinitive',
+              point: 'After después de (after) and antes de (before), Spanish uses the infinitive, not -ing: después de verlo (after seeing him).',
+              rows: [
+                ['después de verlo', 'after seeing him'],
+                ['después de comer', 'after eating'],
+                ['antes de salir', 'before leaving'],
+                ['después de la misa', 'after Mass']
+              ],
+              examples: [
+                ['Después de cenar, vemos una película.', 'After dinner, we watch a movie.'],
+                ['Lávate las manos antes de comer.', 'Wash your hands before eating.']
+              ],
+              quiz: { q: '“after working” = después de ___', choices: ['trabajar', 'trabajando', 'trabajo'], answer: 0 }
+            },
+            {
+              title: 'se for “each other”',
+              point: 'se with a plural verb can mean “each other”: los pastores se dijeron unos a otros (the shepherds said to one another). With nosotros it is nos: nos vimos.',
+              rows: [
+                ['se dijeron', 'they said to each other'],
+                ['se miraron', 'they looked at each other'],
+                ['se abrazaron', 'they hugged'],
+                ['nos vimos', 'we saw each other']
+              ],
+              examples: [
+                ['Se miraron y sonrieron.', 'They looked at each other and smiled.'],
+                ['Nos vemos mañana.', 'See you tomorrow.']
+              ],
+              note: 'acerca de = about. contar = to tell (a story) and to count.',
+              quiz: { q: '“They hugged each other.” ___ abrazaron.', choices: ['Se', 'Los', 'Les'], answer: 0 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Suggesting a plan to friends in December.', es: '¡Vamos al centro! Veamos las luces de Navidad.', en: 'Let’s go downtown! Let’s see the Christmas lights.', parts: [['¡Vamos al centro!', 'let’s go downtown!'], ['Veamos', 'let’s see'], ['las luces de Navidad', 'the Christmas lights']], explain: 'Vamos = let’s go (the everyday form). Veamos = let’s see (the nosotros subjunctive).', more: [['Llevemos chocolate caliente.', 'Let’s bring hot chocolate.'], ['¿A qué hora salimos?', 'What time do we leave?']], reply: ['¡Sí! Yo manejo.', 'Yes! I’ll drive.'] },
+            { kind: 'Everyday', situation: 'Arriving late to a birthday party.', es: 'Cuando llegué, ya habían cortado el pastel.', en: 'When I arrived, they had already cut the cake.', parts: [['Cuando llegué', 'when I arrived'], ['ya habían cortado', 'they had already cut'], ['el pastel', 'the cake']], explain: 'The past perfect (habían cortado) is for something that happened before another past event (llegué).', more: [['¡Llegué tarde otra vez!', 'I arrived late again!'], ['¿Queda pastel?', 'Is there any cake left?']], reply: ['Sí, te guardamos un pedazo.', 'Yes, we saved you a piece.'] },
+            { kind: 'Faith', situation: 'Sharing your testimony.', es: 'Después de conocer a Jesús, le conté a mi familia lo que había pasado.', en: 'After meeting Jesus, I told my family what had happened.', parts: [['Después de conocer a Jesús', 'after meeting Jesus'], ['le conté a mi familia', 'I told my family'], ['lo que había pasado', 'what had happened']], explain: 'después de + infinitive. le conté = I told (to) them; había pasado is the past perfect.', more: [['No podía callarme.', 'I couldn’t keep quiet.'], ['Estaba muy feliz.', 'I was very happy.']], reply: ['¡Qué lindo testimonio!', 'What a beautiful testimony!'] },
+            { kind: 'Faith', situation: 'Inviting friends to the church Christmas play.', es: 'Vayamos juntos a ver la obra de Navidad.', en: 'Let’s go together to see the Christmas play.', parts: [['Vayamos juntos', 'let’s go together'], ['a ver', 'to see'], ['la obra de Navidad', 'the Christmas play']], explain: 'Vayamos is a let’s-command of ir, a little more formal than vamos. ir a ver = to go to see.', more: [['Los niños van a actuar.', 'The kids are going to act.'], ['Empieza a las seis.', 'It starts at six.']], reply: ['¡Claro! Allí estaremos.', 'Of course! We’ll be there.'] }
+          ],
+          write: {
+            prompt: 'Write what had already happened when you arrived somewhere.',
+            frame: 'Cuando llegué a ___, ya ___.',
+            sample: 'Cuando llegué a la iglesia, ya habían empezado a cantar.',
+            sampleEn: 'When I arrived at church, they had already started singing.'
+          }
+        },
+        {
+          id: 'b7_6', num: '7-6', title: 'Mary kept these things in her heart', refs: 'Luke 2:18-20', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Lucas+2&version=NTV',
+          goal: 'I can say how people felt with quedar + adjective, tell habits in the past with the imperfect, and add actions happening at the same time with gerunds.',
+          verses: [
+            { ref: 'Lucas 2:18', es: "Todos los que escucharon el relato de los pastores quedaron asombrados,", en: 'Everyone who heard the shepherds’ story was amazed,',
+              gloss: [['Todos los que', 'everyone who'], ['escucharon', 'heard', 'escuchar', 'preterite · ellos (they)'], ['el relato', 'the story'], ['de los pastores', 'of the shepherds'], ['quedaron asombrados', 'were amazed', 'quedar', 'preterite · ellos (they)']],
+              explain: { es: 'Todos se sorprendieron con la historia de los pastores.', en: 'Everyone was surprised by the shepherds’ story.',
+                words: [['se sorprendieron', 'were surprised'], ['la historia', 'the story']] } },
+            { ref: 'Lucas 2:19', es: "pero María guardaba todas estas cosas en el corazón y pensaba en ellas con frecuencia.", en: 'but Mary kept all these things in her heart and thought about them often.',
+              gloss: [['pero', 'but'], ['María', 'Mary'], ['guardaba', 'kept', 'guardar', 'imperfect · ella (she)'], ['todas estas cosas', 'all these things'], ['en el corazón', 'in her heart'], ['y', 'and'], ['pensaba en ellas', 'thought about them', 'pensar', 'imperfect · ella (she)'], ['con frecuencia', 'often']],
+              explain: { es: 'María no hablaba mucho. Pensaba con calma en todo lo que pasaba.', en: 'Mary didn’t talk much. She calmly thought about everything that was happening.',
+                words: [['no hablaba mucho', 'didn’t talk much'], ['Pensaba con calma', 'she thought calmly'], ['todo lo que pasaba', 'everything that was happening']] } },
+            { ref: 'Lucas 2:20', es: "Los pastores regresaron a sus rebaños, glorificando y alabando a Dios por lo que habían visto y oído. Todo sucedió tal como el ángel les había dicho.", en: 'The shepherds went back to their flocks, glorifying and praising God for what they had seen and heard. Everything happened just as the angel had told them.',
+              gloss: [['Los pastores', 'the shepherds'], ['regresaron', 'went back', 'regresar', 'preterite · ellos (they)'], ['a sus rebaños', 'to their flocks'], ['glorificando', 'glorifying', 'glorificar', 'gerund (-ing)'], ['y', 'and'], ['alabando', 'praising', 'alabar', 'gerund (-ing)'], ['a Dios', 'God'], ['por lo que', 'for what'], ['habían visto', 'they had seen', 'ver', 'past perfect · ellos (they)'], ['oído', 'heard'], ['Todo', 'everything'], ['sucedió', 'happened', 'suceder', 'preterite · él (it)'], ['tal como', 'just as'], ['el ángel', 'the angel'], ['les había dicho', 'had told them', 'decir', 'past perfect · él (he)']],
+              explain: { es: 'Los pastores volvieron felices y dieron gloria a Dios.', en: 'The shepherds went back happy and gave glory to God.',
+                words: [['volvieron felices', 'went back happy'], ['dieron gloria a Dios', 'gave glory to God']] } }
+          ],
+          words: [
+            ['el relato', 'story, account'],
+            ['asombrado', 'amazed'],
+            ['guardar', 'to keep'],
+            ['con frecuencia', 'often'],
+            ['glorificar', 'to glorify'],
+            ['tal como', 'just as']
+          ],
+          grammar: [
+            {
+              title: 'quedar + adjective: to end up feeling',
+              point: 'quedar + adjective tells how someone ended up after something happened: quedaron asombrados (they were amazed). The adjective matches the people: asombrada, asombrados.',
+              rows: [
+                ['quedaron asombrados', 'they were amazed'],
+                ['quedé contento', 'I was left happy'],
+                ['quedó sorprendida', 'she was surprised'],
+                ['quedarse callado', 'to go quiet']
+              ],
+              examples: [
+                ['Quedé muy cansado después del viaje.', 'I was very tired after the trip.'],
+                ['Todos quedaron felices.', 'Everyone was happy.']
+              ],
+              quiz: { q: '“We were amazed.” ___ asombrados.', choices: ['Quedamos', 'Quedaron', 'Quedo'], answer: 0 }
+            },
+            {
+              title: 'The imperfect for repeated actions',
+              point: 'The imperfect tells what someone did again and again: María guardaba… y pensaba en ellas con frecuencia (Mary kept… and thought about them often).',
+              rows: [
+                ['guardaba', 'she kept (over time)'],
+                ['pensaba', 'she thought (often)'],
+                ['con frecuencia', 'often'],
+                ['siempre oraba', 'she always prayed']
+              ],
+              examples: [
+                ['Mi abuela siempre oraba en la mañana.', 'My grandma always prayed in the morning.'],
+                ['Pensaba en ti con frecuencia.', 'I thought about you often.']
+              ],
+              quiz: { q: '“She often thought about it.” Con frecuencia ___ en eso.', choices: ['pensó', 'pensaba', 'piensa'], answer: 1 }
+            },
+            {
+              title: 'Gerunds for actions at the same time',
+              point: 'A gerund after the main verb tells what someone was doing at the same time: regresaron… glorificando y alabando a Dios (they went back glorifying and praising God).',
+              rows: [
+                ['glorificando', 'glorifying'],
+                ['alabando', 'praising'],
+                ['cantando', 'singing'],
+                ['llorando', 'crying']
+              ],
+              examples: [
+                ['Llegó corriendo.', 'He arrived running.'],
+                ['Salieron cantando.', 'They left singing.']
+              ],
+              quiz: { q: '“They went back praising God.” Regresaron ___ a Dios.', choices: ['alabar', 'alabando', 'alabado'], answer: 1 }
+            },
+            {
+              title: 'Pronouns after prepositions: en ellas',
+              point: 'After a preposition (en, con, para, de), use él, ella, ellos, ellas: pensaba en ellas (she thought about them). With mí and ti: para ti, conmigo, contigo.',
+              rows: [
+                ['en ellas', 'about them (f)'],
+                ['con él', 'with him'],
+                ['para ti', 'for you'],
+                ['conmigo', 'with me']
+              ],
+              examples: [
+                ['Pienso en ellos cada día.', 'I think about them every day.'],
+                ['Este regalo es para ti.', 'This gift is for you.']
+              ],
+              quiz: { q: '“I think about her.” Pienso en ___.', choices: ['la', 'ella', 'le'], answer: 1 }
+            },
+            {
+              title: 'Irregular participles: visto, oído, dicho',
+              point: 'Some participles are irregular: ver → visto, decir → dicho; oír → oído has an accent. lo que habían visto y oído = what they had seen and heard.',
+              rows: [
+                ['lo que habían visto', 'what they had seen'],
+                ['oído', 'heard'],
+                ['les había dicho', 'had told them'],
+                ['tal como', 'just as']
+              ],
+              examples: [
+                ['Todo pasó tal como dijiste.', 'Everything happened just as you said.'],
+                ['¿Has oído la noticia?', 'Have you heard the news?']
+              ],
+              note: 'todos los que = everyone who: Todos los que escucharon… quedaron asombrados.',
+              quiz: { q: '“what they had heard” = lo que habían ___', choices: ['oyendo', 'oído', 'oyeron'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Reacting to a surprise party.', es: 'Quedé asombrada. ¡No sabía nada!', en: 'I was amazed. I didn’t know anything!', parts: [['Quedé asombrada', 'I was amazed'], ['¡No sabía nada!', 'I didn’t know anything!']], explain: 'quedar + adjective = to end up feeling. asombrada for a woman, asombrado for a man.', more: [['¡Qué sorpresa!', 'What a surprise!'], ['Gracias a todos.', 'Thanks, everyone.']], reply: ['¡Te lo mereces!', 'You deserve it!'] },
+            { kind: 'Everyday', situation: 'Telling an old friend you missed them.', es: 'Pensaba en ti con frecuencia este año.', en: 'I thought about you often this year.', parts: [['Pensaba en ti', 'I thought about you'], ['con frecuencia', 'often'], ['este año', 'this year']], explain: 'The imperfect (pensaba) is for something repeated over time. pensar en ti = to think about you.', more: [['Te extrañé mucho.', 'I missed you a lot.'], ['Tenemos que vernos.', 'We have to see each other.']], reply: ['¡Yo también! Tomemos un café.', 'Me too! Let’s have a coffee.'] },
+            { kind: 'Faith', situation: 'Wanting quiet time with God, like Mary.', es: 'Como María, quiero guardar la palabra de Dios en mi corazón.', en: 'Like Mary, I want to keep God’s word in my heart.', parts: [['Como María', 'like Mary'], ['quiero guardar', 'I want to keep'], ['la palabra de Dios', 'God’s word'], ['en mi corazón', 'in my heart']], explain: 'como = like. guardar = to keep (and also to save or put away).', more: [['Necesito tiempo en silencio.', 'I need quiet time.'], ['Voy a pensar en esto.', 'I’m going to think about this.']], reply: ['Qué buena idea para estas fiestas.', 'What a good idea for these holidays.'] },
+            { kind: 'Faith', situation: 'Coming home from a Christmas service.', es: 'Volvimos a casa cantando y alabando a Dios.', en: 'We came home singing and praising God.', parts: [['Volvimos a casa', 'we came home'], ['cantando y alabando a Dios', 'singing and praising God']], explain: 'volvimos is the nosotros preterite of volver. The gerunds tell what we were doing at the same time.', more: [['Fue un culto hermoso.', 'It was a beautiful service.'], ['Los niños cantaron muy bien.', 'The kids sang very well.']], reply: ['¡Qué bonito! Gloria a Dios.', 'How lovely! Glory to God.'] }
+          ],
+          write: {
+            prompt: 'Write how you felt after something happened, using quedar + adjective.',
+            frame: 'Cuando ___, quedé ___.',
+            sample: 'Cuando vi a mi familia en el aeropuerto, quedé muy feliz.',
+            sampleEn: 'When I saw my family at the airport, I was very happy.'
+          }
+        },
+        {
+          id: 'b7_7', num: '7-7', title: 'The stone is rolled away', refs: 'Matthew 28:1-4', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Mateo+28&version=NTV',
+          goal: 'I can tell a dramatic event with a chain of preterites, describe the scene with the imperfect (brillaba, era), and compare things with como.',
+          verses: [
+            { ref: 'Mateo 28:1', es: "El domingo por la mañana temprano, cuando amanecía el nuevo día, María Magdalena y la otra María fueron a visitar la tumba.", en: 'Early on Sunday morning, as the new day was dawning, Mary Magdalene and the other Mary went to visit the tomb.',
+              gloss: [['El domingo', 'on Sunday'], ['por la mañana temprano', 'early in the morning'], ['cuando', 'when'], ['amanecía', 'was dawning', 'amanecer', 'imperfect · él (it)'], ['el nuevo día', 'the new day'], ['María Magdalena', 'Mary Magdalene'], ['y', 'and'], ['la otra María', 'the other Mary'], ['fueron', 'went', 'ir', 'preterite · ellas (they)'], ['a visitar', 'to visit', 'visitar', 'infinitive'], ['la tumba', 'the tomb']],
+              explain: { es: 'El domingo muy temprano, dos mujeres fueron a la tumba de Jesús.', en: 'Very early on Sunday, two women went to Jesus’ tomb.',
+                words: [['muy temprano', 'very early'], ['dos mujeres', 'two women'], ['la tumba de Jesús', 'Jesus’ tomb']] } },
+            { ref: 'Mateo 28:2', es: "¡De repente, se produjo un gran terremoto! Pues un ángel del Señor descendió del cielo, corrió la piedra a un lado y se sentó sobre ella.", en: 'Suddenly there was a great earthquake! For an angel of the Lord came down from heaven, rolled the stone aside and sat on it.',
+              gloss: [['De repente', 'suddenly'], ['se produjo', 'there was, happened', 'producirse', 'preterite · él (it)'], ['un gran terremoto', 'a great earthquake'], ['Pues', 'for'], ['un ángel', 'an angel'], ['del Señor', 'of the Lord'], ['descendió', 'came down', 'descender', 'preterite · él (he)'], ['del cielo', 'from heaven'], ['corrió la piedra', 'moved the stone', 'correr', 'preterite · él (he)'], ['a un lado', 'aside'], ['y', 'and'], ['se sentó', 'sat down', 'sentarse', 'preterite · él (he)'], ['sobre ella', 'on it']],
+              explain: { es: 'Hubo un terremoto. Un ángel bajó del cielo y quitó la piedra de la tumba.', en: 'There was an earthquake. An angel came down from heaven and removed the stone from the tomb.',
+                words: [['Hubo un terremoto', 'there was an earthquake'], ['bajó del cielo', 'came down from heaven'], ['quitó la piedra', 'removed the stone']] } },
+            { ref: 'Mateo 28:3', es: "Su rostro brillaba como un relámpago, y su ropa era blanca como la nieve.", en: 'His face shone like lightning, and his clothes were white as snow.',
+              gloss: [['Su rostro', 'his face'], ['brillaba', 'shone', 'brillar', 'imperfect · él (it)'], ['como un relámpago', 'like lightning'], ['y', 'and'], ['su ropa', 'his clothes'], ['era blanca', 'was white', 'ser', 'imperfect · ella (it)'], ['como la nieve', 'as snow']],
+              explain: { es: 'El ángel tenía mucha luz. Su ropa era muy blanca.', en: 'The angel was full of light. His clothes were very white.',
+                words: [['tenía mucha luz', 'was full of light'], ['muy blanca', 'very white']] } },
+            { ref: 'Mateo 28:4', es: "Los guardias temblaron de miedo cuando lo vieron y cayeron desmayados por completo.", en: 'The guards shook with fear when they saw him, and they fell down in a dead faint.',
+              gloss: [['Los guardias', 'the guards'], ['temblaron de miedo', 'shook with fear', 'temblar', 'preterite · ellos (they)'], ['cuando', 'when'], ['lo vieron', 'they saw him', 'ver', 'preterite · ellos (they)'], ['y', 'and'], ['cayeron', 'fell', 'caer', 'preterite · ellos (they)'], ['desmayados', 'fainted'], ['por completo', 'completely']],
+              explain: { es: 'Los soldados tuvieron tanto miedo que se cayeron al suelo.', en: 'The soldiers were so afraid that they fell to the ground.',
+                words: [['Los soldados', 'the soldiers'], ['tanto miedo', 'so much fear'], ['se cayeron al suelo', 'fell to the ground']] } }
+          ],
+          words: [
+            ['el domingo', 'Sunday'],
+            ['la tumba', 'tomb'],
+            ['el terremoto', 'earthquake'],
+            ['la piedra', 'stone'],
+            ['la nieve', 'snow'],
+            ['temblar', 'to shake, to tremble']
+          ],
+          grammar: [
+            {
+              title: 'Time phrases: el domingo, por la mañana',
+              point: 'Days need no word for “on”: el domingo (on Sunday), los domingos (on Sundays, every Sunday). por la mañana = in the morning; temprano = early.',
+              rows: [
+                ['el domingo', 'on Sunday'],
+                ['los domingos', 'on Sundays'],
+                ['por la mañana', 'in the morning'],
+                ['temprano', 'early']
+              ],
+              examples: [
+                ['Me levanto temprano por la mañana.', 'I get up early in the morning.'],
+                ['Los domingos vamos a la iglesia.', 'On Sundays we go to church.']
+              ],
+              quiz: { q: '“on Sundays” = ___ domingos', choices: ['en los', 'los', 'el'], answer: 1 }
+            },
+            {
+              title: 'A chain of events in the preterite',
+              point: 'Several preterites in a row tell events one after another: descendió del cielo, corrió la piedra a un lado y se sentó sobre ella (he came down, moved the stone aside and sat on it).',
+              rows: [
+                ['descendió', 'he came down'],
+                ['corrió la piedra', 'he moved the stone'],
+                ['se sentó', 'he sat down'],
+                ['cayeron', 'they fell']
+              ],
+              examples: [
+                ['Llegué, comí y me dormí.', 'I arrived, ate and fell asleep.'],
+                ['Se levantó y salió.', 'He got up and went out.']
+              ],
+              quiz: { q: '“He sat down on the stone.” Se ___ sobre la piedra.', choices: ['sentaba', 'sentó', 'sienta'], answer: 1 }
+            },
+            {
+              title: 'The imperfect for description',
+              point: 'The imperfect paints the picture: cuando amanecía (as day was dawning), su rostro brillaba (his face was shining), su ropa era blanca (his clothes were white).',
+              rows: [
+                ['amanecía', 'day was dawning'],
+                ['brillaba', 'was shining'],
+                ['era blanca', 'was white'],
+                ['hacía frío', 'it was cold']
+              ],
+              examples: [
+                ['La casa era grande y tenía un jardín.', 'The house was big and had a garden.'],
+                ['El sol brillaba.', 'The sun was shining.']
+              ],
+              quiz: { q: '“His clothes were white.” Su ropa ___ blanca.', choices: ['fue', 'era', 'es'], answer: 1 }
+            },
+            {
+              title: 'como: like, as',
+              point: 'como compares two things: brillaba como un relámpago (shone like lightning), blanca como la nieve (white as snow).',
+              rows: [
+                ['como un relámpago', 'like lightning'],
+                ['blanca como la nieve', 'white as snow'],
+                ['fuerte como un león', 'strong as a lion'],
+                ['como siempre', 'as always']
+              ],
+              examples: [
+                ['Corre como el viento.', 'He runs like the wind.'],
+                ['Es dulce como la miel.', 'It’s sweet as honey.']
+              ],
+              quiz: { q: '“white as snow” = blanca ___ la nieve', choices: ['que', 'como', 'de'], answer: 1 }
+            },
+            {
+              title: 'Irregular preterites: cayeron, se produjo',
+              point: 'caer → cayeron (the i becomes y), producirse → se produjo (-ducir verbs end in -dujo). temblar is regular in the preterite: temblaron.',
+              rows: [
+                ['caer → cayeron', 'they fell'],
+                ['producirse → se produjo', 'it happened, there was'],
+                ['temblar → temblaron', 'they shook'],
+                ['ver → vieron', 'they saw']
+              ],
+              examples: [
+                ['Se cayó de la bicicleta.', 'He fell off his bike.'],
+                ['Se produjo un accidente.', 'An accident happened.']
+              ],
+              note: 'temblar de miedo = to shake with fear. por completo = completely.',
+              quiz: { q: '“They fell.” ___.', choices: ['Cayeron', 'Caieron', 'Caen'], answer: 0 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Describing your Sunday routine.', es: 'Los domingos me levanto temprano y voy a la iglesia.', en: 'On Sundays I get up early and go to church.', parts: [['Los domingos', 'on Sundays'], ['me levanto temprano', 'I get up early'], ['y voy a la iglesia', 'and go to church']], explain: 'Los domingos (no word for “on”) = every Sunday. levantarse is reflexive.', more: [['Después desayunamos juntos.', 'Afterward we have breakfast together.'], ['¿Y tú qué haces?', 'And what do you do?']], reply: ['Yo también voy, ¡nos vemos allí!', 'I go too, see you there!'] },
+            { kind: 'Everyday', situation: 'Talking about a small earthquake.', es: 'Anoche hubo un temblor. ¡Toda la casa tembló!', en: 'Last night there was a tremor. The whole house shook!', parts: [['Anoche hubo un temblor', 'last night there was a tremor'], ['¡Toda la casa tembló!', 'the whole house shook!']], explain: 'hubo = there was (the preterite of hay, for an event). In Mexico a small earthquake is called a temblor.', more: [['¿Lo sentiste?', 'Did you feel it?'], ['Me desperté asustado.', 'I woke up scared.']], reply: ['Sí, ¡qué miedo!', 'Yes, how scary!'] },
+            { kind: 'Faith', situation: 'Telling the Easter story.', es: 'El domingo temprano, las mujeres fueron a la tumba.', en: 'Early on Sunday, the women went to the tomb.', parts: [['El domingo temprano', 'early on Sunday'], ['las mujeres', 'the women'], ['fueron a la tumba', 'went to the tomb']], explain: 'fueron is the preterite of ir (ellas). El domingo = on Sunday.', more: [['La piedra ya no estaba.', 'The stone was no longer there.'], ['Vieron a un ángel.', 'They saw an angel.']], reply: ['¡Y la tumba estaba vacía!', 'And the tomb was empty!'] },
+            { kind: 'Faith', situation: 'Talking about God’s power at Easter.', es: 'Nada pudo detener a Jesús, ni la muerte ni la piedra.', en: 'Nothing could stop Jesus, not death and not the stone.', parts: [['Nada pudo detener a Jesús', 'nothing could stop Jesus'], ['ni la muerte ni la piedra', 'not death and not the stone']], explain: 'pudo is the preterite of poder. ni … ni = neither … nor.', more: [['¡Él vive!', 'He lives!'], ['Dios es poderoso.', 'God is powerful.']], reply: ['¡Aleluya!', 'Hallelujah!'] }
+          ],
+          write: {
+            prompt: 'Describe a morning: one description in the imperfect and two events in the preterite.',
+            frame: 'Era ___. ___ y ___.',
+            sample: 'Era temprano. Me levanté y preparé café.',
+            sampleEn: 'It was early. I got up and made coffee.'
+          }
+        },
+        {
+          id: 'b7_8', num: '7-8', title: 'He isn’t here', refs: 'Matthew 28:5-7', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Mateo+28&version=NTV',
+          goal: 'I can give ustedes commands (vengan, vean, vayan), use estar for where someone is, and report a promise with the conditional (dijo que sucedería).',
+          verses: [
+            { ref: 'Mateo 28:5', es: "Entonces, el ángel les habló a las mujeres: «¡No teman!—dijo—. Sé que buscan a Jesús, el que fue crucificado.", en: 'Then the angel spoke to the women. “Don’t be afraid!” he said. “I know you are looking for Jesus, the one who was crucified.',
+              gloss: [['Entonces', 'then'], ['el ángel', 'the angel'], ['les habló', 'spoke', 'hablar', 'preterite · él (he)'], ['a las mujeres', 'to the women'], ['No teman', 'don’t be afraid', 'temer', 'negative command · ustedes'], ['dijo', 'he said', 'decir', 'preterite · él (he)'], ['Sé', 'I know', 'saber', 'present · yo (I)'], ['que', 'that'], ['buscan', 'you are looking for', 'buscar', 'present · ustedes (you all)'], ['a Jesús', 'Jesus'], ['el que', 'the one who'], ['fue crucificado', 'was crucified', 'ser', 'preterite · él (he), with a participle']],
+              explain: { es: 'El ángel calmó a las mujeres. Sabía que buscaban a Jesús.', en: 'The angel calmed the women. He knew they were looking for Jesus.',
+                words: [['calmó a las mujeres', 'calmed the women'], ['Sabía', 'he knew'], ['buscaban a Jesús', 'they were looking for Jesus']] } },
+            { ref: 'Mateo 28:6', es: "¡No está aquí! Ha resucitado tal como dijo que sucedería. Vengan, vean el lugar donde estaba su cuerpo.", en: 'He isn’t here! He has risen, just as he said would happen. Come, see the place where his body was.',
+              gloss: [['No está', 'he is not', 'estar', 'present · él (he)'], ['aquí', 'here'], ['Ha resucitado', 'he has risen', 'resucitar', 'present perfect · él (he)'], ['tal como', 'just as'], ['dijo', 'he said', 'decir', 'preterite · él (he)'], ['que', 'that'], ['sucedería', 'it would happen', 'suceder', 'conditional · él (it)'], ['Vengan', 'come', 'venir', 'command · ustedes'], ['vean', 'see', 'ver', 'command · ustedes'], ['el lugar', 'the place'], ['donde', 'where'], ['estaba', 'was', 'estar', 'imperfect · él (it)'], ['su cuerpo', 'his body']],
+              explain: { es: 'Jesús no está muerto. Está vivo, como él prometió.', en: 'Jesus is not dead. He is alive, as he promised.',
+                words: [['no está muerto', 'is not dead'], ['Está vivo', 'he is alive'], ['como él prometió', 'as he promised']] } },
+            { ref: 'Mateo 28:7', es: "Y ahora, vayan rápidamente y cuéntenles a sus discípulos que ha resucitado y que va delante de ustedes a Galilea. Allí lo verán. Recuerden lo que les he dicho».", en: 'And now, go quickly and tell his disciples that he has risen and is going ahead of you to Galilee. You will see him there. Remember what I have told you.”',
+              gloss: [['Y', 'and'], ['ahora', 'now'], ['vayan', 'go', 'ir', 'command · ustedes'], ['rápidamente', 'quickly'], ['cuéntenles', 'tell (them)', 'contar', 'command · ustedes, + les'], ['a sus discípulos', 'his disciples'], ['que', 'that'], ['ha resucitado', 'he has risen', 'resucitar', 'present perfect · él (he)'], ['va delante de ustedes', 'is going ahead of you', 'ir', 'present · él (he)'], ['a Galilea', 'to Galilee'], ['Allí', 'there'], ['lo verán', 'you will see him', 'ver', 'future · ustedes (you all)'], ['Recuerden', 'remember', 'recordar', 'command · ustedes'], ['lo que', 'what'], ['les he dicho', 'I have told you', 'decir', 'present perfect · yo (I)']],
+              explain: { es: 'Las mujeres tenían que ir pronto a contar la noticia a los discípulos.', en: 'The women had to go quickly to tell the news to the disciples.',
+                words: [['tenían que ir pronto', 'had to go quickly'], ['contar la noticia', 'tell the news'], ['a los discípulos', 'to the disciples']] } }
+          ],
+          words: [
+            ['temer', 'to fear'],
+            ['buscar', 'to look for'],
+            ['resucitar', 'to rise from the dead'],
+            ['el lugar', 'place'],
+            ['el cuerpo', 'body'],
+            ['el discípulo', 'disciple']
+          ],
+          grammar: [
+            {
+              title: 'ustedes commands: vengan, vean, vayan',
+              point: 'The angel gives the women commands with the ustedes form of the subjunctive: vengan (come), vean (see), vayan (go), recuerden (remember). In Latin America this is the plural command for friends and strangers alike.',
+              rows: [
+                ['vengan', 'come'],
+                ['vean', 'see'],
+                ['vayan', 'go'],
+                ['recuerden', 'remember']
+              ],
+              examples: [
+                ['Vengan a comer.', 'Come and eat.'],
+                ['Vayan con cuidado.', 'Go carefully.']
+              ],
+              quiz: { q: '“Come and see!” (ustedes) ¡___ y vean!', choices: ['Vienen', 'Vengan', 'Ven'], answer: 1 }
+            },
+            {
+              title: 'estar for location: No está aquí',
+              point: 'Use estar to say where someone or something is: ¡No está aquí! (He isn’t here!), el lugar donde estaba su cuerpo (the place where his body was).',
+              rows: [
+                ['No está aquí', 'he isn’t here'],
+                ['estaba su cuerpo', 'his body was'],
+                ['¿Dónde está?', 'where is it?'],
+                ['Está en casa', 'he’s at home']
+              ],
+              examples: [
+                ['¿Dónde están las llaves?', 'Where are the keys?'],
+                ['Mamá no está; salió.', 'Mom isn’t here; she went out.']
+              ],
+              quiz: { q: '“He isn’t here.” No ___ aquí.', choices: ['es', 'está', 'hay'], answer: 1 }
+            },
+            {
+              title: 'Reporting a promise: dijo que + conditional',
+              point: 'To report what someone said about the future, use a past verb + the conditional: tal como dijo que sucedería (just as he said would happen).',
+              rows: [
+                ['dijo que sucedería', 'he said it would happen'],
+                ['dijo que vendría', 'he said he would come'],
+                ['prometió que llamaría', 'he promised he would call'],
+                ['dice que vendrá', 'he says he will come']
+              ],
+              examples: [
+                ['Me dijo que llegaría tarde.', 'He told me he would arrive late.'],
+                ['Prometiste que me ayudarías.', 'You promised you would help me.']
+              ],
+              quiz: { q: '“She said she would come.” Dijo que ___.', choices: ['vendrá', 'vendría', 'viene'], answer: 1 }
+            },
+            {
+              title: 'The present perfect: ha resucitado, he dicho',
+              point: 'ha resucitado = he has risen. Some participles are irregular: decir → dicho (lo que les he dicho = what I have told you), hacer → hecho.',
+              rows: [
+                ['ha resucitado', 'he has risen'],
+                ['les he dicho', 'I have told you'],
+                ['decir → dicho', 'irregular participle'],
+                ['hacer → hecho', 'irregular participle']
+              ],
+              examples: [
+                ['¿Qué has hecho hoy?', 'What have you done today?'],
+                ['Ya te lo he dicho.', 'I’ve already told you.']
+              ],
+              quiz: { q: '“I have told you.” Te lo he ___.', choices: ['decido', 'dicho', 'dijo'], answer: 1 }
+            },
+            {
+              title: 'Sé que, el que, delante de',
+              point: 'Sé que… = I know that… (saber for facts). el que = the one who: el que fue crucificado. delante de = in front of, ahead of.',
+              rows: [
+                ['Sé que buscan', 'I know you are looking for'],
+                ['el que fue crucificado', 'the one who was crucified'],
+                ['delante de', 'in front of, ahead of'],
+                ['donde', 'where']
+              ],
+              examples: [
+                ['Sé que tienes razón.', 'I know you’re right.'],
+                ['El que llegue primero gana.', 'Whoever arrives first wins.']
+              ],
+              note: 'No teman = Don’t be afraid (from temer). It means the same as No tengan miedo.',
+              quiz: { q: '“I know that you are tired.” ___ que estás cansado.', choices: ['Conozco', 'Sé', 'Sabe'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Calling the family to dinner.', es: '¡Vengan a comer! La comida está lista.', en: 'Come and eat! The food is ready.', parts: [['¡Vengan a comer!', 'come and eat!'], ['La comida está lista', 'the food is ready']], explain: 'Vengan is the ustedes command of venir. estar listo = to be ready.', more: [['Lávense las manos.', 'Wash your hands.'], ['Siéntense, por favor.', 'Sit down, please.']], reply: ['¡Ya vamos!', 'We’re coming!'] },
+            { kind: 'Everyday', situation: 'Waiting for a friend who is late.', es: 'Me dijo que llegaría a las seis, pero todavía no está aquí.', en: 'He told me he would arrive at six, but he still isn’t here.', parts: [['Me dijo que llegaría', 'he told me he would arrive'], ['a las seis', 'at six'], ['pero todavía no está aquí', 'but he still isn’t here']], explain: 'dijo que + conditional (llegaría) reports what someone promised. estar is used for location.', more: [['Voy a llamarlo.', 'I’m going to call him.'], ['Seguro hay tráfico.', 'There’s probably traffic.']], reply: ['Esperemos cinco minutos más.', 'Let’s wait five more minutes.'] },
+            { kind: 'Faith', situation: 'Greeting people at church on Easter.', es: '¡No está aquí! ¡Ha resucitado!', en: 'He isn’t here! He has risen!', parts: [['¡No está aquí!', 'he isn’t here!'], ['¡Ha resucitado!', 'he has risen!']], explain: 'estar for location; ha resucitado is the present perfect of resucitar.', more: [['¡Cristo vive!', 'Christ lives!'], ['¡Feliz Pascua!', 'Happy Easter!']], reply: ['¡Es verdad, ha resucitado!', 'It’s true, he has risen!'] },
+            { kind: 'Faith', situation: 'Encouraging others to share the good news.', es: 'Vayan y cuéntenles a todos que Jesús vive.', en: 'Go and tell everyone that Jesus lives.', parts: [['Vayan', 'go'], ['y cuéntenles a todos', 'and tell everyone'], ['que Jesús vive', 'that Jesus lives']], explain: 'vayan is the ustedes command of ir. cuéntenles = cuenten + les (to them), with an added accent.', more: [['Empiecen con su familia.', 'Start with your family.'], ['No tengan miedo.', 'Don’t be afraid.']], reply: ['¡Sí! Vamos a contarlo.', 'Yes! We’re going to tell it.'] }
+          ],
+          write: {
+            prompt: 'Report something someone promised, using dijo que + conditional.',
+            frame: '___ me dijo que ___.',
+            sample: 'Mi papá me dijo que vendría a visitarme en Navidad.',
+            sampleEn: 'My dad told me he would come to visit me at Christmas.'
+          }
+        },
+        {
+          id: 'b7_9', num: '7-9', title: 'Jesus meets the women', refs: 'Matthew 28:8-10', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Mateo+28&version=NTV',
+          goal: 'I can say “leave” with irse, describe mixed feelings with estar + adjectives, and pass on a request with decir que + subjunctive.',
+          verses: [
+            { ref: 'Mateo 28:8', es: "Las mujeres se fueron a toda prisa. Estaban asustadas pero a la vez llenas de gran alegría, y se apresuraron para dar el mensaje del ángel a los discípulos.", en: 'The women left in a great hurry. They were scared but at the same time full of great joy, and they hurried to give the angel’s message to the disciples.',
+              gloss: [['Las mujeres', 'the women'], ['se fueron', 'left', 'irse', 'preterite · ellas (they)'], ['a toda prisa', 'in a great hurry'], ['Estaban asustadas', 'they were scared', 'estar', 'imperfect · ellas (they)'], ['pero', 'but'], ['a la vez', 'at the same time'], ['llenas de gran alegría', 'full of great joy'], ['y', 'and'], ['se apresuraron', 'hurried', 'apresurarse', 'preterite · ellas (they)'], ['para dar', 'to give', 'dar', 'infinitive'], ['el mensaje', 'the message'], ['del ángel', 'of the angel'], ['a los discípulos', 'to the disciples']],
+              explain: { es: 'Las mujeres sentían miedo y alegría al mismo tiempo, y corrieron a dar la noticia.', en: 'The women felt fear and joy at the same time, and they ran to give the news.',
+                words: [['sentían miedo y alegría', 'felt fear and joy'], ['al mismo tiempo', 'at the same time'], ['corrieron a dar la noticia', 'ran to give the news']] } },
+            { ref: 'Mateo 28:9', es: "Mientras iban, Jesús les salió al encuentro y las saludó. Ellas corrieron hasta él, abrazaron sus pies y lo adoraron.", en: 'While they were going, Jesus came to meet them and greeted them. They ran to him, held his feet and worshiped him.',
+              gloss: [['Mientras', 'while'], ['iban', 'they were going', 'ir', 'imperfect · ellas (they)'], ['Jesús', 'Jesus'], ['les salió al encuentro', 'came out to meet them', 'salir', 'preterite · él (he)'], ['y', 'and'], ['las saludó', 'greeted them', 'saludar', 'preterite · él (he)'], ['Ellas', 'they'], ['corrieron', 'ran', 'correr', 'preterite · ellas (they)'], ['hasta él', 'to him'], ['abrazaron', 'held, hugged', 'abrazar', 'preterite · ellas (they)'], ['sus pies', 'his feet'], ['lo adoraron', 'worshiped him', 'adorar', 'preterite · ellas (they)']],
+              explain: { es: 'En el camino, Jesús apareció. Ellas lo abrazaron y lo adoraron.', en: 'On the way, Jesus appeared. They held on to him and worshiped him.',
+                words: [['En el camino', 'on the way'], ['Jesús apareció', 'Jesus appeared'], ['lo abrazaron', 'they held on to him']] } },
+            { ref: 'Mateo 28:10', es: "Entonces Jesús les dijo: «¡No teman! Digan a mis hermanos que vayan a Galilea, y allí me verán».", en: 'Then Jesus said to them, “Don’t be afraid! Tell my brothers to go to Galilee, and they will see me there.”',
+              gloss: [['Entonces', 'then'], ['Jesús', 'Jesus'], ['les dijo', 'told them', 'decir', 'preterite · él (he)'], ['No teman', 'don’t be afraid', 'temer', 'negative command · ustedes'], ['Digan', 'tell', 'decir', 'command · ustedes'], ['a mis hermanos', 'my brothers'], ['que', 'to'], ['vayan', 'go', 'ir', 'present subjunctive · ellos (they)'], ['a Galilea', 'to Galilee'], ['y', 'and'], ['allí', 'there'], ['me verán', 'they will see me', 'ver', 'future · ellos (they)']],
+              explain: { es: 'Jesús les dijo que no tuvieran miedo y que llevaran el mensaje.', en: 'Jesus told them not to be afraid and to take the message.',
+                words: [['no tuvieran miedo', 'not to be afraid'], ['llevaran el mensaje', 'take the message']] } }
+          ],
+          words: [
+            ['asustado', 'scared'],
+            ['a la vez', 'at the same time'],
+            ['apresurarse', 'to hurry'],
+            ['saludar', 'to greet'],
+            ['abrazar', 'to hug, to hold'],
+            ['adorar', 'to worship']
+          ],
+          grammar: [
+            {
+              title: 'irse or ir?',
+              point: 'irse = to leave (go away from a place): las mujeres se fueron (the women left). ir = to go (to a place): fueron a la tumba (they went to the tomb).',
+              rows: [
+                ['se fueron', 'they left'],
+                ['fueron', 'they went'],
+                ['me voy', 'I’m leaving'],
+                ['voy', 'I’m going']
+              ],
+              examples: [
+                ['Ya me voy, ¡adiós!', 'I’m leaving now, bye!'],
+                ['Se fueron temprano.', 'They left early.']
+              ],
+              quiz: { q: '“I’m leaving now.” Ya ___.', choices: ['voy', 'me voy', 'fui'], answer: 1 }
+            },
+            {
+              title: 'Mixed feelings with estar',
+              point: 'Feelings use estar, and the adjective matches the people: Estaban asustadas pero a la vez llenas de gran alegría (They were scared but at the same time full of great joy).',
+              rows: [
+                ['asustadas', 'scared (f, plural)'],
+                ['llenas de alegría', 'full of joy'],
+                ['a la vez', 'at the same time'],
+                ['nervioso pero feliz', 'nervous but happy']
+              ],
+              examples: [
+                ['Estoy nervioso pero feliz.', 'I’m nervous but happy.'],
+                ['Estaba triste y contenta a la vez.', 'She was sad and happy at the same time.']
+              ],
+              quiz: { q: '“The women were scared.” Las mujeres estaban ___.', choices: ['asustado', 'asustadas', 'asustados'], answer: 1 }
+            },
+            {
+              title: 'The imperfect of ir: iban',
+              point: 'ir is irregular in the imperfect: iba, ibas, iba, íbamos, iban. Mientras iban (while they were going) sets the scene for what happened.',
+              rows: [
+                ['mientras iban', 'while they were going'],
+                ['iba', 'I was going, he was going'],
+                ['íbamos', 'we were going'],
+                ['ir → iba', 'irregular imperfect']
+              ],
+              examples: [
+                ['Mientras iba al trabajo, te vi.', 'While I was going to work, I saw you.'],
+                ['Íbamos a la playa cada verano.', 'We used to go to the beach every summer.']
+              ],
+              quiz: { q: '“While we were going home…” Mientras ___ a casa…', choices: ['fuimos', 'íbamos', 'vamos'], answer: 1 }
+            },
+            {
+              title: 'lo, las: him, them',
+              point: 'Object pronouns match the people: las saludó (he greeted them, the women), lo adoraron (they worshiped him).',
+              rows: [
+                ['las saludó', 'he greeted them (f)'],
+                ['lo adoraron', 'they worshiped him'],
+                ['los vi', 'I saw them (m)'],
+                ['la abracé', 'I hugged her']
+              ],
+              examples: [
+                ['Las llamé ayer.', 'I called them (f) yesterday.'],
+                ['Lo esperamos en la puerta.', 'We waited for him at the door.']
+              ],
+              quiz: { q: '“He greeted them (the women).” ___ saludó.', choices: ['Los', 'Las', 'Les'], answer: 1 }
+            },
+            {
+              title: 'decir que + subjunctive: tell someone to do',
+              point: 'When decir passes on a request, the next verb is subjunctive: Digan a mis hermanos que vayan a Galilea (Tell my brothers to go to Galilee). When it passes on information, it is indicative: dice que está enfermo.',
+              rows: [
+                ['digan… que vayan', 'tell them to go'],
+                ['dile que venga', 'tell him to come'],
+                ['me dijo que esperara', 'he told me to wait'],
+                ['dice que viene', 'he says he’s coming (information)']
+              ],
+              examples: [
+                ['Dile que me llame.', 'Tell him to call me.'],
+                ['Dice que está enfermo.', 'He says he’s sick.']
+              ],
+              note: 'salir al encuentro = to come out to meet someone.',
+              quiz: { q: '“Tell her to come.” Dile que ___.', choices: ['viene', 'venga', 'vendrá'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Leaving a party.', es: 'Ya me voy. ¡Gracias por todo!', en: 'I’m leaving now. Thanks for everything!', parts: [['Ya me voy', 'I’m leaving now'], ['¡Gracias por todo!', 'thanks for everything!']], explain: 'irse = to leave (reflexive). ir = to go somewhere.', more: [['Se hace tarde.', 'It’s getting late.'], ['Nos vemos pronto.', 'See you soon.']], reply: ['¡Cuídate! Que llegues bien.', 'Take care! Get home safely.'] },
+            { kind: 'Everyday', situation: 'Passing on a message to a coworker.', es: 'Dile a Ana que me llame cuando pueda.', en: 'Tell Ana to call me when she can.', parts: [['Dile a Ana', 'tell Ana'], ['que me llame', 'to call me'], ['cuando pueda', 'when she can']], explain: 'decir que + subjunctive (llame) passes on a request. cuando + subjunctive (pueda) is for the future.', more: [['Es urgente.', 'It’s urgent.'], ['No hay prisa.', 'There’s no rush.']], reply: ['Claro, yo le digo.', 'Sure, I’ll tell her.'] },
+            { kind: 'Faith', situation: 'Saying how you feel on Easter morning.', es: 'Estoy lleno de alegría: ¡Jesús está vivo!', en: 'I’m full of joy: Jesus is alive!', parts: [['Estoy lleno de alegría', 'I’m full of joy'], ['¡Jesús está vivo!', 'Jesus is alive!']], explain: 'estar lleno de = to be full of. A woman says llena. estar vivo = to be alive.', more: [['¡Feliz Pascua!', 'Happy Easter!'], ['Vamos a celebrar.', 'Let’s celebrate.']], reply: ['¡Yo también! Aleluya.', 'Me too! Hallelujah.'] },
+            { kind: 'Faith', situation: 'A time of worship.', es: 'Como las mujeres, quiero correr hacia Jesús y adorarlo.', en: 'Like the women, I want to run to Jesus and worship him.', parts: [['Como las mujeres', 'like the women'], ['quiero correr hacia Jesús', 'I want to run to Jesus'], ['y adorarlo', 'and worship him']], explain: 'adorarlo = adorar + lo (him), attached to the infinitive.', more: [['Él es digno.', 'He is worthy.'], ['Te adoro, Señor.', 'I worship you, Lord.']], reply: ['Amén. Adorémoslo juntos.', 'Amen. Let’s worship him together.'] }
+          ],
+          write: {
+            prompt: 'Write a message you want someone to pass on, with dile que + subjunctive.',
+            frame: 'Dile a ___ que ___.',
+            sample: 'Dile a mi hermano que venga a cenar el domingo.',
+            sampleEn: 'Tell my brother to come to dinner on Sunday.'
+          }
+        },
+        {
+          id: 'b7_10', num: '7-10', title: 'On the road to Emmaus', refs: 'Luke 24:13-16', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Lucas+24&version=NTV',
+          goal: 'I can set a scene with the imperfect (iban, hablaban), say when something began with comenzar a, and say how far away a place is.',
+          verses: [
+            { ref: 'Lucas 24:13', es: "Ese mismo día, dos de los seguidores de Jesús iban camino al pueblo de Emaús, a unos once kilómetros de Jerusalén.", en: 'That same day two of Jesus’ followers were on their way to the town of Emmaus, about eleven kilometers from Jerusalem.',
+              gloss: [['Ese mismo día', 'that same day'], ['dos de los seguidores', 'two of the followers'], ['de Jesús', 'of Jesus'], ['iban', 'were going', 'ir', 'imperfect · ellos (they)'], ['camino al pueblo', 'on the way to the town'], ['de Emaús', 'of Emmaus'], ['a unos once kilómetros', 'about eleven kilometers away'], ['de Jerusalén', 'from Jerusalem']],
+              explain: { es: 'Dos amigos de Jesús caminaban a un pueblo llamado Emaús.', en: 'Two friends of Jesus were walking to a town called Emmaus.',
+                words: [['Dos amigos de Jesús', 'two friends of Jesus'], ['caminaban', 'were walking'], ['un pueblo llamado Emaús', 'a town called Emmaus']] } },
+            { ref: 'Lucas 24:14', es: "Al ir caminando, hablaban acerca de las cosas que habían sucedido.", en: 'As they walked along, they were talking about the things that had happened.',
+              gloss: [['Al ir caminando', 'as they walked along', 'ir', 'al + infinitive + gerund'], ['hablaban', 'they were talking', 'hablar', 'imperfect · ellos (they)'], ['acerca de', 'about'], ['las cosas', 'the things'], ['que', 'that'], ['habían sucedido', 'had happened', 'suceder', 'past perfect · ellas (they)']],
+              explain: { es: 'Mientras caminaban, hablaban de la muerte de Jesús.', en: 'While they were walking, they were talking about Jesus’ death.',
+                words: [['Mientras caminaban', 'while they were walking'], ['la muerte de Jesús', 'Jesus’ death']] } },
+            { ref: 'Lucas 24:15', es: "Mientras conversaban y hablaban, de pronto Jesús mismo se apareció y comenzó a caminar con ellos;", en: 'While they were talking and discussing, suddenly Jesus himself appeared and began walking with them;',
+              gloss: [['Mientras', 'while'], ['conversaban', 'they were talking', 'conversar', 'imperfect · ellos (they)'], ['y', 'and'], ['hablaban', 'discussing', 'hablar', 'imperfect · ellos (they)'], ['de pronto', 'suddenly'], ['Jesús mismo', 'Jesus himself'], ['se apareció', 'appeared', 'aparecerse', 'preterite · él (he)'], ['comenzó a', 'began to', 'comenzar', 'preterite · él (he)'], ['caminar', 'walk', 'caminar', 'infinitive'], ['con ellos', 'with them']],
+              explain: { es: 'Jesús llegó y empezó a caminar con ellos.', en: 'Jesus came and began to walk with them.',
+                words: [['Jesús llegó', 'Jesus came'], ['empezó a caminar', 'began to walk']] } },
+            { ref: 'Lucas 24:16', es: "pero Dios impidió que lo reconocieran.", en: 'but God kept them from recognizing him.',
+              gloss: [['pero', 'but'], ['Dios', 'God'], ['impidió', 'kept … from', 'impedir', 'preterite · él (he)'], ['que', 'that'], ['lo reconocieran', 'they recognized him', 'reconocer', 'past subjunctive · ellos (they)']],
+              explain: { es: 'Pero ellos no sabían que era Jesús.', en: 'But they didn’t know it was Jesus.',
+                words: [['no sabían', 'didn’t know'], ['era Jesús', 'it was Jesus']] } }
+          ],
+          words: [
+            ['el seguidor', 'follower'],
+            ['el camino', 'road, way'],
+            ['caminar', 'to walk'],
+            ['conversar', 'to talk, to chat'],
+            ['comenzar a', 'to begin to'],
+            ['impedir', 'to prevent, to keep from']
+          ],
+          grammar: [
+            {
+              title: 'The imperfect sets the scene',
+              point: 'A story often opens with the imperfect: dos de los seguidores… iban camino al pueblo (two followers were on their way to the town), hablaban (they were talking), conversaban (they were chatting).',
+              rows: [
+                ['iban camino a', 'were on their way to'],
+                ['hablaban', 'were talking'],
+                ['conversaban', 'were chatting'],
+                ['ir → iban', 'irregular imperfect']
+              ],
+              examples: [
+                ['Íbamos al mercado cuando empezó a llover.', 'We were going to the market when it started to rain.'],
+                ['Los niños jugaban en el parque.', 'The kids were playing in the park.']
+              ],
+              quiz: { q: '“They were talking about the news.” ___ de las noticias.', choices: ['Hablaron', 'Hablaban', 'Hablan'], answer: 1 }
+            },
+            {
+              title: 'comenzar a / empezar a + infinitive',
+              point: 'comenzar a and empezar a = to begin to: comenzó a caminar con ellos (he began to walk with them). Both change e → ie in the present: comienzo, empiezo.',
+              rows: [
+                ['comenzó a caminar', 'he began to walk'],
+                ['empezó a llover', 'it started to rain'],
+                ['comienzo a entender', 'I’m beginning to understand'],
+                ['e → ie', 'comienzo, empiezo']
+              ],
+              examples: [
+                ['Empecé a estudiar español.', 'I started studying Spanish.'],
+                ['¿A qué hora comienza el culto?', 'What time does the service start?']
+              ],
+              quiz: { q: '“It started to rain.” Empezó ___ llover.', choices: ['de', 'a', 'en'], answer: 1 }
+            },
+            {
+              title: 'impedir que + past subjunctive',
+              point: 'After impedir que (keep from) or no permitir que (not let) in the past, the next verb is past subjunctive: Dios impidió que lo reconocieran (God kept them from recognizing him).',
+              rows: [
+                ['impidió que lo reconocieran', 'kept them from recognizing him'],
+                ['no permitió que entraran', 'didn’t let them come in'],
+                ['reconocer → reconocieran', 'past subjunctive'],
+                ['impedir (e → i)', 'impido, impide']
+              ],
+              examples: [
+                ['La lluvia impidió que saliéramos.', 'The rain kept us from going out.'],
+                ['Mi mamá no permitió que fuera.', 'My mom didn’t let me go.']
+              ],
+              quiz: { q: '“The rain kept us from going out.” La lluvia impidió que ___.', choices: ['salimos', 'saliéramos', 'salir'], answer: 1 }
+            },
+            {
+              title: 'mismo: same, himself',
+              point: 'Before a noun, mismo means same: ese mismo día (that same day). After a person, it means -self: Jesús mismo (Jesus himself). It matches the noun: la misma calle.',
+              rows: [
+                ['ese mismo día', 'that same day'],
+                ['Jesús mismo', 'Jesus himself'],
+                ['yo mismo', 'I myself'],
+                ['lo mismo', 'the same thing']
+              ],
+              examples: [
+                ['Lo hice yo mismo.', 'I did it myself.'],
+                ['Vivimos en la misma calle.', 'We live on the same street.']
+              ],
+              quiz: { q: '“the same street” = la ___ calle', choices: ['mismo', 'misma', 'mismas'], answer: 1 }
+            },
+            {
+              title: 'Distance: a … de',
+              point: 'To say how far away something is, use a + distance + de: a unos once kilómetros de Jerusalén (about eleven kilometers from Jerusalem). unos before a number = about.',
+              rows: [
+                ['a once kilómetros de', 'eleven kilometers from'],
+                ['a unos', 'about'],
+                ['¿A qué distancia está?', 'how far is it?'],
+                ['queda cerca', 'it’s close by']
+              ],
+              examples: [
+                ['Mi casa está a dos cuadras de aquí.', 'My house is two blocks from here.'],
+                ['El pueblo queda a una hora.', 'The town is an hour away.']
+              ],
+              note: 'al ir caminando = as they were walking along. aparecerse = to appear (to someone).',
+              quiz: { q: '“two kilometers from here” = ___ dos kilómetros de aquí', choices: ['en', 'a', 'de'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Telling a neighbor how far you live.', es: 'Vivo a unos diez minutos de aquí, caminando.', en: 'I live about ten minutes from here, on foot.', parts: [['Vivo a unos diez minutos', 'I live about ten minutes away'], ['de aquí', 'from here'], ['caminando', 'on foot']], explain: 'a + distance + de = … away from. The gerund caminando = on foot, walking.', more: [['¿Quieres caminar conmigo?', 'Do you want to walk with me?'], ['Queda cerca.', 'It’s close.']], reply: ['Sí, vamos caminando.', 'Yes, let’s walk.'] },
+            { kind: 'Everyday', situation: 'Telling about a long walk with a friend.', es: 'Íbamos caminando y hablando de todo.', en: 'We were walking along and talking about everything.', parts: [['Íbamos caminando', 'we were walking along'], ['y hablando de todo', 'and talking about everything']], explain: 'ir + gerund = to be doing something along the way. íbamos is the imperfect of ir.', more: [['El tiempo pasó rápido.', 'Time went by fast.'], ['Fue una buena plática.', 'It was a good chat.']], reply: ['¡Qué bonito! Me alegra.', 'How nice! I’m glad.'] },
+            { kind: 'Faith', situation: 'Talking about Jesus being near.', es: 'Jesús camina con nosotros, aunque a veces no lo reconocemos.', en: 'Jesus walks with us, even though sometimes we don’t recognize him.', parts: [['Jesús camina con nosotros', 'Jesus walks with us'], ['aunque a veces', 'even though sometimes'], ['no lo reconocemos', 'we don’t recognize him']], explain: 'aunque + indicative = although (for a fact). lo = him.', more: [['Él está cerca.', 'He is near.'], ['Nunca estamos solos.', 'We are never alone.']], reply: ['Qué consuelo saber eso.', 'What a comfort to know that.'] },
+            { kind: 'Faith', situation: 'Starting a Bible study.', es: 'Comencemos a leer desde el versículo trece.', en: 'Let’s start reading from verse thirteen.', parts: [['Comencemos a leer', 'let’s start reading'], ['desde el versículo trece', 'from verse thirteen']], explain: 'Comencemos = let’s begin (nosotros subjunctive; z changes to c before e). comenzar a + infinitive.', more: [['¿Quién quiere leer?', 'Who wants to read?'], ['Abran sus Biblias.', 'Open your Bibles.']], reply: ['Yo leo primero.', 'I’ll read first.'] }
+          ],
+          write: {
+            prompt: 'Set a scene with the imperfect and say what started to happen.',
+            frame: 'Íbamos ___ cuando comenzó a ___.',
+            sample: 'Íbamos a la iglesia cuando comenzó a llover.',
+            sampleEn: 'We were going to church when it started to rain.'
+          }
+        },
+        {
+          id: 'b7_11', num: '7-11', title: 'What are you talking about?', refs: 'Luke 24:17-20', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Lucas+24&version=NTV',
+          goal: 'I can ask questions that start with a preposition (¿De qué…?), make a guess with deber de, and tell what someone was like and what they did (era / hizo).',
+          verses: [
+            { ref: 'Lucas 24:17', es: "Él les preguntó: —¿De qué vienen discutiendo tan profundamente por el camino? Se detuvieron de golpe, con sus rostros cargados de tristeza.", en: 'He asked them, “What are you discussing so deeply as you walk along?” They stopped short, their faces full of sadness.',
+              gloss: [['Él', 'he'], ['les preguntó', 'asked them', 'preguntar', 'preterite · él (he)'], ['De qué', 'about what'], ['vienen discutiendo', 'have you been discussing', 'venir', 'present · ustedes, + gerund'], ['tan profundamente', 'so deeply'], ['por el camino', 'along the road'], ['Se detuvieron', 'they stopped', 'detenerse', 'preterite · ellos (they)'], ['de golpe', 'suddenly, all at once'], ['con sus rostros', 'with their faces'], ['cargados de tristeza', 'full of sadness']],
+              explain: { es: 'Jesús les preguntó de qué hablaban. Ellos estaban muy tristes.', en: 'Jesus asked them what they were talking about. They were very sad.',
+                words: [['de qué hablaban', 'what they were talking about'], ['estaban muy tristes', 'were very sad']] } },
+            { ref: 'Lucas 24:18', es: "Entonces uno de ellos, llamado Cleofas, contestó: —Tú debes de ser la única persona en Jerusalén que no oyó acerca de las cosas que han sucedido allí en los últimos días.", en: 'Then one of them, named Cleopas, answered, “You must be the only person in Jerusalem who hasn’t heard about the things that have happened there in the last few days.”',
+              gloss: [['Entonces', 'then'], ['uno de ellos', 'one of them'], ['llamado Cleofas', 'named Cleopas'], ['contestó', 'answered', 'contestar', 'preterite · él (he)'], ['Tú', 'you'], ['debes de ser', 'must be', 'deber', 'present · tú (you)'], ['la única persona', 'the only person'], ['en Jerusalén', 'in Jerusalem'], ['que', 'who'], ['no oyó', 'didn’t hear', 'oír', 'preterite · ella (the person)'], ['acerca de', 'about'], ['las cosas', 'the things'], ['han sucedido', 'have happened', 'suceder', 'present perfect · ellas (they)'], ['allí', 'there'], ['en los últimos días', 'in the last few days']],
+              explain: { es: 'Cleofas se sorprendió, porque todos sabían lo que había pasado en Jerusalén.', en: 'Cleopas was surprised, because everyone knew what had happened in Jerusalem.',
+                words: [['se sorprendió', 'was surprised'], ['todos sabían', 'everyone knew'], ['lo que había pasado', 'what had happened']] } },
+            { ref: 'Lucas 24:19', es: "—¿Qué cosas? —preguntó Jesús. —Las cosas que le sucedieron a Jesús, el hombre de Nazaret—le dijeron—. Era un profeta que hizo milagros poderosos, y también era un gran maestro a los ojos de Dios y de todo el pueblo.", en: '“What things?” Jesus asked. “The things that happened to Jesus, the man from Nazareth,” they told him. “He was a prophet who did powerful miracles, and he was also a great teacher in the eyes of God and all the people.',
+              gloss: [['Qué cosas', 'what things'], ['preguntó', 'asked', 'preguntar', 'preterite · él (he)'], ['Jesús', 'Jesus'], ['Las cosas', 'the things'], ['que', 'that'], ['le sucedieron', 'happened (to him)', 'suceder', 'preterite · ellas (they)'], ['a Jesús', 'to Jesus'], ['el hombre de Nazaret', 'the man from Nazareth'], ['le dijeron', 'they told him', 'decir', 'preterite · ellos (they)'], ['Era un profeta', 'he was a prophet', 'ser', 'imperfect · él (he)'], ['hizo milagros poderosos', 'did powerful miracles', 'hacer', 'preterite · él (he)'], ['y', 'and'], ['también', 'also'], ['era un gran maestro', 'was a great teacher', 'ser', 'imperfect · él (he)'], ['a los ojos de Dios', 'in the eyes of God'], ['de todo el pueblo', 'of all the people']],
+              explain: { es: 'Le contaron de Jesús: un profeta que hacía milagros y enseñaba bien.', en: 'They told him about Jesus: a prophet who did miracles and taught well.',
+                words: [['Le contaron de Jesús', 'they told him about Jesus'], ['hacía milagros', 'did miracles'], ['enseñaba bien', 'taught well']] } },
+            { ref: 'Lucas 24:20', es: "Sin embargo, los principales sacerdotes y otros líderes religiosos lo entregaron para que fuera condenado a muerte, y lo crucificaron.", en: 'But the leading priests and other religious leaders handed him over to be sentenced to death, and they crucified him.',
+              gloss: [['Sin embargo', 'but, however'], ['los principales sacerdotes', 'the leading priests'], ['y', 'and'], ['otros líderes religiosos', 'other religious leaders'], ['lo entregaron', 'handed him over', 'entregar', 'preterite · ellos (they)'], ['para que', 'so that'], ['fuera condenado', 'he would be sentenced', 'ser', 'past subjunctive · él (he), with a participle'], ['a muerte', 'to death'], ['lo crucificaron', 'they crucified him', 'crucificar', 'preterite · ellos (they)']],
+              explain: { es: 'Los líderes entregaron a Jesús y lo mataron en una cruz.', en: 'The leaders handed Jesus over and killed him on a cross.',
+                words: [['Los líderes', 'the leaders'], ['entregaron a Jesús', 'handed Jesus over'], ['en una cruz', 'on a cross']] } }
+          ],
+          words: [
+            ['preguntar', 'to ask'],
+            ['contestar', 'to answer'],
+            ['la tristeza', 'sadness'],
+            ['el profeta', 'prophet'],
+            ['el milagro', 'miracle'],
+            ['el maestro', 'teacher']
+          ],
+          grammar: [
+            {
+              title: 'Questions that start with a preposition',
+              point: 'In Spanish, the preposition comes first in a question: ¿De qué vienen discutiendo? (What are you discussing — literally “About what…?”). ¿Con quién? ¿Para qué?',
+              rows: [
+                ['¿De qué hablan?', 'what are you talking about?'],
+                ['¿Qué cosas?', 'what things?'],
+                ['¿Con quién?', 'with whom?'],
+                ['¿Para qué?', 'what for?']
+              ],
+              examples: [
+                ['¿De qué se trata?', 'What is it about?'],
+                ['¿Con quién vas?', 'Who are you going with?']
+              ],
+              quiz: { q: '“What are you talking about?” ¿___ qué hablas?', choices: ['De', 'En', 'A'], answer: 0 }
+            },
+            {
+              title: 'preguntar, pedir, contestar',
+              point: 'preguntar = to ask (a question): les preguntó. pedir = to ask for (something). contestar = to answer: Cleofas contestó.',
+              rows: [
+                ['les preguntó', 'he asked them'],
+                ['contestó', 'he answered'],
+                ['preguntar por', 'to ask about'],
+                ['pedir', 'to ask for']
+              ],
+              examples: [
+                ['Le pregunté la hora.', 'I asked him the time.'],
+                ['Le pedí agua.', 'I asked her for water.']
+              ],
+              quiz: { q: '“I asked for help.” ___ ayuda.', choices: ['Pregunté', 'Pedí', 'Contesté'], answer: 1 }
+            },
+            {
+              title: 'deber de + infinitive: must be (a guess)',
+              point: 'deber de + infinitive makes a guess: Tú debes de ser la única persona… (You must be the only person…). deber without de is a duty: debes estudiar (you should study).',
+              rows: [
+                ['debes de ser', 'you must be'],
+                ['debe de estar cansado', 'he must be tired'],
+                ['deben de tener hambre', 'they must be hungry'],
+                ['debes estudiar', 'you should study (duty)']
+              ],
+              examples: [
+                ['Debe de ser tarde.', 'It must be late.'],
+                ['Deben de estar en camino.', 'They must be on the way.']
+              ],
+              quiz: { q: '“He must be tired.” (a guess) Debe ___ estar cansado.', choices: ['a', 'de', 'que'], answer: 1 }
+            },
+            {
+              title: 'Describing a person: era and hizo',
+              point: 'The imperfect describes what someone was like: era un profeta, era un gran maestro. The preterite tells what they did: hizo milagros poderosos (he did powerful miracles).',
+              rows: [
+                ['era un profeta', 'he was a prophet (description)'],
+                ['hizo milagros', 'he did miracles (events)'],
+                ['era un gran maestro', 'he was a great teacher'],
+                ['lo crucificaron', 'they crucified him']
+              ],
+              examples: [
+                ['Mi abuelo era maestro y construyó una escuela.', 'My grandpa was a teacher and built a school.'],
+                ['Ella era muy amable.', 'She was very kind.']
+              ],
+              quiz: { q: '“She was very kind.” Ella ___ muy amable.', choices: ['fue', 'era', 'es'], answer: 1 }
+            },
+            {
+              title: 'para que + past subjunctive',
+              point: 'After a past verb, para que (so that) takes the past subjunctive: lo entregaron para que fuera condenado (they handed him over so that he would be sentenced). ser → fuera.',
+              rows: [
+                ['para que fuera condenado', 'so that he would be sentenced'],
+                ['para que lo vieran', 'so that they would see it'],
+                ['ser → fuera', 'past subjunctive'],
+                ['para que + present', 'for now or the future']
+              ],
+              examples: [
+                ['Te llamé para que supieras.', 'I called you so that you would know.'],
+                ['Lo dije para que entendieran.', 'I said it so they would understand.']
+              ],
+              note: 'de golpe = suddenly, all at once. vienen discutiendo = you have been discussing (on the way).',
+              quiz: { q: '“I called so that you would know.” Llamé para que ___.', choices: ['sabes', 'supieras', 'sabrías'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Joining friends who are chatting.', es: '¿De qué están hablando? ¿Puedo unirme?', en: 'What are you talking about? Can I join?', parts: [['¿De qué están hablando?', 'what are you talking about?'], ['¿Puedo unirme?', 'can I join?']], explain: 'The preposition de comes first in the question. unirme = unirse with me.', more: [['Perdón por interrumpir.', 'Sorry to interrupt.'], ['Suena interesante.', 'It sounds interesting.']], reply: ['¡Claro! Siéntate.', 'Of course! Sit down.'] },
+            { kind: 'Everyday', situation: 'Guessing why a friend is quiet.', es: 'Debe de estar cansado; trabajó todo el día.', en: 'He must be tired; he worked all day.', parts: [['Debe de estar cansado', 'he must be tired'], ['trabajó todo el día', 'he worked all day']], explain: 'deber de + infinitive = must (a guess). trabajó is the preterite of trabajar.', more: [['Dejémoslo descansar.', 'Let’s let him rest.'], ['Mañana hablamos.', 'We’ll talk tomorrow.']], reply: ['Sí, mejor mañana.', 'Yes, better tomorrow.'] },
+            { kind: 'Faith', situation: 'Telling a friend who Jesus was.', es: 'Jesús era un gran maestro e hizo muchos milagros.', en: 'Jesus was a great teacher, and he did many miracles.', parts: [['Jesús era un gran maestro', 'Jesus was a great teacher'], ['e hizo muchos milagros', 'and he did many miracles']], explain: 'era (imperfect) describes him; hizo (preterite) tells what he did. y becomes e before hi-.', more: [['Sanó a muchos enfermos.', 'He healed many sick people.'], ['Amaba a todos.', 'He loved everyone.']], reply: ['Quiero saber más de él.', 'I want to know more about him.'] },
+            { kind: 'Faith', situation: 'Praying honestly when you are sad.', es: 'Señor, estoy triste y no entiendo lo que pasó.', en: 'Lord, I’m sad and I don’t understand what happened.', parts: [['Señor, estoy triste', 'Lord, I’m sad'], ['y no entiendo', 'and I don’t understand'], ['lo que pasó', 'what happened']], explain: 'estar triste for a feeling now. lo que pasó = what happened (preterite).', more: [['Camina conmigo.', 'Walk with me.'], ['Ayúdame a ver.', 'Help me to see.']], reply: ['Él te escucha.', 'He hears you.'] }
+          ],
+          write: {
+            prompt: 'Describe someone you admire: what they were like (imperfect) and something they did (preterite).',
+            frame: '___ era ___ y ___.',
+            sample: 'Mi abuela era muy generosa y ayudó a muchas familias.',
+            sampleEn: 'My grandma was very generous and helped many families.'
+          }
+        },
+        {
+          id: 'b7_12', num: '7-12', title: 'We had hoped', refs: 'Luke 24:21-24', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Lucas+24&version=NTV',
+          goal: 'I can say how long ago something happened (hace tres días), say what I had hoped with the past subjunctive, and report what people said with the past perfect.',
+          verses: [
+            { ref: 'Lucas 24:21', es: "Nosotros teníamos la esperanza de que fuera el Mesías que había venido para rescatar a Israel. Todo esto sucedió hace tres días.", en: 'We had hoped that he was the Messiah who had come to rescue Israel. All this happened three days ago.',
+              gloss: [['Nosotros', 'we'], ['teníamos la esperanza', 'we had hoped', 'tener', 'imperfect · nosotros (we)'], ['de que', 'that'], ['fuera', 'he was', 'ser', 'past subjunctive · él (he)'], ['el Mesías', 'the Messiah'], ['que', 'who'], ['había venido', 'had come', 'venir', 'past perfect · él (he)'], ['para rescatar', 'to rescue', 'rescatar', 'infinitive'], ['a Israel', 'Israel'], ['Todo esto', 'all this'], ['sucedió', 'happened', 'suceder', 'preterite · él (it)'], ['hace tres días', 'three days ago']],
+              explain: { es: 'Ellos esperaban que Jesús salvara a Israel, pero murió. Ya pasaron tres días.', en: 'They hoped Jesus would save Israel, but he died. Three days have already passed.',
+                words: [['esperaban que', 'hoped that'], ['salvara a Israel', 'would save Israel'], ['Ya pasaron tres días', 'three days have already passed']] } },
+            { ref: 'Lucas 24:22', es: "»No obstante, algunas mujeres de nuestro grupo de seguidores fueron a su tumba esta mañana temprano y regresaron con noticias increíbles.", en: '“But some women from our group of followers went to his tomb early this morning and came back with amazing news.',
+              gloss: [['No obstante', 'however'], ['algunas mujeres', 'some women'], ['de nuestro grupo', 'from our group'], ['de seguidores', 'of followers'], ['fueron', 'went', 'ir', 'preterite · ellas (they)'], ['a su tumba', 'to his tomb'], ['esta mañana temprano', 'early this morning'], ['y', 'and'], ['regresaron', 'came back', 'regresar', 'preterite · ellas (they)'], ['con noticias increíbles', 'with amazing news']],
+              explain: { es: 'Unas mujeres fueron a la tumba temprano y volvieron con noticias sorprendentes.', en: 'Some women went to the tomb early and came back with surprising news.',
+                words: [['Unas mujeres', 'some women'], ['volvieron', 'came back'], ['noticias sorprendentes', 'surprising news']] } },
+            { ref: 'Lucas 24:23', es: "Dijeron que el cuerpo había desaparecido y que habían visto a ángeles, quienes les dijeron ¡que Jesús está vivo!", en: 'They said his body had disappeared and that they had seen angels, who told them that Jesus is alive!',
+              gloss: [['Dijeron', 'they said', 'decir', 'preterite · ellas (they)'], ['que', 'that'], ['el cuerpo', 'the body'], ['había desaparecido', 'had disappeared', 'desaparecer', 'past perfect · él (it)'], ['y', 'and'], ['habían visto', 'they had seen', 'ver', 'past perfect · ellas (they)'], ['a ángeles', 'angels'], ['quienes', 'who'], ['les dijeron', 'told them', 'decir', 'preterite · ellos (they)'], ['Jesús', 'Jesus'], ['está vivo', 'is alive', 'estar', 'present · él (he)']],
+              explain: { es: 'Ellas no encontraron el cuerpo. Unos ángeles les dijeron que Jesús vive.', en: 'They didn’t find the body. Some angels told them that Jesus lives.',
+                words: [['no encontraron el cuerpo', 'didn’t find the body'], ['Unos ángeles', 'some angels'], ['Jesús vive', 'Jesus lives']] } },
+            { ref: 'Lucas 24:24', es: "Algunos de nuestros hombres corrieron para averiguarlo, y efectivamente el cuerpo no estaba, tal como las mujeres habían dicho.", en: 'Some of our men ran to find out, and sure enough, the body wasn’t there, just as the women had said.',
+              gloss: [['Algunos', 'some'], ['de nuestros hombres', 'of our men'], ['corrieron', 'ran', 'correr', 'preterite · ellos (they)'], ['para averiguarlo', 'to find out', 'averiguar', 'infinitive + lo'], ['y', 'and'], ['efectivamente', 'sure enough'], ['el cuerpo', 'the body'], ['no estaba', 'was not there', 'estar', 'imperfect · él (it)'], ['tal como', 'just as'], ['las mujeres', 'the women'], ['habían dicho', 'had said', 'decir', 'past perfect · ellas (they)']],
+              explain: { es: 'Otros fueron a ver, y era verdad: la tumba estaba vacía.', en: 'Others went to see, and it was true: the tomb was empty.',
+                words: [['Otros fueron a ver', 'others went to see'], ['era verdad', 'it was true'], ['estaba vacía', 'was empty']] } }
+          ],
+          words: [
+            ['la esperanza', 'hope'],
+            ['rescatar', 'to rescue'],
+            ['hace tres días', 'three days ago'],
+            ['increíble', 'incredible, amazing'],
+            ['desaparecer', 'to disappear'],
+            ['averiguar', 'to find out']
+          ],
+          grammar: [
+            {
+              title: 'hace + time: ago',
+              point: 'hace + a length of time = ago: Todo esto sucedió hace tres días (All this happened three days ago). It usually goes with the preterite.',
+              rows: [
+                ['hace tres días', 'three days ago'],
+                ['hace un año', 'a year ago'],
+                ['hace mucho', 'a long time ago'],
+                ['¿Hace cuánto?', 'how long ago?']
+              ],
+              examples: [
+                ['Llegué hace dos semanas.', 'I arrived two weeks ago.'],
+                ['Hace mucho que no te veo.', 'I haven’t seen you in a long time.']
+              ],
+              quiz: { q: '“two days ago” = ___ dos días', choices: ['hace', 'desde', 'por'], answer: 0 }
+            },
+            {
+              title: 'Hoping in the past: past subjunctive',
+              point: 'After a hope in the past, the next verb is past subjunctive: teníamos la esperanza de que fuera el Mesías (we had hoped that he was the Messiah). For a hope now: espero que vengas.',
+              rows: [
+                ['teníamos la esperanza de que fuera', 'we had hoped that he was'],
+                ['esperaba que vinieras', 'I hoped you would come'],
+                ['espero que vengas', 'I hope you come'],
+                ['ojalá', 'I hope, hopefully']
+              ],
+              examples: [
+                ['Esperaba que me llamaras.', 'I was hoping you would call me.'],
+                ['Ojalá que llueva.', 'I hope it rains.']
+              ],
+              quiz: { q: '“I was hoping you would come.” Esperaba que ___.', choices: ['vienes', 'vinieras', 'vendrás'], answer: 1 }
+            },
+            {
+              title: 'Reporting what people said',
+              point: 'When you report what someone said about an earlier event, use dijo / dijeron que + past perfect: Dijeron que el cuerpo había desaparecido y que habían visto a ángeles.',
+              rows: [
+                ['dijeron que había desaparecido', 'they said it had disappeared'],
+                ['dijeron que habían visto', 'they said they had seen'],
+                ['dijo: «Está vivo»', 'he said, “He is alive”'],
+                ['dijo que estaba vivo', 'he said he was alive']
+              ],
+              examples: [
+                ['Me dijo que había comido.', 'He told me he had eaten.'],
+                ['Dijeron que estaban cansados.', 'They said they were tired.']
+              ],
+              quiz: { q: '“She said she had seen him.” Dijo que lo ___ visto.', choices: ['ha', 'había', 'habrá'], answer: 1 }
+            },
+            {
+              title: 'para + infinitive + pronoun',
+              point: 'A pronoun is attached to the end of an infinitive: para averiguarlo (to find it out), para verte (to see you).',
+              rows: [
+                ['para averiguarlo', 'to find out'],
+                ['para verlo', 'to see it'],
+                ['para rescatar', 'to rescue'],
+                ['para verte', 'to see you']
+              ],
+              examples: [
+                ['Voy a llamar para averiguarlo.', 'I’m going to call to find out.'],
+                ['Vine para verte.', 'I came to see you.']
+              ],
+              quiz: { q: '“I came to see you.” Vine para ___.', choices: ['te ver', 'verte', 'ver te'], answer: 1 }
+            },
+            {
+              title: 'algunos, algunas: some',
+              point: 'alguno matches the noun: algunas mujeres (some women), algunos de nuestros hombres (some of our men). alguien = someone; algo = something.',
+              rows: [
+                ['algunas mujeres', 'some women'],
+                ['algunos hombres', 'some men'],
+                ['alguien', 'someone'],
+                ['algo', 'something']
+              ],
+              examples: [
+                ['Algunos amigos vienen hoy.', 'Some friends are coming today.'],
+                ['¿Necesitas algo?', 'Do you need something?']
+              ],
+              note: 'No obstante = however (formal). efectivamente = sure enough, indeed.',
+              quiz: { q: '“some women” = ___ mujeres', choices: ['algunos', 'algunas', 'alguna'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Telling a new neighbor when you moved in.', es: 'Me mudé aquí hace tres años.', en: 'I moved here three years ago.', parts: [['Me mudé aquí', 'I moved here'], ['hace tres años', 'three years ago']], explain: 'hace + time = ago. mudarse = to move (house); the preterite is me mudé.', more: [['Me gusta mucho la ciudad.', 'I like the city a lot.'], ['¿Y tú cuándo llegaste?', 'And when did you arrive?']], reply: ['Yo llegué hace un año.', 'I arrived a year ago.'] },
+            { kind: 'Everyday', situation: 'Talking about a disappointing game.', es: 'Tenía la esperanza de que mi equipo ganara, pero perdió.', en: 'I was hoping my team would win, but it lost.', parts: [['Tenía la esperanza de que', 'I was hoping that'], ['mi equipo ganara', 'my team would win'], ['pero perdió', 'but it lost']], explain: 'tener la esperanza de que + past subjunctive (ganara). perdió is the preterite of perder.', more: [['¡Qué lástima!', 'What a shame!'], ['La próxima vez será.', 'Maybe next time.']], reply: ['Sí, el próximo año.', 'Yes, next year.'] },
+            { kind: 'Faith', situation: 'Sharing Easter news like the women.', es: '¡Tengo noticias increíbles! La tumba está vacía.', en: 'I have amazing news! The tomb is empty.', parts: [['¡Tengo noticias increíbles!', 'I have amazing news!'], ['La tumba está vacía', 'the tomb is empty']], explain: 'increíble = incredible, amazing. estar vacío = to be empty (a state).', more: [['Jesús está vivo.', 'Jesus is alive.'], ['¡Vengan a ver!', 'Come and see!']], reply: ['¡No lo puedo creer!', 'I can’t believe it!'] },
+            { kind: 'Faith', situation: 'Talking about a time you lost hope.', es: 'Pensaba que todo había terminado, pero Dios no me dejó.', en: 'I thought everything had ended, but God didn’t leave me.', parts: [['Pensaba que', 'I thought that'], ['todo había terminado', 'everything had ended'], ['pero Dios no me dejó', 'but God didn’t leave me']], explain: 'pensaba (imperfect) + había terminado (past perfect). dejar = to leave (someone).', more: [['Él me dio nueva esperanza.', 'He gave me new hope.'], ['Todo cambió.', 'Everything changed.']], reply: ['Gracias por contarlo.', 'Thanks for sharing it.'] }
+          ],
+          write: {
+            prompt: 'Write something that happened some time ago, using hace.',
+            frame: 'Hace ___, ___.',
+            sample: 'Hace cinco años, empecé a ir a la iglesia.',
+            sampleEn: 'Five years ago, I started going to church.'
+          }
+        },
+        {
+          id: 'b7_13', num: '7-13', title: 'Beginning with Moses', refs: 'Luke 24:25-27', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Lucas+24&version=NTV',
+          goal: 'I can react with ¡Qué + adjective!, say what is hard for me with me cuesta, and use the conditional for what would have to happen.',
+          verses: [
+            { ref: 'Lucas 24:25', es: "Entonces Jesús les dijo: —¡Qué necios son! Les cuesta tanto creer todo lo que los profetas escribieron en las Escrituras.", en: 'Then Jesus said to them, “How foolish you are! It’s so hard for you to believe everything the prophets wrote in the Scriptures.',
+              gloss: [['Entonces', 'then'], ['Jesús', 'Jesus'], ['les dijo', 'said to them', 'decir', 'preterite · él (he)'], ['Qué necios son', 'how foolish you are', 'ser', 'present · ustedes (you all)'], ['Les cuesta', 'it’s hard for you', 'costar', 'present · él (it)'], ['tanto', 'so much'], ['creer', 'to believe', 'creer', 'infinitive'], ['todo lo que', 'everything that'], ['los profetas', 'the prophets'], ['escribieron', 'wrote', 'escribir', 'preterite · ellos (they)'], ['en las Escrituras', 'in the Scriptures']],
+              explain: { es: 'Jesús les dijo que era difícil para ellos creer lo que dicen los profetas.', en: 'Jesus told them it was hard for them to believe what the prophets say.',
+                words: [['era difícil para ellos', 'it was hard for them'], ['creer', 'to believe'], ['lo que dicen los profetas', 'what the prophets say']] } },
+            { ref: 'Lucas 24:26', es: "¿Acaso no profetizaron claramente que el Mesías tendría que sufrir todas esas cosas antes de entrar en su gloria?", en: 'Didn’t they clearly prophesy that the Messiah would have to suffer all these things before entering his glory?”',
+              gloss: [['Acaso', 'really, surely'], ['no profetizaron', 'didn’t they prophesy', 'profetizar', 'preterite · ellos (they)'], ['claramente', 'clearly'], ['que', 'that'], ['el Mesías', 'the Messiah'], ['tendría que', 'would have to', 'tener', 'conditional · él (he)'], ['sufrir', 'suffer', 'sufrir', 'infinitive'], ['todas esas cosas', 'all those things'], ['antes de', 'before'], ['entrar', 'entering', 'entrar', 'infinitive'], ['en su gloria', 'into his glory']],
+              explain: { es: 'Los profetas dijeron que el Mesías iba a sufrir antes de su gloria.', en: 'The prophets said that the Messiah was going to suffer before his glory.',
+                words: [['iba a sufrir', 'was going to suffer'], ['antes de su gloria', 'before his glory']] } },
+            { ref: 'Lucas 24:27', es: "Entonces Jesús los guio por los escritos de Moisés y de todos los profetas, explicándoles lo que las Escrituras decían acerca de él mismo.", en: 'Then Jesus led them through the writings of Moses and all the prophets, explaining to them what the Scriptures said about himself.',
+              gloss: [['Entonces', 'then'], ['Jesús', 'Jesus'], ['los guio', 'guided them', 'guiar', 'preterite · él (he)'], ['por los escritos', 'through the writings'], ['de Moisés', 'of Moses'], ['y', 'and'], ['de todos los profetas', 'of all the prophets'], ['explicándoles', 'explaining to them', 'explicar', 'gerund (-ing) + les'], ['lo que', 'what'], ['las Escrituras', 'the Scriptures'], ['decían', 'said', 'decir', 'imperfect · ellas (they)'], ['acerca de', 'about'], ['él mismo', 'himself']],
+              explain: { es: 'Jesús les explicó toda la Biblia y les mostró que hablaba de él.', en: 'Jesus explained the whole Bible to them and showed them that it spoke about him.',
+                words: [['les explicó', 'explained to them'], ['toda la Biblia', 'the whole Bible'], ['hablaba de él', 'spoke about him']] } }
+          ],
+          words: [
+            ['necio', 'foolish'],
+            ['costar', 'to be hard; to cost'],
+            ['el profeta', 'prophet'],
+            ['sufrir', 'to suffer'],
+            ['las Escrituras', 'the Scriptures'],
+            ['explicar', 'to explain']
+          ],
+          grammar: [
+            {
+              title: '¡Qué + adjective!: How …!',
+              point: '¡Qué + adjective! shows a strong reaction: ¡Qué necios son! (How foolish you are!). It works with good things too: ¡Qué bonito! (How beautiful!).',
+              rows: [
+                ['¡Qué necios son!', 'how foolish you are!'],
+                ['¡Qué bonito!', 'how beautiful!'],
+                ['¡Qué difícil!', 'how hard!'],
+                ['¡Qué rico!', 'how delicious!']
+              ],
+              examples: [
+                ['¡Qué bonita es tu casa!', 'How beautiful your house is!'],
+                ['¡Qué cansado estoy!', 'How tired I am!']
+              ],
+              quiz: { q: '“How beautiful!” ¡___ bonito!', choices: ['Cómo', 'Qué', 'Cuál'], answer: 1 }
+            },
+            {
+              title: 'me cuesta: it’s hard for me',
+              point: 'costar works like gustar: the person goes first as me / te / le / les: Les cuesta tanto creer (It’s so hard for you to believe). costar also means to cost: cuesta diez pesos.',
+              rows: [
+                ['Les cuesta creer', 'it’s hard for them to believe'],
+                ['me cuesta', 'it’s hard for me'],
+                ['te cuesta', 'it’s hard for you'],
+                ['cuesta diez pesos', 'it costs ten pesos']
+              ],
+              examples: [
+                ['Me cuesta levantarme temprano.', 'It’s hard for me to get up early.'],
+                ['¿Te cuesta hablar español?', 'Is it hard for you to speak Spanish?']
+              ],
+              quiz: { q: '“It’s hard for me to understand.” ___ cuesta entender.', choices: ['Yo', 'Me', 'Mi'], answer: 1 }
+            },
+            {
+              title: 'The conditional: tendría que',
+              point: 'After a past verb like profetizaron (they prophesied), the conditional tells what would happen later: el Mesías tendría que sufrir (the Messiah would have to suffer). tener → tendría.',
+              rows: [
+                ['tendría que sufrir', 'would have to suffer'],
+                ['dijeron que vendría', 'they said he would come'],
+                ['tener → tendría', 'irregular stem'],
+                ['poder → podría', 'irregular stem']
+              ],
+              examples: [
+                ['Sabía que tendría que trabajar.', 'I knew I would have to work.'],
+                ['Dijo que podría venir.', 'She said she could come.']
+              ],
+              quiz: { q: '“He said he would have to wait.” Dijo que ___ que esperar.', choices: ['tendrá', 'tendría', 'tiene'], answer: 1 }
+            },
+            {
+              title: 'Gerund + pronoun: explicándoles',
+              point: 'A pronoun can be attached to a gerund, with an accent to keep the stress: explicando + les → explicándoles (explaining to them).',
+              rows: [
+                ['explicándoles', 'explaining to them'],
+                ['diciéndome', 'telling me'],
+                ['mostrándonos', 'showing us'],
+                ['ayudándote', 'helping you']
+              ],
+              examples: [
+                ['Pasó la tarde explicándonos la tarea.', 'He spent the afternoon explaining the homework to us.'],
+                ['Está ayudándome.', 'He’s helping me.']
+              ],
+              quiz: { q: '“explaining to us” = ___', choices: ['explicándonos', 'nos explicando', 'explicarnos'], answer: 0 }
+            },
+            {
+              title: 'antes de + infinitive; él mismo',
+              point: 'antes de (before) is followed by an infinitive: antes de entrar en su gloria (before entering his glory). él mismo = himself.',
+              rows: [
+                ['antes de entrar', 'before entering'],
+                ['antes de comer', 'before eating'],
+                ['él mismo', 'himself'],
+                ['acerca de él mismo', 'about himself']
+              ],
+              examples: [
+                ['Oramos antes de comer.', 'We pray before eating.'],
+                ['Lo hizo él mismo.', 'He did it himself.']
+              ],
+              note: '¿Acaso no…? = Didn’t they…? It makes a question that expects “yes”. guiar → guio (no accent).',
+              quiz: { q: '“before leaving” = antes de ___', choices: ['salir', 'saliendo', 'salga'], answer: 0 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Admitting that Spanish is hard sometimes.', es: 'Me cuesta mucho entender cuando hablan rápido.', en: 'It’s really hard for me to understand when people talk fast.', parts: [['Me cuesta mucho', 'it’s really hard for me'], ['entender', 'to understand'], ['cuando hablan rápido', 'when people talk fast']], explain: 'costar works like gustar: me cuesta + infinitive = it’s hard for me to …', more: [['¿Puedes hablar más despacio?', 'Can you speak more slowly?'], ['Estoy aprendiendo.', 'I’m learning.']], reply: ['¡Claro! Poco a poco.', 'Of course! Little by little.'] },
+            { kind: 'Everyday', situation: 'Praising a meal at a friend’s house.', es: '¡Qué rico está! ¿Quién lo cocinó?', en: 'How delicious it is! Who cooked it?', parts: [['¡Qué rico está!', 'how delicious it is!'], ['¿Quién lo cocinó?', 'who cooked it?']], explain: '¡Qué + adjective! for a strong reaction. estar rico = to taste delicious.', more: [['Quiero la receta.', 'I want the recipe.'], ['¿Hay más?', 'Is there more?']], reply: ['¡Yo! Es receta de mi mamá.', 'Me! It’s my mom’s recipe.'] },
+            { kind: 'Faith', situation: 'Explaining your Bible reading habit.', es: 'Antes de dormir, leo la Biblia y le pido a Dios que me la explique.', en: 'Before I sleep, I read the Bible and ask God to explain it to me.', parts: [['Antes de dormir', 'before sleeping'], ['leo la Biblia', 'I read the Bible'], ['y le pido a Dios', 'and I ask God'], ['que me la explique', 'to explain it to me']], explain: 'antes de + infinitive. pedir que + subjunctive (explique); me la = it to me.', more: [['A veces me cuesta entender.', 'Sometimes it’s hard for me to understand.'], ['Leo un capítulo cada noche.', 'I read a chapter every night.']], reply: ['¡Qué buena costumbre!', 'What a good habit!'] },
+            { kind: 'Faith', situation: 'Talking about how the whole Bible points to Jesus.', es: 'Toda la Biblia habla de Jesús, desde Moisés hasta los profetas.', en: 'The whole Bible talks about Jesus, from Moses to the prophets.', parts: [['Toda la Biblia habla de Jesús', 'the whole Bible talks about Jesus'], ['desde Moisés', 'from Moses'], ['hasta los profetas', 'to the prophets']], explain: 'desde … hasta … = from … to … . hablar de = to talk about.', more: [['Él es el centro.', 'He is the center.'], ['Quiero estudiarla más.', 'I want to study it more.']], reply: ['Yo también. Estudiemos juntos.', 'Me too. Let’s study together.'] }
+          ],
+          write: {
+            prompt: 'Write something that is hard for you and something you enjoy, using me cuesta.',
+            frame: 'Me cuesta ___, pero ___.',
+            sample: 'Me cuesta levantarme temprano, pero me gusta orar en la mañana.',
+            sampleEn: 'It’s hard for me to get up early, but I like to pray in the morning.'
+          }
+        },
+        {
+          id: 'b7_14', num: '7-14', title: 'Stay with us', refs: 'Luke 24:28-31', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Lucas+24&version=NTV',
+          goal: 'I can invite someone to stay with a tú command (quédate), say “it’s getting late”, and use double pronouns like se lo dio.',
+          verses: [
+            { ref: 'Lucas 24:28', es: "Para entonces ya estaban cerca de Emaús y del final del viaje. Jesús hizo como que iba a seguir adelante,", en: 'By then they were near Emmaus and the end of their trip. Jesus acted as if he was going to keep going,',
+              gloss: [['Para entonces', 'by then'], ['ya', 'already'], ['estaban', 'they were', 'estar', 'imperfect · ellos (they)'], ['cerca de Emaús', 'near Emmaus'], ['y', 'and'], ['del final del viaje', 'the end of the trip'], ['Jesús', 'Jesus'], ['hizo como que', 'acted as if', 'hacer', 'preterite · él (he)'], ['iba a seguir adelante', 'was going to keep going', 'ir', 'imperfect · él (he)']],
+              explain: { es: 'Llegaron cerca de Emaús, y parecía que Jesús iba a seguir caminando.', en: 'They got near Emmaus, and it seemed that Jesus was going to keep walking.',
+                words: [['Llegaron cerca de Emaús', 'they got near Emmaus'], ['parecía que', 'it seemed that'], ['seguir caminando', 'keep walking']] } },
+            { ref: 'Lucas 24:29', es: "pero ellos le suplicaron: «Quédate con nosotros esta noche, ya que se está haciendo tarde». Entonces los acompañó a la casa.", en: 'but they begged him, “Stay with us tonight, since it’s getting late.” So he went home with them.',
+              gloss: [['pero', 'but'], ['ellos', 'they'], ['le suplicaron', 'begged him', 'suplicar', 'preterite · ellos (they)'], ['Quédate', 'stay', 'quedarse', 'command · tú'], ['con nosotros', 'with us'], ['esta noche', 'tonight'], ['ya que', 'since'], ['se está haciendo tarde', 'it’s getting late', 'hacerse', 'present progressive · it'], ['Entonces', 'so, then'], ['los acompañó', 'went with them', 'acompañar', 'preterite · él (he)'], ['a la casa', 'to the house']],
+              explain: { es: 'Ellos le pidieron a Jesús que se quedara, porque ya era de noche.', en: 'They asked Jesus to stay, because it was already night.',
+                words: [['le pidieron', 'asked him'], ['que se quedara', 'to stay'], ['ya era de noche', 'it was already night']] } },
+            { ref: 'Lucas 24:30', es: "Al sentarse a comer, tomó el pan y lo bendijo. Luego lo partió y se lo dio a ellos.", en: 'When they sat down to eat, he took the bread and blessed it. Then he broke it and gave it to them.',
+              gloss: [['Al sentarse', 'when he sat down', 'sentarse', 'al + infinitive'], ['a comer', 'to eat'], ['tomó', 'he took', 'tomar', 'preterite · él (he)'], ['el pan', 'the bread'], ['y', 'and'], ['lo bendijo', 'blessed it', 'bendecir', 'preterite · él (he)'], ['Luego', 'then'], ['lo partió', 'broke it', 'partir', 'preterite · él (he)'], ['se lo dio', 'gave it to them', 'dar', 'preterite · él (he)'], ['a ellos', 'to them']],
+              explain: { es: 'En la mesa, Jesús tomó el pan, oró y lo compartió.', en: 'At the table, Jesus took the bread, prayed and shared it.',
+                words: [['En la mesa', 'at the table'], ['tomó el pan', 'took the bread'], ['lo compartió', 'shared it']] } },
+            { ref: 'Lucas 24:31', es: "De pronto, se les abrieron los ojos y lo reconocieron. Y, en ese instante, Jesús desapareció.", en: 'Suddenly their eyes were opened and they recognized him. And at that moment, Jesus disappeared.',
+              gloss: [['De pronto', 'suddenly'], ['se les abrieron', 'were opened (for them)', 'abrirse', 'preterite · ellos (they)'], ['los ojos', 'their eyes'], ['y', 'and'], ['lo reconocieron', 'they recognized him', 'reconocer', 'preterite · ellos (they)'], ['en ese instante', 'at that moment'], ['Jesús', 'Jesus'], ['desapareció', 'disappeared', 'desaparecer', 'preterite · él (he)']],
+              explain: { es: 'Entonces lo reconocieron, y Jesús ya no estaba.', en: 'Then they recognized him, and Jesus was no longer there.',
+                words: [['lo reconocieron', 'they recognized him'], ['ya no estaba', 'was no longer there']] } }
+          ],
+          words: [
+            ['cerca de', 'near'],
+            ['el viaje', 'trip'],
+            ['quedarse', 'to stay'],
+            ['acompañar', 'to go with, to accompany'],
+            ['bendecir', 'to bless'],
+            ['partir', 'to break, to split']
+          ],
+          grammar: [
+            {
+              title: 'Quédate: tú commands of reflexive verbs',
+              point: 'In a positive tú command, the reflexive pronoun is attached to the end: quédate (stay), siéntate (sit down). In a negative command it goes before: no te vayas (don’t go).',
+              rows: [
+                ['quédate', 'stay'],
+                ['siéntate', 'sit down'],
+                ['no te vayas', 'don’t go'],
+                ['quédense', 'stay (you all)']
+              ],
+              examples: [
+                ['Quédate a cenar.', 'Stay for dinner.'],
+                ['Siéntate aquí.', 'Sit here.']
+              ],
+              quiz: { q: '“Stay with us!” ¡___ con nosotros!', choices: ['Quedas', 'Quédate', 'Te quedas'], answer: 1 }
+            },
+            {
+              title: 'The present progressive: se está haciendo tarde',
+              point: 'estar + gerund = something happening right now: se está haciendo tarde (it’s getting late), está lloviendo (it’s raining). hacerse tarde = to get late.',
+              rows: [
+                ['se está haciendo tarde', 'it’s getting late'],
+                ['está lloviendo', 'it’s raining'],
+                ['estoy aprendiendo', 'I’m learning'],
+                ['hacerse tarde', 'to get late']
+              ],
+              examples: [
+                ['Ya se está haciendo de noche.', 'It’s already getting dark.'],
+                ['¿Qué estás haciendo?', 'What are you doing?']
+              ],
+              quiz: { q: '“It’s getting late.” Se está ___ tarde.', choices: ['haciendo', 'hecho', 'hacer'], answer: 0 }
+            },
+            {
+              title: 'Two pronouns: se lo dio',
+              point: 'With two pronouns, the “to someone” pronoun comes first: me lo, te lo. le / les becomes se before lo / la: se lo dio a ellos (he gave it to them).',
+              rows: [
+                ['se lo dio', 'he gave it to them'],
+                ['te lo doy', 'I give it to you'],
+                ['me lo dio', 'he gave it to me'],
+                ['le + lo → se lo', 'le changes to se']
+              ],
+              examples: [
+                ['¿El libro? Se lo di a Ana.', 'The book? I gave it to Ana.'],
+                ['Te lo prometo.', 'I promise you.']
+              ],
+              quiz: { q: '“I gave it to him.” ___ lo di.', choices: ['Le', 'Se', 'Lo'], answer: 1 }
+            },
+            {
+              title: 'A chain of actions: tomó, bendijo, partió, dio',
+              point: 'The preterite tells the actions in order: tomó el pan… lo bendijo… lo partió… se lo dio. bendecir is irregular: bendijo (he blessed).',
+              rows: [
+                ['tomó', 'he took'],
+                ['bendijo', 'he blessed (irregular)'],
+                ['partió', 'he broke'],
+                ['dio', 'he gave']
+              ],
+              examples: [
+                ['Abrió la puerta, entró y se sentó.', 'He opened the door, came in and sat down.'],
+                ['Mi mamá bendijo la comida.', 'My mom blessed the food.']
+              ],
+              quiz: { q: '“He blessed the bread.” ___ el pan.', choices: ['Bendició', 'Bendijo', 'Bendecía'], answer: 1 }
+            },
+            {
+              title: 'iba a + infinitive: was going to',
+              point: 'iba a + infinitive = was going to (a plan in the past): iba a seguir adelante (he was going to keep going). hacer como que = to act as if, to pretend.',
+              rows: [
+                ['iba a seguir', 'he was going to keep going'],
+                ['iba a salir', 'I was going to leave'],
+                ['hacer como que', 'to act as if, to pretend'],
+                ['al sentarse', 'when he sat down']
+              ],
+              examples: [
+                ['Iba a llamarte, pero se me olvidó.', 'I was going to call you, but I forgot.'],
+                ['Hizo como que no me vio.', 'He pretended he didn’t see me.']
+              ],
+              note: 'se les abrieron los ojos = their eyes were opened (se + les for something that happened to them).',
+              quiz: { q: '“I was going to call you.” ___ a llamarte.', choices: ['Voy', 'Iba', 'Fui'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Asking a guest to stay a little longer.', es: 'Quédate un rato más. Todavía es temprano.', en: 'Stay a little longer. It’s still early.', parts: [['Quédate un rato más', 'stay a little longer'], ['Todavía es temprano', 'it’s still early']], explain: 'Quédate is the tú command of quedarse; te is attached to the end. un rato = a little while.', more: [['¿Te sirvo más café?', 'Can I get you more coffee?'], ['No hay prisa.', 'There’s no hurry.']], reply: ['Bueno, un ratito más.', 'Okay, a little while longer.'] },
+            { kind: 'Everyday', situation: 'Leaving a friend’s house at night.', es: 'Me tengo que ir; ya se está haciendo tarde.', en: 'I have to go; it’s getting late.', parts: [['Me tengo que ir', 'I have to go'], ['ya se está haciendo tarde', 'it’s getting late']], explain: 'me tengo que ir = tengo que irme (the pronoun can go before or after). hacerse tarde = to get late.', more: [['Mañana trabajo temprano.', 'I work early tomorrow.'], ['Gracias por la cena.', 'Thanks for dinner.']], reply: ['Está bien, maneja con cuidado.', 'Okay, drive carefully.'] },
+            { kind: 'Faith', situation: 'Inviting Jesus in an evening prayer.', es: 'Señor, quédate conmigo esta noche.', en: 'Lord, stay with me tonight.', parts: [['Señor, quédate conmigo', 'Lord, stay with me'], ['esta noche', 'tonight']], explain: 'quédate is a tú command; Spanish speaks to God with tú. conmigo = with me.', more: [['Abre mis ojos.', 'Open my eyes.'], ['Quiero conocerte más.', 'I want to know you more.']], reply: ['Amén.', 'Amen.'] },
+            { kind: 'Faith', situation: 'Talking about communion.', es: 'Cuando partimos el pan, recordamos a Jesús.', en: 'When we break the bread, we remember Jesus.', parts: [['Cuando partimos el pan', 'when we break the bread'], ['recordamos a Jesús', 'we remember Jesus']], explain: 'partir = to break (bread). recordar a + a person uses the personal a.', more: [['Es la Santa Cena.', 'It’s the Lord’s Supper.'], ['Él dio su vida.', 'He gave his life.']], reply: ['Es un momento muy especial.', 'It’s a very special moment.'] }
+          ],
+          write: {
+            prompt: 'Write an invitation to stay, with a tú command and a reason.',
+            frame: 'Quédate ___, ya que ___.',
+            sample: 'Quédate a cenar con nosotros, ya que es tarde.',
+            sampleEn: 'Stay and have dinner with us, since it’s late.'
+          }
+        },
+        {
+          id: 'b7_15', num: '7-15', title: 'Our hearts were burning', refs: 'Luke 24:32-35', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Lucas+24&version=NTV',
+          goal: 'I can tell what was going on with the imperfect (ardía, hablaba), use the past perfect (se habían reunido), and retell a story with contar cómo.',
+          verses: [
+            { ref: 'Lucas 24:32', es: "Entonces se dijeron el uno al otro: «¿No ardía nuestro corazón cuando nos hablaba en el camino y nos explicaba las Escrituras?».", en: 'Then they said to each other, “Weren’t our hearts burning while he talked to us on the road and explained the Scriptures to us?”',
+              gloss: [['Entonces', 'then'], ['se dijeron', 'they said to each other', 'decir', 'preterite · ellos (they), with se'], ['el uno al otro', 'to one another'], ['No ardía', 'wasn’t … burning', 'arder', 'imperfect · él (it)'], ['nuestro corazón', 'our heart'], ['cuando', 'when'], ['nos hablaba', 'he was talking to us', 'hablar', 'imperfect · él (he)'], ['en el camino', 'on the road'], ['y', 'and'], ['nos explicaba', 'was explaining to us', 'explicar', 'imperfect · él (he)'], ['las Escrituras', 'the Scriptures']],
+              explain: { es: 'Ellos sintieron algo muy fuerte en el corazón cuando Jesús les hablaba.', en: 'They felt something very strong in their hearts when Jesus was talking to them.',
+                words: [['sintieron algo muy fuerte', 'felt something very strong'], ['en el corazón', 'in their hearts'], ['Jesús les hablaba', 'Jesus was talking to them']] } },
+            { ref: 'Lucas 24:33', es: "En menos de una hora, estaban de regreso a Jerusalén. Allí encontraron a los once discípulos y a los otros que se habían reunido con ellos,", en: 'In less than an hour they were back in Jerusalem. There they found the eleven disciples and the others who had gathered with them,',
+              gloss: [['En menos de una hora', 'in less than an hour'], ['estaban de regreso', 'they were back', 'estar', 'imperfect · ellos (they)'], ['a Jerusalén', 'in Jerusalem'], ['Allí', 'there'], ['encontraron', 'they found', 'encontrar', 'preterite · ellos (they)'], ['a los once discípulos', 'the eleven disciples'], ['y', 'and'], ['a los otros', 'the others'], ['que', 'who'], ['se habían reunido', 'had gathered', 'reunirse', 'past perfect · ellos (they)'], ['con ellos', 'with them']],
+              explain: { es: 'Volvieron rápido a Jerusalén y encontraron a los discípulos juntos.', en: 'They went back to Jerusalem quickly and found the disciples together.',
+                words: [['Volvieron rápido', 'went back quickly'], ['los discípulos juntos', 'the disciples together']] } },
+            { ref: 'Lucas 24:34', es: "quienes decían: «¡El Señor ha resucitado de verdad! Se le apareció a Pedro».", en: 'who were saying, “The Lord has really risen! He appeared to Peter.”',
+              gloss: [['quienes', 'who'], ['decían', 'were saying', 'decir', 'imperfect · ellos (they)'], ['El Señor', 'the Lord'], ['ha resucitado', 'has risen', 'resucitar', 'present perfect · él (he)'], ['de verdad', 'really, truly'], ['Se le apareció', 'appeared (to him)', 'aparecerse', 'preterite · él (he)'], ['a Pedro', 'to Peter']],
+              explain: { es: 'Los discípulos decían que era verdad: ¡Jesús vive!', en: 'The disciples were saying that it was true: Jesus lives!',
+                words: [['era verdad', 'it was true'], ['Jesús vive', 'Jesus lives']] } },
+            { ref: 'Lucas 24:35', es: "Luego los dos de Emaús les contaron cómo Jesús se les había aparecido mientras iban por el camino y cómo lo habían reconocido cuando partió el pan.", en: 'Then the two from Emmaus told them how Jesus had appeared to them as they were walking along the road, and how they had recognized him when he broke the bread.',
+              gloss: [['Luego', 'then'], ['los dos de Emaús', 'the two from Emmaus'], ['les contaron', 'told them', 'contar', 'preterite · ellos (they)'], ['cómo', 'how'], ['Jesús', 'Jesus'], ['se les había aparecido', 'had appeared to them', 'aparecerse', 'past perfect · él (he)'], ['mientras', 'while'], ['iban', 'they were going', 'ir', 'imperfect · ellos (they)'], ['por el camino', 'along the road'], ['y', 'and'], ['lo habían reconocido', 'they had recognized him', 'reconocer', 'past perfect · ellos (they)'], ['cuando', 'when'], ['partió el pan', 'he broke the bread', 'partir', 'preterite · él (he)']],
+              explain: { es: 'Los dos contaron su historia: reconocieron a Jesús cuando partió el pan.', en: 'The two told their story: they recognized Jesus when he broke the bread.',
+                words: [['contaron su historia', 'told their story'], ['reconocieron a Jesús', 'recognized Jesus'], ['cuando partió el pan', 'when he broke the bread']] } }
+          ],
+          words: [
+            ['arder', 'to burn'],
+            ['el corazón', 'heart'],
+            ['de regreso', 'back (returning)'],
+            ['reunirse', 'to gather, to meet'],
+            ['de verdad', 'really, truly'],
+            ['aparecerse', 'to appear (to someone)']
+          ],
+          grammar: [
+            {
+              title: 'The imperfect: what was going on',
+              point: 'The imperfect tells what was happening over a stretch of time: ¿No ardía nuestro corazón cuando nos hablaba… y nos explicaba…? (Weren’t our hearts burning while he talked to us and explained…?).',
+              rows: [
+                ['ardía', 'was burning'],
+                ['nos hablaba', 'he was talking to us'],
+                ['nos explicaba', 'he was explaining to us'],
+                ['decían', 'they were saying']
+              ],
+              examples: [
+                ['Mientras hablaba, todos escuchaban.', 'While he was talking, everyone was listening.'],
+                ['Mi corazón latía muy rápido.', 'My heart was beating very fast.']
+              ],
+              quiz: { q: '“while he was talking to us” = mientras nos ___', choices: ['habló', 'hablaba', 'habla'], answer: 1 }
+            },
+            {
+              title: 'el uno al otro: each other',
+              point: 'se + verb + el uno al otro = to each other (two people): se dijeron el uno al otro (they said to each other). For a bigger group, use unos a otros.',
+              rows: [
+                ['se dijeron el uno al otro', 'they said to each other'],
+                ['se miraron', 'they looked at each other'],
+                ['nos ayudamos', 'we help each other'],
+                ['unos a otros', 'one another (group)']
+              ],
+              examples: [
+                ['Se ayudan el uno al otro.', 'They help each other.'],
+                ['Se escriben cada semana.', 'They write to each other every week.']
+              ],
+              quiz: { q: '“They looked at each other.” Se miraron el uno ___ otro.', choices: ['al', 'del', 'el'], answer: 0 }
+            },
+            {
+              title: 'The past perfect: se habían reunido',
+              point: 'había / habían + participle = had done, before another past moment: los otros que se habían reunido (the others who had gathered), lo habían reconocido (they had recognized him).',
+              rows: [
+                ['se habían reunido', 'had gathered'],
+                ['se les había aparecido', 'had appeared to them'],
+                ['lo habían reconocido', 'they had recognized him'],
+                ['había + participle', 'had + done']
+              ],
+              examples: [
+                ['Cuando llegué, todos se habían ido.', 'When I arrived, everyone had left.'],
+                ['Ya habíamos comido.', 'We had already eaten.']
+              ],
+              quiz: { q: '“They had already left.” Ya se ___ ido.', choices: ['han', 'habían', 'habrán'], answer: 1 }
+            },
+            {
+              title: 'contar cómo: tell how',
+              point: 'Question words keep their accent inside a sentence: les contaron cómo Jesús se les había aparecido (they told them how Jesus had appeared to them).',
+              rows: [
+                ['contaron cómo', 'they told how'],
+                ['no sé cómo', 'I don’t know how'],
+                ['explícame cómo', 'explain to me how'],
+                ['¿Cómo?', 'how?']
+              ],
+              examples: [
+                ['No sé cómo llegar.', 'I don’t know how to get there.'],
+                ['Cuéntame cómo te fue.', 'Tell me how it went.']
+              ],
+              quiz: { q: '“Tell me how it went.” Cuéntame ___ te fue.', choices: ['como', 'cómo', 'que'], answer: 1 }
+            },
+            {
+              title: 'se + le / les: it happened to someone',
+              point: 'aparecerse uses se + le / les for the person: se le apareció a Pedro (he appeared to Peter), se les había aparecido (he had appeared to them). The same pattern: se me olvidó (I forgot).',
+              rows: [
+                ['se le apareció a Pedro', 'he appeared to Peter'],
+                ['se les apareció', 'he appeared to them'],
+                ['se me olvidó', 'I forgot (it slipped my mind)'],
+                ['de verdad', 'really']
+              ],
+              examples: [
+                ['Se me olvidó tu cumpleaños.', 'I forgot your birthday.'],
+                ['¿De verdad?', 'Really?']
+              ],
+              note: 'en menos de una hora = in less than an hour. estar de regreso = to be back.',
+              quiz: { q: '“He appeared to them.” Se ___ apareció.', choices: ['les', 'los', 'le'], answer: 0 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Welcoming a friend back from a trip.', es: '¡Ya estás de regreso! Cuéntame cómo te fue.', en: 'You’re back! Tell me how it went.', parts: [['¡Ya estás de regreso!', 'you’re back!'], ['Cuéntame cómo te fue', 'tell me how it went']], explain: 'estar de regreso = to be back. cómo keeps its accent in an indirect question.', more: [['¿Qué tal el viaje?', 'How was the trip?'], ['Te extrañamos.', 'We missed you.']], reply: ['¡Me fue muy bien!', 'It went really well!'] },
+            { kind: 'Everyday', situation: 'Reacting to surprising news.', es: '¿De verdad? ¡No lo puedo creer!', en: 'Really? I can’t believe it!', parts: [['¿De verdad?', 'really?'], ['¡No lo puedo creer!', 'I can’t believe it!']], explain: 'de verdad = really, truly. No lo puedo creer = no puedo creerlo (the pronoun can go before or after).', more: [['¿En serio?', 'Seriously?'], ['¡Qué buena noticia!', 'What good news!']], reply: ['¡Sí, es verdad!', 'Yes, it’s true!'] },
+            { kind: 'Faith', situation: 'Sharing how a sermon touched you.', es: 'Mi corazón ardía mientras escuchaba la palabra.', en: 'My heart was burning while I listened to the word.', parts: [['Mi corazón ardía', 'my heart was burning'], ['mientras escuchaba', 'while I listened'], ['la palabra', 'the word']], explain: 'The imperfect is used for both actions, which were happening at the same time (ardía, escuchaba).', more: [['Sentí la presencia de Dios.', 'I felt God’s presence.'], ['Fue muy especial.', 'It was very special.']], reply: ['A mí también me tocó.', 'It touched me too.'] },
+            { kind: 'Faith', situation: 'Greeting the church on Easter Sunday.', es: '¡El Señor ha resucitado de verdad!', en: 'The Lord has truly risen!', parts: [['¡El Señor ha resucitado', 'the Lord has risen'], ['de verdad!', 'truly!']], explain: 'ha resucitado is the present perfect. de verdad = truly, really.', more: [['¡Él vive!', 'He lives!'], ['Cuéntales a todos.', 'Tell everyone.']], reply: ['¡Es verdad, ha resucitado!', 'It’s true, he has risen!'] }
+          ],
+          write: {
+            prompt: 'Tell what was happening (imperfect) when you understood or felt something (preterite).',
+            frame: 'Mientras ___, ___.',
+            sample: 'Mientras leía la Biblia, entendí que Dios me ama.',
+            sampleEn: 'While I was reading the Bible, I understood that God loves me.'
+          }
+        }
       ]
     },
     { id: 'u8', num: 8, title: 'Hope and commitment', focus: 'Future tense and conditionals', planned: 35, refs: 'Genesis 12:1-4 · Joshua 1:9 · Ruth 1:6-18 · Psalm 139:1-12 · Isaiah 40:28-31 · Jeremiah 29:11',
       lessons: [
-        { id: 'b8_1', num: '8-1', title: 'Go to the land I will show you', refs: 'Genesis 12:1-4', link: 'https://www.biblegateway.com/passage/?search=G%C3%A9nesis+12&version=NTV', ready: false },
-        { id: 'b8_2', num: '8-2', title: 'Be strong and courageous', refs: 'Joshua 1:9; Jeremiah 29:11', link: 'https://www.biblegateway.com/passage/?search=Josu%C3%A9+1%3B+Jerem%C3%ADas+29&version=NTV', ready: false },
-        { id: 'b8_3', num: '8-3', title: 'Naomi heads home', refs: 'Ruth 1:6-9', link: 'https://www.biblegateway.com/passage/?search=Rut+1&version=NTV', ready: false },
-        { id: 'b8_4', num: '8-4', title: 'Go back, my daughters', refs: 'Ruth 1:10-13', link: 'https://www.biblegateway.com/passage/?search=Rut+1&version=NTV', ready: false },
-        { id: 'b8_5', num: '8-5', title: 'Where you go, I will go', refs: 'Ruth 1:14-18', link: 'https://www.biblegateway.com/passage/?search=Rut+1&version=NTV', ready: false },
-        { id: 'b8_6', num: '8-6', title: 'You know me', refs: 'Psalm 139:1-4', link: 'https://www.biblegateway.com/passage/?search=Salmos+139&version=NTV', ready: false },
-        { id: 'b8_7', num: '8-7', title: 'Where could I go?', refs: 'Psalm 139:5-8', link: 'https://www.biblegateway.com/passage/?search=Salmos+139&version=NTV', ready: false },
-        { id: 'b8_8', num: '8-8', title: 'Even the darkness is not dark to you', refs: 'Psalm 139:9-12', link: 'https://www.biblegateway.com/passage/?search=Salmos+139&version=NTV', ready: false },
-        { id: 'b8_9', num: '8-9', title: 'Wings like eagles', refs: 'Isaiah 40:28-31', link: 'https://www.biblegateway.com/passage/?search=Isa%C3%ADas+40&version=NTV', ready: false }
+        {
+          id: 'b8_1', num: '8-1', title: 'Go to the land I will show you', refs: 'Genesis 12:1-4', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=G%C3%A9nesis+12&version=NTV',
+          goal: 'I can make promises with the simple future (haré, bendeciré, serás) and give a tú command like deja or vete.',
+          verses: [
+            { ref: 'Génesis 12:1', es: "El Señor le había dicho a Abram: «Deja tu patria y a tus parientes y a la familia de tu padre, y vete a la tierra que yo te mostraré.", en: 'The Lord had said to Abram, “Leave your homeland, your relatives and your father’s family, and go to the land that I will show you.',
+              gloss: [['El Señor', 'the Lord'], ['le había dicho', 'had said to him', 'decir', 'past perfect · él (he)'], ['a Abram', 'to Abram'], ['Deja', 'leave', 'dejar', 'command · to tú'], ['tu patria', 'your homeland'], ['y', 'and'], ['a tus parientes', 'your relatives'], ['a la familia de tu padre', 'your father’s family'], ['vete', 'go', 'irse', 'command · to tú (irregular)'], ['a la tierra', 'to the land'], ['que', 'that'], ['yo', 'I'], ['te mostraré', 'I will show you', 'mostrar', 'future · yo (I)']],
+              explain: { es: 'Dios le dijo a Abram: sal de tu casa y ve a un lugar nuevo.', en: 'God told Abram: leave your home and go to a new place.',
+                words: [['Dios le dijo', 'God told him'], ['sal de tu casa', 'leave your home'], ['ve a un lugar nuevo', 'go to a new place']] } },
+            { ref: 'Génesis 12:2', es: "Haré de ti una gran nación; te bendeciré y te haré famoso, y serás una bendición para otros.", en: 'I will make you into a great nation; I will bless you and make you famous, and you will be a blessing to others.',
+              gloss: [['Haré de ti', 'I will make you into', 'hacer', 'future · yo (I)'], ['una gran nación', 'a great nation'], ['te bendeciré', 'I will bless you', 'bendecir', 'future · yo (I)'], ['y', 'and'], ['te haré famoso', 'I will make you famous', 'hacer', 'future · yo (I)'], ['serás', 'you will be', 'ser', 'future · tú (you)'], ['una bendición', 'a blessing'], ['para otros', 'for others']],
+              explain: { es: 'Dios promete: tu familia va a ser muy grande y vas a ayudar a otros.', en: 'God promises: your family is going to be very big and you are going to help others.',
+                words: [['Dios promete', 'God promises'], ['va a ser muy grande', 'is going to be very big'], ['vas a ayudar a otros', 'you are going to help others']] } },
+            { ref: 'Génesis 12:3', es: "Bendeciré a quienes te bendigan y maldeciré a quienes te traten con desprecio. Todas las familias de la tierra serán bendecidas por medio de ti».", en: 'I will bless those who bless you and curse those who treat you with contempt. All the families of the earth will be blessed through you.”',
+              gloss: [['Bendeciré', 'I will bless', 'bendecir', 'future · yo (I)'], ['a quienes', 'those who'], ['te bendigan', 'bless you', 'bendecir', 'present subjunctive · ellos (they)'], ['y', 'and'], ['maldeciré', 'I will curse', 'maldecir', 'future · yo (I)'], ['te traten', 'treat you', 'tratar', 'present subjunctive · ellos (they)'], ['con desprecio', 'with contempt'], ['Todas las familias', 'all the families'], ['de la tierra', 'of the earth'], ['serán bendecidas', 'will be blessed', 'ser', 'future · ellas (they)'], ['por medio de ti', 'through you']],
+              explain: { es: 'Por medio de Abram, Dios va a bendecir a todo el mundo.', en: 'Through Abram, God is going to bless the whole world.',
+                words: [['Por medio de Abram', 'through Abram'], ['va a bendecir', 'is going to bless'], ['a todo el mundo', 'the whole world']] } },
+            { ref: 'Génesis 12:4', es: "Entonces Abram partió como el Señor le había ordenado, y Lot fue con él. Abram tenía setenta y cinco años cuando salió de Harán.", en: 'So Abram left, as the Lord had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.',
+              gloss: [['Entonces', 'so, then'], ['Abram', 'Abram'], ['partió', 'left', 'partir', 'preterite · él (he)'], ['como', 'as'], ['el Señor', 'the Lord'], ['le había ordenado', 'had commanded him', 'ordenar', 'past perfect · él (he)'], ['y', 'and'], ['Lot', 'Lot'], ['fue con él', 'went with him', 'ir', 'preterite · él (he)'], ['tenía', 'was (had)', 'tener', 'imperfect · él (he)'], ['setenta y cinco años', 'seventy-five years'], ['cuando', 'when'], ['salió de Harán', 'left Haran', 'salir', 'preterite · él (he)']],
+              explain: { es: 'Abram obedeció a Dios y salió. Tenía setenta y cinco años.', en: 'Abram obeyed God and left. He was seventy-five years old.',
+                words: [['obedeció a Dios', 'obeyed God'], ['y salió', 'and left'], ['Tenía setenta y cinco años', 'he was seventy-five years old']] } }
+          ],
+          words: [
+            ['la patria', 'homeland'],
+            ['los parientes', 'relatives'],
+            ['la tierra', 'land, earth'],
+            ['la nación', 'nation'],
+            ['la bendición', 'blessing'],
+            ['mostrar', 'to show']
+          ],
+          grammar: [
+            {
+              title: 'The simple future: bendeciré, serás',
+              point: 'To say what will happen, add these endings to the whole infinitive: -é, -ás, -á, -emos, -án. bendecir → bendeciré (I will bless), ser → serás (you will be), mostrar → mostraré (I will show).',
+              rows: [
+                ['bendeciré', 'I will bless'],
+                ['serás', 'you will be'],
+                ['será', 'he / it will be'],
+                ['serán', 'they will be']
+              ],
+              examples: [
+                ['Mañana te llamaré.', 'I will call you tomorrow.'],
+                ['¿Vendrás a la iglesia?', 'Will you come to church?']
+              ],
+              quiz: { q: '“I will show you.” Te ___', choices: ['mostré', 'mostraré', 'muestro'], answer: 1 }
+            },
+            {
+              title: 'Irregular futures: haré',
+              point: 'A few common verbs change their stem but keep the same endings: hacer → haré (I will make), tener → tendré, salir → saldré, poder → podré, decir → diré.',
+              rows: [
+                ['hacer → haré', 'I will make / do'],
+                ['tener → tendré', 'I will have'],
+                ['salir → saldré', 'I will leave'],
+                ['decir → diré', 'I will say']
+              ],
+              examples: [
+                ['Haré la tarea esta noche.', 'I will do the homework tonight.'],
+                ['Te diré la verdad.', 'I will tell you the truth.']
+              ],
+              quiz: { q: '“I will make you famous.” Te ___ famoso.', choices: ['haceré', 'haré', 'hice'], answer: 1 }
+            },
+            {
+              title: 'tú commands: deja, vete',
+              point: 'A regular tú command looks like the él present form: dejar → deja (leave). irse is irregular: vete (go, go away). Pronouns are attached to the end.',
+              rows: [
+                ['deja', 'leave'],
+                ['vete', 'go (away)'],
+                ['ven', 'come'],
+                ['sal', 'go out, leave']
+              ],
+              examples: [
+                ['Deja eso en la mesa.', 'Leave that on the table.'],
+                ['Vete a dormir.', 'Go to sleep.']
+              ],
+              quiz: { q: '“Go to the land!” ¡___ a la tierra!', choices: ['Vete', 'Vas', 'Fuiste'], answer: 0 }
+            },
+            {
+              title: 'a quienes + subjunctive: those who',
+              point: 'quienes = those who. When the people are not specific yet, the next verb is subjunctive: a quienes te bendigan (those who bless you), a quienes te traten mal (those who treat you badly).',
+              rows: [
+                ['a quienes te bendigan', 'those who bless you'],
+                ['a quienes te traten', 'those who treat you'],
+                ['bendecir → bendigan', 'subjunctive'],
+                ['tratar → traten', 'subjunctive']
+              ],
+              examples: [
+                ['Ayudaré a quienes lo necesiten.', 'I will help those who need it.'],
+                ['Gracias a quienes vinieron.', 'Thanks to those who came.']
+              ],
+              quiz: { q: '“I will bless those who bless you.” Bendeciré a quienes te ___', choices: ['bendicen', 'bendigan', 'bendijeron'], answer: 1 }
+            },
+            {
+              title: 'Passive future: serán bendecidas',
+              point: 'ser + participle = something is done to someone. The participle agrees: las familias serán bendecidas (the families will be blessed). por medio de = through.',
+              rows: [
+                ['serán bendecidas', 'they will be blessed'],
+                ['será bendecido', 'he will be blessed'],
+                ['por medio de ti', 'through you'],
+                ['le había ordenado', 'had commanded him']
+              ],
+              examples: [
+                ['La casa será pintada mañana.', 'The house will be painted tomorrow.'],
+                ['Todos serán invitados.', 'Everyone will be invited.']
+              ],
+              note: 'le había dicho / le había ordenado = had said / had commanded (past perfect: one past event before another).',
+              quiz: { q: '“The families will be blessed.” Las familias serán ___', choices: ['bendecido', 'bendecidas', 'bendecir'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Telling a friend about a move to a new city.', es: 'El mes que viene me mudaré a otra ciudad.', en: 'Next month I will move to another city.', parts: [['El mes que viene', 'next month'], ['me mudaré', 'I will move'], ['a otra ciudad', 'to another city']], explain: 'mudarse = to move (house). me mudaré is the simple future: infinitive + -é.', more: [['Tengo un trabajo nuevo.', 'I have a new job.'], ['Extrañaré a mi familia.', 'I will miss my family.']], reply: ['¡Qué emoción! Te visitaré.', 'How exciting! I will visit you.'] },
+            { kind: 'Everyday', situation: 'Promising to help with something.', es: 'No te preocupes, yo lo haré mañana.', en: 'Don’t worry, I will do it tomorrow.', parts: [['No te preocupes', 'don’t worry'], ['yo lo haré', 'I will do it'], ['mañana', 'tomorrow']], explain: 'haré is the irregular future of hacer. No te preocupes is a negative tú command.', more: [['Te ayudaré.', 'I will help you.'], ['Estaré allí a las ocho.', 'I will be there at eight.']], reply: ['¡Gracias! Eres un buen amigo.', 'Thanks! You’re a good friend.'] },
+            { kind: 'Faith', situation: 'Sharing a step of faith with a friend.', es: 'No sé adónde me llevará Dios, pero lo seguiré.', en: 'I don’t know where God will take me, but I will follow him.', parts: [['No sé adónde', 'I don’t know where'], ['me llevará Dios', 'God will take me'], ['pero lo seguiré', 'but I will follow him']], explain: 'llevará and seguiré are simple futures. adónde = where to.', more: [['Como Abram, voy a confiar.', 'Like Abram, I’m going to trust.'], ['Él me mostrará el camino.', 'He will show me the way.']], reply: ['Oraré por ti.', 'I will pray for you.'] },
+            { kind: 'Faith', situation: 'Praying to be a blessing.', es: 'Señor, bendíceme para que yo sea una bendición para otros.', en: 'Lord, bless me so that I can be a blessing to others.', parts: [['Señor, bendíceme', 'Lord, bless me'], ['para que yo sea', 'so that I may be'], ['una bendición para otros', 'a blessing to others']], explain: 'bendíceme is a tú command with me attached. para que + subjunctive (sea).', more: [['Úsame, Señor.', 'Use me, Lord.'], ['Haré tu voluntad.', 'I will do your will.']], reply: ['Amén.', 'Amen.'] }
+          ],
+          write: {
+            prompt: 'Write two promises about next year using the simple future.',
+            frame: 'El año que viene ___ y ___.',
+            sample: 'El año que viene leeré toda la Biblia y hablaré más español.',
+            sampleEn: 'Next year I will read the whole Bible and speak more Spanish.'
+          }
+        },
+        {
+          id: 'b8_2', num: '8-2', title: 'Be strong and courageous', refs: 'Joshua 1:9; Jeremiah 29:11', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Josu%C3%A9+1%3B+Jerem%C3%ADas+29&version=NTV',
+          goal: 'I can encourage someone with sé fuerte and no tengas miedo, and talk about plans and the future with lo bueno and dondequiera que.',
+          verses: [
+            { ref: 'Josué 1:9', es: "Mi mandato es: “¡Sé fuerte y valiente! No tengas miedo ni te desanimes, porque el Señor tu Dios está contigo dondequiera que vayas”».", en: 'This is my command: “Be strong and courageous! Don’t be afraid or discouraged, because the Lord your God is with you wherever you go.”',
+              gloss: [['Mi mandato es', 'my command is', 'ser', 'present · él (it)'], ['Sé fuerte', 'be strong', 'ser', 'command · to tú (irregular)'], ['y valiente', 'and courageous'], ['No tengas miedo', 'don’t be afraid', 'tener', 'negative command · to tú'], ['ni te desanimes', 'or get discouraged', 'desanimarse', 'negative command · to tú'], ['porque', 'because'], ['el Señor tu Dios', 'the Lord your God'], ['está contigo', 'is with you', 'estar', 'present · él (he)'], ['dondequiera que', 'wherever'], ['vayas', 'you go', 'ir', 'present subjunctive · tú (you)']],
+              explain: { es: 'Dios dice: no tengas miedo, porque yo estoy contigo siempre.', en: 'God says: don’t be afraid, because I am with you always.',
+                words: [['Dios dice', 'God says'], ['no tengas miedo', 'don’t be afraid'], ['yo estoy contigo siempre', 'I am with you always']] } },
+            { ref: 'Jeremías 29:11', es: "Pues yo sé los planes que tengo para ustedes—dice el Señor—. Son planes para lo bueno y no para lo malo, para darles un futuro y una esperanza.", en: 'For I know the plans I have for you, says the Lord. They are plans for good and not for disaster, to give you a future and a hope.',
+              gloss: [['Pues', 'for'], ['yo sé', 'I know', 'saber', 'present · yo (I)'], ['los planes', 'the plans'], ['que tengo', 'that I have', 'tener', 'present · yo (I)'], ['para ustedes', 'for you'], ['dice el Señor', 'says the Lord', 'decir', 'present · él (he)'], ['Son planes', 'they are plans', 'ser', 'present · ellos (they)'], ['para lo bueno', 'for good'], ['y no para lo malo', 'and not for evil'], ['para darles', 'to give you', 'dar', 'infinitive + les'], ['un futuro', 'a future'], ['y una esperanza', 'and a hope']],
+              explain: { es: 'Dios tiene buenos planes para su pueblo. Les da un futuro con esperanza.', en: 'God has good plans for his people. He gives them a future with hope.',
+                words: [['Dios tiene buenos planes', 'God has good plans'], ['para su pueblo', 'for his people'], ['un futuro con esperanza', 'a future with hope']] } }
+          ],
+          words: [
+            ['fuerte', 'strong'],
+            ['valiente', 'brave, courageous'],
+            ['el miedo', 'fear'],
+            ['el plan', 'plan'],
+            ['el futuro', 'future'],
+            ['la esperanza', 'hope']
+          ],
+          grammar: [
+            {
+              title: 'Sé: the tú command of ser',
+              point: 'The tú command of ser is irregular: sé (be). ¡Sé fuerte! = Be strong! It looks like sé (I know) from saber; the context tells you which one it is.',
+              rows: [
+                ['¡Sé fuerte!', 'be strong!'],
+                ['¡Sé valiente!', 'be brave!'],
+                ['sé paciente', 'be patient'],
+                ['yo sé', 'I know (saber)']
+              ],
+              examples: [
+                ['Sé amable con todos.', 'Be kind to everyone.'],
+                ['Yo sé tu nombre.', 'I know your name.']
+              ],
+              quiz: { q: '“Be brave!” ¡___ valiente!', choices: ['Eres', 'Sé', 'Seas'], answer: 1 }
+            },
+            {
+              title: 'Negative tú commands: no tengas miedo',
+              point: 'A negative tú command uses the present subjunctive: no tengas miedo (don’t be afraid), no te desanimes (don’t get discouraged). The reflexive pronoun goes before the verb.',
+              rows: [
+                ['no tengas miedo', 'don’t be afraid'],
+                ['no te desanimes', 'don’t get discouraged'],
+                ['no te preocupes', 'don’t worry'],
+                ['no llores', 'don’t cry']
+              ],
+              examples: [
+                ['No tengas miedo, estoy aquí.', 'Don’t be afraid, I’m here.'],
+                ['No te preocupes por mañana.', 'Don’t worry about tomorrow.']
+              ],
+              quiz: { q: '“Don’t be afraid!” ¡No ___ miedo!', choices: ['tienes', 'tengas', 'ten'], answer: 1 }
+            },
+            {
+              title: 'dondequiera que + subjunctive',
+              point: 'dondequiera que = wherever. It is followed by the subjunctive because the place is not known: dondequiera que vayas (wherever you go). ir → vayas.',
+              rows: [
+                ['dondequiera que vayas', 'wherever you go'],
+                ['dondequiera que estés', 'wherever you are'],
+                ['está contigo', 'he is with you'],
+                ['ni', 'nor, or (after no)']
+              ],
+              examples: [
+                ['Te seguiré dondequiera que vayas.', 'I will follow you wherever you go.'],
+                ['Dios está contigo dondequiera que estés.', 'God is with you wherever you are.']
+              ],
+              quiz: { q: '“wherever you go” = dondequiera que ___', choices: ['vas', 'vayas', 'irás'], answer: 1 }
+            },
+            {
+              title: 'lo bueno, lo malo: the good, the bad',
+              point: 'lo + adjective turns it into an idea: lo bueno (what is good), lo malo (what is bad), lo importante (the important thing).',
+              rows: [
+                ['lo bueno', 'the good, what is good'],
+                ['lo malo', 'the bad, evil'],
+                ['lo importante', 'the important thing'],
+                ['lo mejor', 'the best thing']
+              ],
+              examples: [
+                ['Lo importante es confiar en Dios.', 'The important thing is to trust God.'],
+                ['Lo mejor está por venir.', 'The best is yet to come.']
+              ],
+              quiz: { q: '“The important thing is…” ___ importante es…', choices: ['El', 'Lo', 'La'], answer: 1 }
+            },
+            {
+              title: 'para + infinitive + pronoun: para darles',
+              point: 'para + infinitive = in order to. A pronoun can be attached to the infinitive: para darles un futuro (to give you a future). Here les means ustedes.',
+              rows: [
+                ['para darles', 'to give you (all)'],
+                ['para ayudarte', 'to help you'],
+                ['para verlos', 'to see them'],
+                ['el futuro', 'the future']
+              ],
+              examples: [
+                ['Vine para ayudarte.', 'I came to help you.'],
+                ['Trabajo para darles una buena vida.', 'I work to give them a good life.']
+              ],
+              note: 'In NTV, “—dice el Señor—” marks who is speaking, like “says the Lord” in English.',
+              quiz: { q: '“to help you” = para ___', choices: ['ayudarte', 'te ayudar', 'ayudándote'], answer: 0 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Encouraging a friend before a job interview.', es: '¡Sé valiente! Todo saldrá bien.', en: 'Be brave! Everything will turn out fine.', parts: [['¡Sé valiente!', 'be brave!'], ['Todo saldrá bien', 'everything will turn out fine']], explain: 'sé is the tú command of ser. saldrá is the irregular future of salir: salir bien = to turn out well.', more: [['Tú puedes.', 'You can do it.'], ['Estoy orgulloso de ti.', 'I’m proud of you.']], reply: ['Gracias, lo necesitaba.', 'Thanks, I needed that.'] },
+            { kind: 'Everyday', situation: 'Talking about plans for the future.', es: '¿Qué planes tienes para el futuro?', en: 'What plans do you have for the future?', parts: [['¿Qué planes tienes', 'what plans do you have'], ['para el futuro?', 'for the future?']], explain: 'el plan / los planes. para el futuro = for the future.', more: [['Quiero estudiar más.', 'I want to study more.'], ['Todavía no sé.', 'I don’t know yet.']], reply: ['Me gustaría viajar a México.', 'I would like to travel to Mexico.'] },
+            { kind: 'Faith', situation: 'Comforting someone who is afraid.', es: 'No tengas miedo; Dios está contigo dondequiera que vayas.', en: 'Don’t be afraid; God is with you wherever you go.', parts: [['No tengas miedo', 'don’t be afraid'], ['Dios está contigo', 'God is with you'], ['dondequiera que vayas', 'wherever you go']], explain: 'No tengas is a negative tú command (subjunctive). dondequiera que + subjunctive (vayas).', more: [['Él nunca te deja.', 'He never leaves you.'], ['Oraré por ti.', 'I will pray for you.']], reply: ['Gracias. Eso me da paz.', 'Thank you. That gives me peace.'] },
+            { kind: 'Faith', situation: 'Sharing hope during a hard time.', es: 'Dios tiene planes para lo bueno; mi futuro está en sus manos.', en: 'God has plans for good; my future is in his hands.', parts: [['Dios tiene planes para lo bueno', 'God has plans for good'], ['mi futuro', 'my future'], ['está en sus manos', 'is in his hands']], explain: 'lo bueno = what is good. estar en sus manos = to be in his hands.', more: [['Tengo esperanza.', 'I have hope.'], ['Él sabe lo que hace.', 'He knows what he is doing.']], reply: ['Así es. Él es fiel.', 'That’s right. He is faithful.'] }
+          ],
+          write: {
+            prompt: 'Write a short note to encourage a friend: one command and one promise.',
+            frame: '¡Sé ___! No tengas ___, porque ___.',
+            sample: '¡Sé fuerte! No tengas miedo, porque Dios estará contigo.',
+            sampleEn: 'Be strong! Don’t be afraid, because God will be with you.'
+          }
+        },
+        {
+          id: 'b8_3', num: '8-3', title: 'Naomi heads home', refs: 'Ruth 1:6-9', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Rut+1&version=NTV',
+          goal: 'I can use the conditional for the future in a past story (las llevaría), and say a blessing with que + subjunctive (que el Señor las bendiga).',
+          verses: [
+            { ref: 'Rut 1:6', es: "Estando en Moab, Noemí se enteró de que el Señor había bendecido a su pueblo en Judá al volver a darle buenas cosechas. Entonces Noemí y sus nueras se prepararon para salir de Moab y regresar a su tierra natal.", en: 'While in Moab, Naomi heard that the Lord had blessed his people in Judah by giving them good harvests again. So Naomi and her daughters-in-law got ready to leave Moab and return to her homeland.',
+              gloss: [['Estando en Moab', 'while in Moab', 'estar', 'gerund (-ando: …ing)'], ['Noemí', 'Naomi'], ['se enteró de que', 'found out that', 'enterarse', 'preterite · ella (she)'], ['el Señor', 'the Lord'], ['había bendecido', 'had blessed', 'bendecir', 'past perfect · él (he)'], ['a su pueblo', 'his people'], ['en Judá', 'in Judah'], ['al volver a darle', 'by giving them again', 'volver', 'al + infinitive'], ['buenas cosechas', 'good harvests'], ['Entonces', 'so, then'], ['y sus nueras', 'and her daughters-in-law'], ['se prepararon', 'got ready', 'prepararse', 'preterite · ellas (they)'], ['para salir de Moab', 'to leave Moab', 'salir', 'infinitive'], ['regresar', 'return', 'regresar', 'infinitive'], ['a su tierra natal', 'to her homeland']],
+              explain: { es: 'Noemí supo que en su país ya había comida otra vez, y decidió volver.', en: 'Naomi learned that in her country there was food again, and she decided to go back.',
+                words: [['Noemí supo', 'Naomi learned'], ['ya había comida otra vez', 'there was food again'], ['decidió volver', 'decided to go back']] } },
+            { ref: 'Rut 1:7', es: "Acompañada por sus dos nueras, partió del lugar donde vivía y tomó el camino que las llevaría de regreso a Judá.", en: 'With her two daughters-in-law, she left the place where she had been living and took the road that would lead them back to Judah.',
+              gloss: [['Acompañada por', 'accompanied by', 'acompañar', 'participle (-ada: done)'], ['sus dos nueras', 'her two daughters-in-law'], ['partió', 'she left', 'partir', 'preterite · ella (she)'], ['del lugar', 'the place'], ['donde vivía', 'where she lived', 'vivir', 'imperfect · ella (she)'], ['y', 'and'], ['tomó el camino', 'took the road', 'tomar', 'preterite · ella (she)'], ['que las llevaría', 'that would take them', 'llevar', 'conditional · él (it)'], ['de regreso a Judá', 'back to Judah']],
+              explain: { es: 'Las tres mujeres empezaron el viaje a Judá.', en: 'The three women started the trip to Judah.',
+                words: [['Las tres mujeres', 'the three women'], ['empezaron el viaje', 'started the trip']] } },
+            { ref: 'Rut 1:8', es: "Sin embargo, ya puestas en camino, Noemí les dijo a sus dos nueras: —Vuelva cada una a la casa de su madre, y que el Señor las recompense por la bondad que mostraron a sus esposos y a mí.", en: 'But once they were on their way, Naomi said to her two daughters-in-law, “Each of you go back to your mother’s house, and may the Lord reward you for the kindness you showed to your husbands and to me.',
+              gloss: [['Sin embargo', 'however'], ['ya puestas en camino', 'once they were on the way'], ['Noemí', 'Naomi'], ['les dijo', 'said to them', 'decir', 'preterite · ella (she)'], ['a sus dos nueras', 'to her two daughters-in-law'], ['Vuelva', 'go back', 'volver', 'present subjunctive · cada una (let each one)'], ['cada una', 'each one'], ['a la casa de su madre', 'to her mother’s house'], ['y que el Señor', 'and may the Lord'], ['las recompense', 'reward you', 'recompensar', 'present subjunctive · él (he)'], ['por la bondad', 'for the kindness'], ['que mostraron', 'that you showed', 'mostrar', 'preterite · ustedes (you all)'], ['a sus esposos', 'to your husbands'], ['y a mí', 'and to me']],
+              explain: { es: 'Noemí les dijo a las dos jóvenes: vuelvan con su familia. Ustedes fueron muy buenas.', en: 'Naomi told the two young women: go back to your families. You have been very good.',
+                words: [['a las dos jóvenes', 'to the two young women'], ['vuelvan con su familia', 'go back to your families'], ['fueron muy buenas', 'were very good']] } },
+            { ref: 'Rut 1:9', es: "Que el Señor las bendiga con la seguridad de un nuevo matrimonio. Entonces les dio un beso de despedida y todas se echaron a llorar desconsoladas.", en: 'May the Lord bless you with the security of a new marriage.” Then she kissed them goodbye, and they all burst into tears.',
+              gloss: [['Que el Señor', 'may the Lord'], ['las bendiga', 'bless you', 'bendecir', 'present subjunctive · él (he)'], ['con la seguridad', 'with the security'], ['de un nuevo matrimonio', 'of a new marriage'], ['Entonces', 'then'], ['les dio', 'she gave them', 'dar', 'preterite · ella (she)'], ['un beso de despedida', 'a goodbye kiss'], ['y todas', 'and all of them'], ['se echaron a llorar', 'burst into tears', 'echarse', 'preterite · ellas (they)'], ['desconsoladas', 'heartbroken']],
+              explain: { es: 'Noemí les dio un beso para decir adiós, y todas lloraron mucho.', en: 'Naomi gave them a kiss to say goodbye, and they all cried a lot.',
+                words: [['les dio un beso', 'gave them a kiss'], ['para decir adiós', 'to say goodbye'], ['todas lloraron mucho', 'they all cried a lot']] } }
+          ],
+          words: [
+            ['la nuera', 'daughter-in-law'],
+            ['la cosecha', 'harvest'],
+            ['regresar', 'to return'],
+            ['la bondad', 'kindness'],
+            ['el beso', 'kiss'],
+            ['la despedida', 'goodbye, farewell']
+          ],
+          grammar: [
+            {
+              title: 'The conditional as a future in the past: llevaría',
+              point: 'In a past story, the conditional tells what was still ahead: tomó el camino que las llevaría a Judá (she took the road that would lead them to Judah). Add -ía to the infinitive: llevar → llevaría.',
+              rows: [
+                ['las llevaría', 'would take them'],
+                ['sería', 'would be'],
+                ['volvería', 'would return'],
+                ['llegaríamos', 'we would arrive']
+              ],
+              examples: [
+                ['Dijo que volvería pronto.', 'She said she would come back soon.'],
+                ['Sabía que sería difícil.', 'I knew it would be hard.']
+              ],
+              quiz: { q: '“the road that would take them” = el camino que las ___', choices: ['llevará', 'llevaría', 'llevaba'], answer: 1 }
+            },
+            {
+              title: 'que + subjunctive: May the Lord…',
+              point: 'que + subjunctive makes a wish or blessing: que el Señor las bendiga (may the Lord bless you), que el Señor las recompense (may the Lord reward you).',
+              rows: [
+                ['que el Señor las bendiga', 'may the Lord bless you'],
+                ['que el Señor las recompense', 'may the Lord reward you'],
+                ['que te vaya bien', 'I hope it goes well for you'],
+                ['que descanses', 'rest well']
+              ],
+              examples: [
+                ['¡Que Dios te bendiga!', 'May God bless you!'],
+                ['¡Que tengas un buen día!', 'Have a good day!']
+              ],
+              quiz: { q: '“May God bless you!” ¡Que Dios te ___!', choices: ['bendice', 'bendiga', 'bendecirá'], answer: 1 }
+            },
+            {
+              title: 'Reflexive verbs: se enteró, se prepararon',
+              point: 'Some verbs take se and often a preposition: enterarse de que (to find out that), prepararse para (to get ready to), echarse a llorar (to burst into tears).',
+              rows: [
+                ['se enteró de que', 'she found out that'],
+                ['se prepararon para salir', 'they got ready to leave'],
+                ['se echaron a llorar', 'they burst into tears'],
+                ['regresar a su tierra', 'return to her land']
+              ],
+              examples: [
+                ['Me enteré de la noticia ayer.', 'I found out about the news yesterday.'],
+                ['Nos preparamos para el viaje.', 'We got ready for the trip.']
+              ],
+              quiz: { q: '“She found out that…” Se ___ de que…', choices: ['enteró', 'entendió', 'entró'], answer: 0 }
+            },
+            {
+              title: 'estando, al + infinitive',
+              point: 'estando = while (being). al + infinitive = by / when doing something: al volver a darle buenas cosechas (by giving them good harvests again). volver a + infinitive = to do again.',
+              rows: [
+                ['Estando en Moab', 'while in Moab'],
+                ['al volver', 'when coming back / by doing again'],
+                ['volver a dar', 'to give again'],
+                ['al llegar', 'when arriving']
+              ],
+              examples: [
+                ['Estando en casa, me llamó.', 'While I was at home, he called me.'],
+                ['Volví a leer la carta.', 'I read the letter again.']
+              ],
+              quiz: { q: '“I read it again.” ___ a leerlo.', choices: ['Volví', 'Regresé', 'Fui'], answer: 0 }
+            },
+            {
+              title: 'Vuelva cada una: let each one go back',
+              point: 'Here cada una (each one) is the subject, so the verb is singular: vuelva cada una (let each one go back). It is the present subjunctive of volver, used for a wish or instruction about someone. To speak to both women directly you would say vuelvan (go back, you all).',
+              rows: [
+                ['vuelva cada una', 'let each one go back'],
+                ['vuelvan', 'go back (ustedes)'],
+                ['cada una', 'each one'],
+                ['un beso de despedida', 'a goodbye kiss']
+              ],
+              examples: [
+                ['Vuelva mañana, por favor.', 'Please come back tomorrow.'],
+                ['Cada uno trae su comida.', 'Each one brings their own food.']
+              ],
+              note: 'Acompañada and puestas are participles used like adjectives; they agree with the women (feminine).',
+              quiz: { q: '“Each one goes home.” Cada una ___ a casa.', choices: ['va', 'van', 'vamos'], answer: 0 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Saying goodbye to a friend after a visit.', es: '¡Que te vaya bien! Gracias por todo.', en: 'Take care! Thanks for everything.', parts: [['¡Que te vaya bien!', 'I hope it goes well for you!'], ['Gracias por todo', 'thanks for everything']], explain: 'que + subjunctive (vaya) is a common wish when someone leaves.', more: [['Nos vemos pronto.', 'See you soon.'], ['Avísame cuando llegues.', 'Let me know when you arrive.']], reply: ['Igualmente. ¡Hasta pronto!', 'You too. See you soon!'] },
+            { kind: 'Everyday', situation: 'Hearing news about someone.', es: 'Me enteré de que tu mamá está enferma. ¿Cómo está?', en: 'I heard your mom is sick. How is she?', parts: [['Me enteré de que', 'I found out that'], ['tu mamá está enferma', 'your mom is sick'], ['¿Cómo está?', 'how is she?']], explain: 'enterarse de que = to find out / hear that. It is reflexive: me enteré.', more: [['Lo siento mucho.', 'I’m very sorry.'], ['¿Necesitas algo?', 'Do you need anything?']], reply: ['Está mejor, gracias.', 'She’s better, thanks.'] },
+            { kind: 'Faith', situation: 'Blessing someone at the end of a visit.', es: 'Que el Señor te bendiga y te dé paz.', en: 'May the Lord bless you and give you peace.', parts: [['Que el Señor te bendiga', 'may the Lord bless you'], ['y te dé paz', 'and give you peace']], explain: 'que + subjunctive for a blessing: bendiga, dé (from dar).', more: [['Te tendré en mis oraciones.', 'I will keep you in my prayers.'], ['Dios es fiel.', 'God is faithful.']], reply: ['Amén. A ti también.', 'Amen. You too.'] },
+            { kind: 'Faith', situation: 'Thanking someone for their kindness.', es: 'Que Dios te recompense por tu bondad.', en: 'May God reward you for your kindness.', parts: [['Que Dios te recompense', 'may God reward you'], ['por tu bondad', 'for your kindness']], explain: 'recompensar = to reward. que + subjunctive (recompense) makes it a blessing, like Noemí’s words.', more: [['Fuiste una gran ayuda.', 'You were a great help.'], ['Nunca lo olvidaré.', 'I will never forget it.']], reply: ['Lo hice con gusto.', 'I was happy to do it.'] }
+          ],
+          write: {
+            prompt: 'Write a blessing for someone you love, using que + subjunctive twice.',
+            frame: 'Que Dios te ___ y que ___.',
+            sample: 'Que Dios te bendiga y que tengas un buen viaje.',
+            sampleEn: 'May God bless you and may you have a good trip.'
+          }
+        },
+        {
+          id: 'b8_4', num: '8-4', title: 'Go back, my daughters', refs: 'Ruth 1:10-13', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Rut+1&version=NTV',
+          goal: 'I can ask “would you…?” with the conditional (esperarían), talk about unreal situations with aunque + past subjunctive, and compare with más… que.',
+          verses: [
+            { ref: 'Rut 1:10', es: "—No—le dijeron—, queremos ir contigo a tu pueblo.", en: '“No,” they said to her, “we want to go with you to your people.”',
+              gloss: [['No', 'no'], ['le dijeron', 'they said to her', 'decir', 'preterite · ellas (they)'], ['queremos ir', 'we want to go', 'querer', 'present · nosotros (we)'], ['contigo', 'with you'], ['a tu pueblo', 'to your people']],
+              explain: { es: 'Las dos nueras querían quedarse con Noemí.', en: 'The two daughters-in-law wanted to stay with Naomi.',
+                words: [['Las dos nueras', 'the two daughters-in-law'], ['querían quedarse', 'wanted to stay'], ['con Noemí', 'with Naomi']] } },
+            { ref: 'Rut 1:11', es: "Pero Noemí respondió: —¿Por qué habrían de continuar conmigo? ¿Acaso puedo tener más hijos que crezcan y sean sus esposos?", en: 'But Naomi answered, “Why would you keep going with me? Can I still have more sons who could grow up and be your husbands?',
+              gloss: [['Pero', 'but'], ['Noemí', 'Naomi'], ['respondió', 'answered', 'responder', 'preterite · ella (she)'], ['Por qué', 'why'], ['habrían de continuar', 'would you keep going', 'haber', 'conditional · ustedes (you all)'], ['conmigo', 'with me'], ['Acaso', 'really, perhaps'], ['puedo tener', 'can I have', 'poder', 'present · yo (I)'], ['más hijos', 'more sons'], ['que crezcan', 'who could grow up', 'crecer', 'present subjunctive · ellos (they)'], ['y sean', 'and be', 'ser', 'present subjunctive · ellos (they)'], ['sus esposos', 'your husbands']],
+              explain: { es: 'Noemí dijo: no tengo más hijos para ustedes.', en: 'Naomi said: I have no more sons for you.',
+                words: [['Noemí dijo', 'Naomi said'], ['no tengo más hijos', 'I have no more sons'], ['para ustedes', 'for you']] } },
+            { ref: 'Rut 1:12', es: "No, hijas mías, regresen a la casa de sus padres, porque ya soy demasiado vieja para volverme a casar. Aunque fuera posible, y me casara esta misma noche y tuviera hijos varones, entonces, ¿qué?", en: 'No, my daughters, go back to your parents’ homes, because I am too old to marry again. Even if it were possible, and I got married this very night and had sons, then what?',
+              gloss: [['No', 'no'], ['hijas mías', 'my daughters'], ['regresen', 'go back', 'regresar', 'command · ustedes'], ['a la casa de sus padres', 'to your parents’ house'], ['porque', 'because'], ['ya soy demasiado vieja', 'I am already too old', 'ser', 'present · yo (I)'], ['para volverme a casar', 'to marry again', 'volver', 'infinitive + me'], ['Aunque fuera posible', 'even if it were possible', 'ser', 'past subjunctive · él (it)'], ['y me casara', 'and I got married', 'casarse', 'past subjunctive · yo (I)'], ['esta misma noche', 'this very night'], ['y tuviera', 'and had', 'tener', 'past subjunctive · yo (I)'], ['hijos varones', 'sons'], ['entonces', 'then'], ['qué', 'what']],
+              explain: { es: 'Noemí es muy mayor. Ella no puede darles nuevos esposos.', en: 'Naomi is very old. She can’t give them new husbands.',
+                words: [['es muy mayor', 'is very old'], ['no puede darles', 'can’t give them'], ['nuevos esposos', 'new husbands']] } },
+            { ref: 'Rut 1:13', es: "¿Esperarían ustedes hasta que ellos crecieran y se negarían a casarse con algún otro? ¡Por supuesto que no, hijas mías! La situación es mucho más amarga para mí que para ustedes, porque el Señor mismo ha levantado su puño contra mí.", en: 'Would you wait until they grew up and refuse to marry someone else? Of course not, my daughters! Things are far more bitter for me than for you, because the Lord himself has raised his fist against me.”',
+              gloss: [['Esperarían ustedes', 'would you wait', 'esperar', 'conditional · ustedes (you all)'], ['hasta que', 'until'], ['ellos', 'they'], ['crecieran', 'grew up', 'crecer', 'past subjunctive · ellos (they)'], ['y se negarían', 'and would you refuse', 'negarse', 'conditional · ustedes (you all)'], ['a casarse', 'to marry', 'casarse', 'infinitive'], ['con algún otro', 'anyone else'], ['Por supuesto que no', 'of course not'], ['hijas mías', 'my daughters'], ['La situación', 'the situation'], ['es mucho más amarga', 'is much more bitter', 'ser', 'present · ella (it)'], ['para mí', 'for me'], ['que para ustedes', 'than for you'], ['porque', 'because'], ['el Señor mismo', 'the Lord himself'], ['ha levantado', 'has raised', 'levantar', 'present perfect · él (he)'], ['su puño', 'his fist'], ['contra mí', 'against me']],
+              explain: { es: 'Noemí está muy triste. Siente que Dios está contra ella.', en: 'Naomi is very sad. She feels that God is against her.',
+                words: [['está muy triste', 'is very sad'], ['Siente que', 'she feels that'], ['Dios está contra ella', 'God is against her']] } }
+          ],
+          words: [
+            ['la hija', 'daughter'],
+            ['el esposo', 'husband'],
+            ['viejo / vieja', 'old'],
+            ['casarse', 'to get married'],
+            ['esperar', 'to wait; to hope'],
+            ['amargo', 'bitter']
+          ],
+          grammar: [
+            {
+              title: 'The conditional for “would”: esperarían',
+              point: 'The conditional asks about something imagined: ¿Esperarían ustedes…? (Would you wait…?), ¿se negarían…? (would you refuse…?). Infinitive + -ía, -ías, -ía, -íamos, -ían.',
+              rows: [
+                ['esperarían', 'you (all) would wait'],
+                ['se negarían', 'you (all) would refuse'],
+                ['esperaría', 'I would wait'],
+                ['¿qué harías?', 'what would you do?']
+              ],
+              examples: [
+                ['¿Me esperarías cinco minutos?', 'Would you wait for me five minutes?'],
+                ['Yo no haría eso.', 'I wouldn’t do that.']
+              ],
+              quiz: { q: '“Would you (all) wait?” ¿___ ustedes?', choices: ['Esperarán', 'Esperarían', 'Esperaban'], answer: 1 }
+            },
+            {
+              title: 'aunque + past subjunctive: even if',
+              point: 'For something unreal or very unlikely, aunque (even if) is followed by the past subjunctive: aunque fuera posible (even if it were possible), me casara (I got married), tuviera hijos (I had sons).',
+              rows: [
+                ['aunque fuera posible', 'even if it were possible'],
+                ['me casara', 'I got married'],
+                ['tuviera', 'I had'],
+                ['ser → fuera, tener → tuviera', 'past subjunctive']
+              ],
+              examples: [
+                ['Aunque tuviera dinero, no lo compraría.', 'Even if I had money, I wouldn’t buy it.'],
+                ['Aunque fuera difícil, lo haría.', 'Even if it were hard, I would do it.']
+              ],
+              quiz: { q: '“even if it were possible” = aunque ___ posible', choices: ['es', 'fuera', 'será'], answer: 1 }
+            },
+            {
+              title: 'hasta que + subjunctive',
+              point: 'hasta que (until) takes the subjunctive when the moment has not happened yet. In a past or imagined story it is the past subjunctive: hasta que ellos crecieran (until they grew up).',
+              rows: [
+                ['hasta que crecieran', 'until they grew up'],
+                ['hasta que vuelvas', 'until you come back'],
+                ['hasta que llegue', 'until he arrives'],
+                ['crecer → crezcan / crecieran', 'present / past subjunctive']
+              ],
+              examples: [
+                ['Esperaré hasta que llegues.', 'I will wait until you arrive.'],
+                ['No comas hasta que oremos.', 'Don’t eat until we pray.']
+              ],
+              quiz: { q: '“I will wait until you arrive.” Esperaré hasta que ___', choices: ['llegas', 'llegues', 'llegarás'], answer: 1 }
+            },
+            {
+              title: 'Comparing: más amarga para mí que para ustedes',
+              point: 'más + adjective + que = more … than. mucho más = much more. demasiado = too (much): demasiado vieja (too old).',
+              rows: [
+                ['más amarga que', 'more bitter than'],
+                ['mucho más difícil', 'much harder'],
+                ['demasiado vieja', 'too old'],
+                ['menos que', 'less than']
+              ],
+              examples: [
+                ['Mi hermano es más alto que yo.', 'My brother is taller than me.'],
+                ['Hace demasiado calor.', 'It’s too hot.']
+              ],
+              quiz: { q: '“too old” = ___ vieja', choices: ['más', 'demasiado', 'mucho'], answer: 1 }
+            },
+            {
+              title: 'ustedes commands and volver a',
+              point: 'regresen is an ustedes command (subjunctive form): go back. volver a + infinitive = to do again: volverme a casar (to marry again).',
+              rows: [
+                ['regresen', 'go back (you all)'],
+                ['volverme a casar', 'to marry again'],
+                ['hijas mías', 'my daughters'],
+                ['Por supuesto que no', 'of course not']
+              ],
+              examples: [
+                ['Regresen temprano, por favor.', 'Come back early, please.'],
+                ['Quiero volver a verte.', 'I want to see you again.']
+              ],
+              note: '¿Por qué habrían de…? = Why would you have to…? (haber de + infinitive, in the conditional).',
+              quiz: { q: '“Go back (you all) home.” ___ a casa.', choices: ['Regresan', 'Regresen', 'Regresa'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Asking a friend what they would do.', es: '¿Qué harías tú en mi lugar?', en: 'What would you do in my place?', parts: [['¿Qué harías tú', 'what would you do'], ['en mi lugar?', 'in my place?']], explain: 'harías is the conditional of hacer (irregular stem har-). en mi lugar = in my place.', more: [['No sé qué hacer.', 'I don’t know what to do.'], ['Necesito un consejo.', 'I need some advice.']], reply: ['Yo hablaría con ella.', 'I would talk to her.'] },
+            { kind: 'Everyday', situation: 'Saying you would still do something even if it were hard.', es: 'Aunque fuera difícil, lo intentaría.', en: 'Even if it were hard, I would try it.', parts: [['Aunque fuera difícil', 'even if it were hard'], ['lo intentaría', 'I would try it']], explain: 'aunque + past subjunctive (fuera), then the conditional (intentaría).', more: [['Vale la pena.', 'It’s worth it.'], ['No me rindo.', 'I don’t give up.']], reply: ['¡Así se habla!', 'That’s the spirit!'] },
+            { kind: 'Faith', situation: 'Being honest with God about a bitter season.', es: 'Señor, esta situación es muy amarga para mí.', en: 'Lord, this situation is very bitter for me.', parts: [['Señor', 'Lord'], ['esta situación', 'this situation'], ['es muy amarga para mí', 'is very bitter for me']], explain: 'amargo / amarga = bitter. Like Noemí, we can tell God how we really feel.', more: [['No entiendo por qué.', 'I don’t understand why.'], ['Pero confío en ti.', 'But I trust you.']], reply: ['Él escucha tu dolor.', 'He hears your pain.'] },
+            { kind: 'Faith', situation: 'Encouraging someone who feels God is against them.', es: 'Aunque no lo sientas, Dios no está contra ti.', en: 'Even if you don’t feel it, God is not against you.', parts: [['Aunque no lo sientas', 'even if you don’t feel it'], ['Dios no está contra ti', 'God is not against you']], explain: 'aunque + present subjunctive (sientas) for something possible now. contra ti = against you.', more: [['Él está a tu lado.', 'He is by your side.'], ['Esta historia no termina aquí.', 'This story doesn’t end here.']], reply: ['Gracias por recordármelo.', 'Thanks for reminding me.'] }
+          ],
+          write: {
+            prompt: 'Imagine something unlikely and say what you would do.',
+            frame: 'Aunque ___, yo ___.',
+            sample: 'Aunque tuviera mucho trabajo, iría a la iglesia el domingo.',
+            sampleEn: 'Even if I had a lot of work, I would go to church on Sunday.'
+          }
+        },
+        {
+          id: 'b8_5', num: '8-5', title: 'Where you go, I will go', refs: 'Ruth 1:14-18', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Rut+1&version=NTV',
+          goal: 'I can make a promise with a donde + subjunctive and the future (a donde tú vayas, yo iré), give advice with deberías, and say no me pidas que….',
+          verses: [
+            { ref: 'Rut 1:14', es: "Entonces volvieron a llorar juntas y Orfa se despidió de su suegra con un beso, pero Rut se aferró con firmeza a Noemí.", en: 'Then they cried together again, and Orpah kissed her mother-in-law goodbye, but Ruth clung tightly to Naomi.',
+              gloss: [['Entonces', 'then'], ['volvieron a llorar', 'cried again', 'volver', 'preterite · ellas (they)'], ['juntas', 'together'], ['y', 'and'], ['Orfa', 'Orpah'], ['se despidió de', 'said goodbye to', 'despedirse', 'preterite · ella (she)'], ['su suegra', 'her mother-in-law'], ['con un beso', 'with a kiss'], ['pero', 'but'], ['Rut', 'Ruth'], ['se aferró', 'clung', 'aferrarse', 'preterite · ella (she)'], ['con firmeza', 'firmly'], ['a Noemí', 'to Naomi']],
+              explain: { es: 'Orfa se fue, pero Rut no quiso dejar a Noemí.', en: 'Orpah left, but Ruth didn’t want to leave Naomi.',
+                words: [['Orfa se fue', 'Orpah left'], ['Rut no quiso', 'Ruth didn’t want'], ['dejar a Noemí', 'to leave Naomi']] } },
+            { ref: 'Rut 1:15', es: "—Mira—le dijo Noemí—, tu cuñada regresó a su pueblo y a sus dioses. Tú deberías hacer lo mismo.", en: '“Look,” Naomi said to her, “your sister-in-law has gone back to her people and her gods. You should do the same.”',
+              gloss: [['Mira', 'look', 'mirar', 'command · to tú'], ['le dijo', 'said to her', 'decir', 'preterite · ella (she)'], ['Noemí', 'Naomi'], ['tu cuñada', 'your sister-in-law'], ['regresó', 'went back', 'regresar', 'preterite · ella (she)'], ['a su pueblo', 'to her people'], ['y a sus dioses', 'and to her gods'], ['Tú deberías', 'you should', 'deber', 'conditional · tú (you)'], ['hacer lo mismo', 'do the same', 'hacer', 'infinitive']],
+              explain: { es: 'Noemí le dijo a Rut: haz como Orfa y vuelve a tu casa.', en: 'Naomi told Ruth: do like Orpah and go back home.',
+                words: [['haz como Orfa', 'do like Orpah'], ['vuelve a tu casa', 'go back home']] } },
+            { ref: 'Rut 1:16', es: "Pero Rut respondió: —No me pidas que te deje y regrese a mi pueblo. A donde tú vayas, yo iré; dondequiera que tú vivas, yo viviré. Tu pueblo será mi pueblo, y tu Dios será mi Dios.", en: 'But Ruth answered, “Don’t ask me to leave you and go back to my people. Where you go, I will go; wherever you live, I will live. Your people will be my people, and your God will be my God.',
+              gloss: [['Pero', 'but'], ['Rut', 'Ruth'], ['respondió', 'answered', 'responder', 'preterite · ella (she)'], ['No me pidas', 'don’t ask me', 'pedir', 'negative command · to tú'], ['que te deje', 'to leave you', 'dejar', 'present subjunctive · yo (I)'], ['y regrese', 'and go back', 'regresar', 'present subjunctive · yo (I)'], ['a mi pueblo', 'to my people'], ['A donde tú vayas', 'where you go', 'ir', 'present subjunctive · tú (you)'], ['yo iré', 'I will go', 'ir', 'future · yo (I)'], ['dondequiera que tú vivas', 'wherever you live', 'vivir', 'present subjunctive · tú (you)'], ['yo viviré', 'I will live', 'vivir', 'future · yo (I)'], ['Tu pueblo', 'your people'], ['será mi pueblo', 'will be my people', 'ser', 'future · él (it)'], ['y tu Dios', 'and your God'], ['será mi Dios', 'will be my God', 'ser', 'future · él (he)']],
+              explain: { es: 'Rut promete: voy a estar contigo siempre, y tu Dios va a ser mi Dios.', en: 'Ruth promises: I am going to be with you always, and your God is going to be my God.',
+                words: [['Rut promete', 'Ruth promises'], ['voy a estar contigo siempre', 'I am going to be with you always'], ['va a ser mi Dios', 'is going to be my God']] } },
+            { ref: 'Rut 1:17', es: "Donde tú mueras, allí moriré y allí me enterrarán. ¡Que el Señor me castigue severamente si permito que algo nos separe, aparte de la muerte!", en: 'Where you die, I will die, and there I will be buried. May the Lord punish me severely if I let anything but death separate us!”',
+              gloss: [['Donde tú mueras', 'where you die', 'morir', 'present subjunctive · tú (you)'], ['allí moriré', 'there I will die', 'morir', 'future · yo (I)'], ['y allí me enterrarán', 'and there they will bury me', 'enterrar', 'future · ellos (they)'], ['Que el Señor me castigue', 'may the Lord punish me', 'castigar', 'present subjunctive · él (he)'], ['severamente', 'severely'], ['si permito', 'if I allow', 'permitir', 'present · yo (I)'], ['que algo nos separe', 'anything to separate us', 'separar', 'present subjunctive · él (it)'], ['aparte de la muerte', 'except death']],
+              explain: { es: 'Rut dice: solo la muerte nos puede separar.', en: 'Ruth says: only death can separate us.',
+                words: [['Rut dice', 'Ruth says'], ['solo la muerte', 'only death'], ['nos puede separar', 'can separate us']] } },
+            { ref: 'Rut 1:18', es: "Cuando Noemí vio que Rut estaba decidida a irse con ella, no insistió más.", en: 'When Naomi saw that Ruth was determined to go with her, she said nothing more.',
+              gloss: [['Cuando', 'when'], ['Noemí', 'Naomi'], ['vio que', 'saw that', 'ver', 'preterite · ella (she)'], ['Rut', 'Ruth'], ['estaba decidida', 'was determined', 'estar', 'imperfect · ella (she)'], ['a irse con ella', 'to go with her', 'irse', 'infinitive'], ['no insistió más', 'did not insist anymore', 'insistir', 'preterite · ella (she)']],
+              explain: { es: 'Noemí entendió que Rut iba a ir con ella.', en: 'Naomi understood that Ruth was going to go with her.',
+                words: [['Noemí entendió', 'Naomi understood'], ['Rut iba a ir con ella', 'Ruth was going to go with her']] } }
+          ],
+          words: [
+            ['la suegra', 'mother-in-law'],
+            ['la cuñada', 'sister-in-law'],
+            ['el pueblo', 'people; town'],
+            ['juntos / juntas', 'together'],
+            ['la muerte', 'death'],
+            ['decidido / decidida', 'determined']
+          ],
+          grammar: [
+            {
+              title: 'a donde + subjunctive, then the future',
+              point: 'For a place that is not known yet, use the subjunctive after a donde / dondequiera que, then the future for the promise: a donde tú vayas, yo iré (where you go, I will go); donde tú mueras, allí moriré.',
+              rows: [
+                ['a donde tú vayas, yo iré', 'where you go, I will go'],
+                ['dondequiera que vivas, viviré', 'wherever you live, I will live'],
+                ['donde mueras, moriré', 'where you die, I will die'],
+                ['ir → vayas / iré', 'subjunctive / future']
+              ],
+              examples: [
+                ['Donde tú estés, yo estaré.', 'Where you are, I will be.'],
+                ['Comeremos donde tú quieras.', 'We will eat wherever you want.']
+              ],
+              quiz: { q: '“Where you go, I will go.” A donde tú vayas, yo ___', choices: ['voy', 'iré', 'fui'], answer: 1 }
+            },
+            {
+              title: 'Future promises: iré, viviré, será',
+              point: 'Ruth’s promise is all in the future: iré (I will go), viviré (I will live), moriré (I will die), será (will be), me enterrarán (they will bury me = I will be buried).',
+              rows: [
+                ['iré', 'I will go'],
+                ['viviré', 'I will live'],
+                ['será', 'will be'],
+                ['me enterrarán', 'they will bury me']
+              ],
+              examples: [
+                ['Siempre te amaré.', 'I will always love you.'],
+                ['Tu casa será mi casa.', 'Your house will be my house.']
+              ],
+              quiz: { q: '“Your God will be my God.” Tu Dios ___ mi Dios.', choices: ['es', 'será', 'sería'], answer: 1 }
+            },
+            {
+              title: 'deberías: you should',
+              point: 'The conditional of deber gives soft advice: deberías hacer lo mismo (you should do the same). deber + infinitive = must / should.',
+              rows: [
+                ['deberías', 'you should'],
+                ['debería', 'I / he should'],
+                ['deberíamos', 'we should'],
+                ['hacer lo mismo', 'do the same']
+              ],
+              examples: [
+                ['Deberías descansar más.', 'You should rest more.'],
+                ['Deberíamos orar juntos.', 'We should pray together.']
+              ],
+              quiz: { q: '“You should rest.” ___ descansar.', choices: ['Deberías', 'Debiste', 'Deberás'], answer: 0 }
+            },
+            {
+              title: 'No me pidas que + subjunctive',
+              point: 'pedir que (to ask someone to) is followed by the subjunctive: no me pidas que te deje (don’t ask me to leave you). The same happens after permitir que: si permito que algo nos separe.',
+              rows: [
+                ['no me pidas que te deje', 'don’t ask me to leave you'],
+                ['que regrese', 'that I go back'],
+                ['permito que algo nos separe', 'I let anything separate us'],
+                ['Que el Señor me castigue', 'may the Lord punish me']
+              ],
+              examples: [
+                ['Te pido que me ayudes.', 'I’m asking you to help me.'],
+                ['No permitas que te desanimen.', 'Don’t let them discourage you.']
+              ],
+              quiz: { q: '“I’m asking you to help me.” Te pido que me ___', choices: ['ayudas', 'ayudes', 'ayudar'], answer: 1 }
+            },
+            {
+              title: 'Reflexive verbs with a preposition',
+              point: 'despedirse de = to say goodbye to; aferrarse a = to cling to; irse con = to go away with; estar decidida a = to be determined to.',
+              rows: [
+                ['se despidió de su suegra', 'said goodbye to her mother-in-law'],
+                ['se aferró a Noemí', 'clung to Naomi'],
+                ['irse con ella', 'to go with her'],
+                ['decidida a', 'determined to']
+              ],
+              examples: [
+                ['Me despedí de mis amigos.', 'I said goodbye to my friends.'],
+                ['Estoy decidido a aprender español.', 'I’m determined to learn Spanish.']
+              ],
+              note: 'volvieron a llorar = they cried again (volver a + infinitive).',
+              quiz: { q: '“I said goodbye to my mom.” Me despedí ___ mi mamá.', choices: ['a', 'de', 'con'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Giving a friend advice.', es: 'Deberías hablar con tu jefe mañana.', en: 'You should talk to your boss tomorrow.', parts: [['Deberías', 'you should'], ['hablar con tu jefe', 'talk to your boss'], ['mañana', 'tomorrow']], explain: 'deberías (conditional of deber) is a polite way to give advice.', more: [['Es lo mejor.', 'It’s the best thing.'], ['Yo haría lo mismo.', 'I would do the same.']], reply: ['Tienes razón. Lo haré.', 'You’re right. I will.'] },
+            { kind: 'Everyday', situation: 'Saying goodbye at the airport.', es: 'Me despido de ti aquí. ¡Te voy a extrañar!', en: 'I’ll say goodbye to you here. I’m going to miss you!', parts: [['Me despido de ti aquí', 'I’ll say goodbye to you here'], ['¡Te voy a extrañar!', 'I’m going to miss you!']], explain: 'despedirse de = to say goodbye to. ir a + infinitive for the near future.', more: [['Escríbeme pronto.', 'Write to me soon.'], ['Buen viaje.', 'Have a good trip.']], reply: ['Yo también. ¡Hasta pronto!', 'Me too. See you soon!'] },
+            { kind: 'Faith', situation: 'Making a commitment to God.', es: 'Señor, a donde tú me lleves, yo iré.', en: 'Lord, wherever you take me, I will go.', parts: [['Señor', 'Lord'], ['a donde tú me lleves', 'wherever you take me'], ['yo iré', 'I will go']], explain: 'a donde + subjunctive (lleves), then the future (iré), like Ruth’s promise.', more: [['Tu voluntad es mi deseo.', 'Your will is my desire.'], ['Te seguiré siempre.', 'I will always follow you.']], reply: ['Amén.', 'Amen.'] },
+            { kind: 'Faith', situation: 'Talking about a loyal friend.', es: 'Mi amiga es como Rut; nunca me deja sola.', en: 'My friend is like Ruth; she never leaves me alone.', parts: [['Mi amiga es como Rut', 'my friend is like Ruth'], ['nunca me deja sola', 'she never leaves me alone']], explain: 'dejar sola = to leave (someone) alone. sola agrees with a woman speaking; a man says solo.', more: [['Es muy fiel.', 'She is very loyal.'], ['Doy gracias a Dios por ella.', 'I thank God for her.']], reply: ['¡Qué bendición!', 'What a blessing!'] }
+          ],
+          write: {
+            prompt: 'Write a promise to someone you love, using a donde / donde + subjunctive and the future.',
+            frame: 'A donde tú ___, yo ___.',
+            sample: 'A donde tú vayas, yo iré, y siempre te ayudaré.',
+            sampleEn: 'Where you go, I will go, and I will always help you.'
+          }
+        },
+        {
+          id: 'b8_6', num: '8-6', title: 'You know me', refs: 'Psalm 139:1-4', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Salmos+139&version=NTV',
+          goal: 'I can tell saber from conocer, describe my day with reflexive verbs (me siento, me levanto), and use voy a + infinitive and antes de que + subjunctive.',
+          verses: [
+            { ref: 'Salmos 139:1', es: "Oh Señor, has examinado mi corazón y sabes todo acerca de mí.", en: 'O Lord, you have searched my heart and you know everything about me.',
+              gloss: [['Oh Señor', 'O Lord'], ['has examinado', 'you have examined', 'examinar', 'present perfect · tú (you)'], ['mi corazón', 'my heart'], ['y sabes', 'and you know', 'saber', 'present · tú (you)'], ['todo acerca de mí', 'everything about me']],
+              explain: { es: 'Dios me conoce muy bien, por dentro y por fuera.', en: 'God knows me very well, inside and out.',
+                words: [['Dios me conoce', 'God knows me'], ['muy bien', 'very well'], ['por dentro y por fuera', 'inside and out']] } },
+            { ref: 'Salmos 139:2', es: "Sabes cuándo me siento y cuándo me levanto; conoces mis pensamientos, aun cuando me encuentro lejos.", en: 'You know when I sit down and when I get up; you know my thoughts even when I am far away.',
+              gloss: [['Sabes', 'you know', 'saber', 'present · tú (you)'], ['cuándo', 'when'], ['me siento', 'I sit down', 'sentarse', 'present · yo (I)'], ['y', 'and'], ['me levanto', 'I get up', 'levantarse', 'present · yo (I)'], ['conoces', 'you know', 'conocer', 'present · tú (you)'], ['mis pensamientos', 'my thoughts'], ['aun cuando', 'even when'], ['me encuentro lejos', 'I am far away', 'encontrarse', 'present · yo (I)']],
+              explain: { es: 'Dios sabe todo lo que hago y todo lo que pienso.', en: 'God knows everything I do and everything I think.',
+                words: [['Dios sabe', 'God knows'], ['todo lo que hago', 'everything I do'], ['todo lo que pienso', 'everything I think']] } },
+            { ref: 'Salmos 139:3', es: "Me ves cuando viajo y cuando descanso en casa. Sabes todo lo que hago.", en: 'You see me when I travel and when I rest at home. You know everything I do.',
+              gloss: [['Me ves', 'you see me', 'ver', 'present · tú (you)'], ['cuando viajo', 'when I travel', 'viajar', 'present · yo (I)'], ['y cuando', 'and when'], ['descanso', 'I rest', 'descansar', 'present · yo (I)'], ['en casa', 'at home'], ['Sabes', 'you know', 'saber', 'present · tú (you)'], ['todo lo que hago', 'everything I do', 'hacer', 'present · yo (I)']],
+              explain: { es: 'En el viaje o en casa, Dios siempre me ve.', en: 'On a trip or at home, God always sees me.',
+                words: [['En el viaje', 'on a trip'], ['o en casa', 'or at home'], ['Dios siempre me ve', 'God always sees me']] } },
+            { ref: 'Salmos 139:4', es: "Sabes lo que voy a decir incluso antes de que lo diga, Señor.", en: 'You know what I am going to say even before I say it, Lord.',
+              gloss: [['Sabes', 'you know', 'saber', 'present · tú (you)'], ['lo que', 'what'], ['voy a decir', 'I am going to say', 'ir', 'present · yo (I)'], ['incluso', 'even'], ['antes de que', 'before'], ['lo diga', 'I say it', 'decir', 'present subjunctive · yo (I)'], ['Señor', 'Lord']],
+              explain: { es: 'Dios sabe mis palabras antes de que yo hable.', en: 'God knows my words before I speak.',
+                words: [['Dios sabe mis palabras', 'God knows my words'], ['antes de que yo hable', 'before I speak']] } }
+          ],
+          words: [
+            ['el corazón', 'heart'],
+            ['el pensamiento', 'thought'],
+            ['lejos', 'far away'],
+            ['viajar', 'to travel'],
+            ['descansar', 'to rest'],
+            ['conocer', 'to know (a person)']
+          ],
+          grammar: [
+            {
+              title: 'saber vs. conocer',
+              point: 'Both mean to know. saber = to know facts or information: sabes cuándo me siento (you know when I sit down). conocer = to know a person or be familiar with something: conoces mis pensamientos (you know my thoughts).',
+              rows: [
+                ['sabes todo', 'you know everything'],
+                ['sabes cuándo', 'you know when'],
+                ['conoces mis pensamientos', 'you know my thoughts'],
+                ['conozco a Ana', 'I know Ana']
+              ],
+              examples: [
+                ['¿Sabes dónde está la iglesia?', 'Do you know where the church is?'],
+                ['¿Conoces a mi hermano?', 'Do you know my brother?']
+              ],
+              quiz: { q: '“Do you know my mom?” ¿___ a mi mamá?', choices: ['Sabes', 'Conoces', 'Ves'], answer: 1 }
+            },
+            {
+              title: 'Daily reflexive verbs: me siento, me levanto',
+              point: 'Many daily actions use a reflexive pronoun: sentarse → me siento (I sit down), levantarse → me levanto (I get up), encontrarse → me encuentro (I find myself, I am).',
+              rows: [
+                ['me siento', 'I sit down'],
+                ['me levanto', 'I get up'],
+                ['me encuentro lejos', 'I am far away'],
+                ['me acuesto', 'I go to bed']
+              ],
+              examples: [
+                ['Me levanto a las seis.', 'I get up at six.'],
+                ['Me siento aquí, ¿está bien?', 'I’ll sit here, is that okay?']
+              ],
+              quiz: { q: '“I get up early.” ___ levanto temprano.', choices: ['Me', 'Se', 'Te'], answer: 0 }
+            },
+            {
+              title: 'The present perfect: has examinado',
+              point: 'haber (he, has, ha…) + participle = have done: has examinado mi corazón (you have searched my heart). -ar verbs → -ado, -er / -ir verbs → -ido.',
+              rows: [
+                ['has examinado', 'you have examined'],
+                ['he visto', 'I have seen'],
+                ['ha hablado', 'he has spoken'],
+                ['hemos aprendido', 'we have learned']
+              ],
+              examples: [
+                ['Has sido muy bueno conmigo.', 'You have been very good to me.'],
+                ['¿Has leído este salmo?', 'Have you read this psalm?']
+              ],
+              quiz: { q: '“You have examined my heart.” ___ examinado mi corazón.', choices: ['Has', 'Ha', 'Eres'], answer: 0 }
+            },
+            {
+              title: 'voy a + infinitive: going to',
+              point: 'ir a + infinitive is the everyday way to talk about the future: lo que voy a decir (what I am going to say). It is used even more than the simple future in conversation.',
+              rows: [
+                ['voy a decir', 'I am going to say'],
+                ['vas a ver', 'you are going to see'],
+                ['va a llover', 'it is going to rain'],
+                ['diré', 'I will say (simple future)']
+              ],
+              examples: [
+                ['Voy a orar por ti.', 'I am going to pray for you.'],
+                ['¿Qué vas a hacer mañana?', 'What are you going to do tomorrow?']
+              ],
+              quiz: { q: '“I am going to say…” ___ a decir…', choices: ['Voy', 'Iré', 'Fui'], answer: 0 }
+            },
+            {
+              title: 'antes de que + subjunctive',
+              point: 'antes de que (before) is always followed by the subjunctive: antes de que lo diga (before I say it). Compare antes de + infinitive when there is no new subject.',
+              rows: [
+                ['antes de que lo diga', 'before I say it'],
+                ['antes de que llegues', 'before you arrive'],
+                ['antes de decir', 'before saying'],
+                ['todo lo que hago', 'everything I do']
+              ],
+              examples: [
+                ['Llámame antes de que salgas.', 'Call me before you leave.'],
+                ['Oro antes de comer.', 'I pray before eating.']
+              ],
+              note: 'cuándo keeps its accent in “sabes cuándo me siento” because it is an indirect question.',
+              quiz: { q: '“before you leave” = antes de que ___', choices: ['sales', 'salgas', 'saldrás'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Introducing yourself and asking about people.', es: '¿Conoces a alguien aquí? Yo no conozco a nadie.', en: 'Do you know anyone here? I don’t know anyone.', parts: [['¿Conoces a alguien aquí?', 'do you know anyone here?'], ['Yo no conozco a nadie', 'I don’t know anyone']], explain: 'conocer is for people (with the personal a). conozco is irregular: yo conozco.', more: [['Soy nuevo.', 'I’m new.'], ['Te presento a mi amigo.', 'Let me introduce my friend.']], reply: ['Ven, te presento a todos.', 'Come, I’ll introduce you to everyone.'] },
+            { kind: 'Everyday', situation: 'Describing your morning routine.', es: 'Me levanto a las seis y me siento a tomar café.', en: 'I get up at six and sit down to have coffee.', parts: [['Me levanto a las seis', 'I get up at six'], ['y me siento', 'and I sit down'], ['a tomar café', 'to have coffee']], explain: 'levantarse and sentarse are reflexive: me levanto, me siento.', more: [['Después leo la Biblia.', 'Then I read the Bible.'], ['Salgo a las ocho.', 'I leave at eight.']], reply: ['¡Qué temprano!', 'How early!'] },
+            { kind: 'Faith', situation: 'Telling a friend why you feel known by God.', es: 'Dios me conoce mejor que nadie; sabe todo lo que pienso.', en: 'God knows me better than anyone; he knows everything I think.', parts: [['Dios me conoce', 'God knows me'], ['mejor que nadie', 'better than anyone'], ['sabe todo lo que pienso', 'he knows everything I think']], explain: 'conocer for knowing a person, saber for knowing facts. mejor que nadie = better than anyone.', more: [['No tengo que fingir.', 'I don’t have to pretend.'], ['Y aun así me ama.', 'And even so he loves me.']], reply: ['Eso me da mucha paz.', 'That gives me a lot of peace.'] },
+            { kind: 'Faith', situation: 'Praying honestly.', es: 'Señor, tú ya sabes lo que voy a decir.', en: 'Lord, you already know what I am going to say.', parts: [['Señor, tú ya sabes', 'Lord, you already know'], ['lo que voy a decir', 'what I am going to say']], explain: 'voy a + infinitive for the near future. lo que = what.', more: [['Escucha mi corazón.', 'Listen to my heart.'], ['No tengo palabras.', 'I have no words.']], reply: ['Amén.', 'Amen.'] }
+          ],
+          write: {
+            prompt: 'Write about your day with two reflexive verbs and one sentence with saber or conocer.',
+            frame: 'Me levanto ___ y me ___. Dios sabe ___.',
+            sample: 'Me levanto a las siete y me siento a orar. Dios sabe todo lo que necesito.',
+            sampleEn: 'I get up at seven and sit down to pray. God knows everything I need.'
+          }
+        },
+        {
+          id: 'b8_7', num: '8-7', title: 'Where could I go?', refs: 'Psalm 139:5-8', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Salmos+139&version=NTV',
+          goal: 'I can say “I could never…” with podría, make real conditions with si + present, and describe places with delante and detrás de.',
+          verses: [
+            { ref: 'Salmos 139:5', es: "Vas delante y detrás de mí. Pones tu mano de bendición sobre mi cabeza.", en: 'You go before me and behind me. You place your hand of blessing on my head.',
+              gloss: [['Vas', 'you go', 'ir', 'present · tú (you)'], ['delante', 'in front, ahead'], ['y detrás de mí', 'and behind me'], ['Pones', 'you put', 'poner', 'present · tú (you)'], ['tu mano de bendición', 'your hand of blessing'], ['sobre mi cabeza', 'on my head']],
+              explain: { es: 'Dios está conmigo por todos lados y me bendice.', en: 'God is with me on every side and blesses me.',
+                words: [['Dios está conmigo', 'God is with me'], ['por todos lados', 'on every side'], ['me bendice', 'blesses me']] } },
+            { ref: 'Salmos 139:6', es: "Semejante conocimiento es demasiado maravilloso para mí; ¡es tan elevado que no puedo entenderlo!", en: 'Such knowledge is too wonderful for me; it is so high that I cannot understand it!',
+              gloss: [['Semejante conocimiento', 'such knowledge'], ['es demasiado maravilloso', 'is too wonderful', 'ser', 'present · él (it)'], ['para mí', 'for me'], ['es tan elevado', 'it is so high', 'ser', 'present · él (it)'], ['que', 'that'], ['no puedo entenderlo', 'I can’t understand it', 'poder', 'present · yo (I)']],
+              explain: { es: 'Lo que Dios sabe es muy grande. Yo no lo puedo entender.', en: 'What God knows is very big. I can’t understand it.',
+                words: [['Lo que Dios sabe', 'what God knows'], ['es muy grande', 'is very big'], ['no lo puedo entender', 'I can’t understand it']] } },
+            { ref: 'Salmos 139:7', es: "¡Jamás podría escaparme de tu Espíritu! ¡Jamás podría huir de tu presencia!", en: 'I could never escape from your Spirit! I could never run from your presence!',
+              gloss: [['Jamás', 'never'], ['podría escaparme', 'could I escape', 'poder', 'conditional · yo (I)'], ['de tu Espíritu', 'from your Spirit'], ['podría huir', 'could I run away', 'poder', 'conditional · yo (I)'], ['de tu presencia', 'from your presence']],
+              explain: { es: 'No hay ningún lugar donde Dios no esté.', en: 'There is no place where God is not.',
+                words: [['No hay ningún lugar', 'there is no place'], ['donde Dios no esté', 'where God is not']] } },
+            { ref: 'Salmos 139:8', es: "Si subo al cielo, allí estás tú; si desciendo a la tumba, allí estás tú.", en: 'If I go up to heaven, you are there; if I go down to the grave, you are there.',
+              gloss: [['Si subo', 'if I go up', 'subir', 'present · yo (I)'], ['al cielo', 'to heaven'], ['allí estás tú', 'you are there', 'estar', 'present · tú (you)'], ['si desciendo', 'if I go down', 'descender', 'present · yo (I)'], ['a la tumba', 'to the grave']],
+              explain: { es: 'Arriba o abajo, Dios está allí.', en: 'Up or down, God is there.',
+                words: [['Arriba o abajo', 'up or down'], ['Dios está allí', 'God is there']] } }
+          ],
+          words: [
+            ['delante', 'in front, ahead'],
+            ['detrás de', 'behind'],
+            ['la cabeza', 'head'],
+            ['maravilloso', 'wonderful'],
+            ['la presencia', 'presence'],
+            ['el cielo', 'heaven, sky']
+          ],
+          grammar: [
+            {
+              title: 'Place words: delante, detrás de, sobre',
+              point: 'delante (in front) and detrás de (behind) tell where something is: vas delante y detrás de mí (you go before me and behind me). sobre = on, over.',
+              rows: [
+                ['delante de mí', 'in front of me'],
+                ['detrás de mí', 'behind me'],
+                ['sobre mi cabeza', 'on my head'],
+                ['al lado de', 'next to']
+              ],
+              examples: [
+                ['El niño está detrás de la puerta.', 'The boy is behind the door.'],
+                ['Pon el libro sobre la mesa.', 'Put the book on the table.']
+              ],
+              quiz: { q: '“behind me” = ___ de mí', choices: ['delante', 'detrás', 'sobre'], answer: 1 }
+            },
+            {
+              title: 'demasiado and tan … que',
+              point: 'demasiado + adjective = too …: demasiado maravilloso (too wonderful). tan + adjective + que = so … that: tan elevado que no puedo entenderlo (so high that I can’t understand it).',
+              rows: [
+                ['demasiado maravilloso', 'too wonderful'],
+                ['tan elevado que…', 'so high that…'],
+                ['tan cansado que…', 'so tired that…'],
+                ['semejante', 'such']
+              ],
+              examples: [
+                ['Estaba tan cansado que me dormí.', 'I was so tired that I fell asleep.'],
+                ['Este café está demasiado caliente.', 'This coffee is too hot.']
+              ],
+              quiz: { q: '“so high that…” = ___ elevado que…', choices: ['tan', 'tanto', 'muy'], answer: 0 }
+            },
+            {
+              title: 'podría: could (conditional of poder)',
+              point: 'podría = I could / would be able to. With jamás (never) it says something is impossible: jamás podría escaparme (I could never escape). poder → podr- + -ía.',
+              rows: [
+                ['podría', 'I could'],
+                ['jamás podría', 'I could never'],
+                ['podrías', 'you could'],
+                ['¿Podría ayudarme?', 'Could you help me? (formal)']
+              ],
+              examples: [
+                ['¿Podrías cerrar la ventana?', 'Could you close the window?'],
+                ['Jamás podría olvidarte.', 'I could never forget you.']
+              ],
+              quiz: { q: '“I could never escape.” Jamás ___ escaparme.', choices: ['puedo', 'podría', 'pude'], answer: 1 }
+            },
+            {
+              title: 'si + present: real conditions',
+              point: 'For a real possibility, use si + present, then the present or future: si subo al cielo, allí estás tú (if I go up to heaven, you are there).',
+              rows: [
+                ['si subo', 'if I go up'],
+                ['si desciendo', 'if I go down'],
+                ['allí estás tú', 'you are there'],
+                ['si llueve, no salgo', 'if it rains, I don’t go out']
+              ],
+              examples: [
+                ['Si tienes tiempo, llámame.', 'If you have time, call me.'],
+                ['Si estudias, aprenderás.', 'If you study, you will learn.']
+              ],
+              quiz: { q: '“If I go up…” Si ___ …', choices: ['subo', 'subiera', 'subiré'], answer: 0 }
+            },
+            {
+              title: 'Pronouns on infinitives: entenderlo, escaparme',
+              point: 'After poder + infinitive, the pronoun can go on the end of the infinitive: no puedo entenderlo, or before poder: no lo puedo entender. Both mean I can’t understand it.',
+              rows: [
+                ['no puedo entenderlo', 'I can’t understand it'],
+                ['no lo puedo entender', 'I can’t understand it'],
+                ['escaparme', 'to escape (myself)'],
+                ['huir de', 'to run away from']
+              ],
+              examples: [
+                ['Quiero verte.', 'I want to see you.'],
+                ['Te quiero ver.', 'I want to see you.']
+              ],
+              note: 'Spanish uses the article with el cielo and la tumba, where English says “heaven” or “the grave”.',
+              quiz: { q: 'Which also means “no puedo entenderlo”?', choices: ['no puedo lo entender', 'no lo puedo entender', 'no entender lo puedo'], answer: 1 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Asking for a favor politely.', es: '¿Podrías ayudarme con esto, por favor?', en: 'Could you help me with this, please?', parts: [['¿Podrías ayudarme', 'could you help me'], ['con esto', 'with this'], ['por favor?', 'please?']], explain: 'podrías (conditional) makes a request softer. me is attached to ayudar.', more: [['Es un poco pesado.', 'It’s a little heavy.'], ['Muchas gracias.', 'Thank you very much.']], reply: ['¡Claro que sí!', 'Of course!'] },
+            { kind: 'Everyday', situation: 'Giving directions.', es: 'La farmacia está detrás del banco.', en: 'The pharmacy is behind the bank.', parts: [['La farmacia', 'the pharmacy'], ['está detrás del banco', 'is behind the bank']], explain: 'detrás de + el → detrás del. estar for location.', more: [['Está delante del parque.', 'It’s in front of the park.'], ['Está muy cerca.', 'It’s very close.']], reply: ['Gracias, la buscaré.', 'Thanks, I’ll look for it.'] },
+            { kind: 'Faith', situation: 'Talking about God’s presence.', es: 'No importa adónde vaya, Dios está conmigo.', en: 'No matter where I go, God is with me.', parts: [['No importa adónde vaya', 'no matter where I go'], ['Dios está conmigo', 'God is with me']], explain: 'No importa adónde + subjunctive (vaya) = no matter where.', more: [['Va delante de mí.', 'He goes before me.'], ['Nunca estoy solo.', 'I am never alone.']], reply: ['Es una gran promesa.', 'It’s a great promise.'] },
+            { kind: 'Faith', situation: 'Praising God for his greatness.', es: 'Señor, eres tan grande que no puedo entenderte.', en: 'Lord, you are so great that I cannot understand you.', parts: [['Señor, eres tan grande', 'Lord, you are so great'], ['que no puedo entenderte', 'that I cannot understand you']], explain: 'tan + adjective + que = so … that. te is attached to entender.', more: [['Tu amor es maravilloso.', 'Your love is wonderful.'], ['Te alabo.', 'I praise you.']], reply: ['Amén.', 'Amen.'] }
+          ],
+          write: {
+            prompt: 'Write a sentence with si + present about where God is, and one with jamás podría.',
+            frame: 'Si ___, allí estás tú. Jamás podría ___.',
+            sample: 'Si viajo lejos, allí estás tú. Jamás podría esconderme de ti.',
+            sampleEn: 'If I travel far away, you are there. I could never hide from you.'
+          }
+        },
+        {
+          id: 'b8_8', num: '8-8', title: 'Even the darkness is not dark to you', refs: 'Psalm 139:9-12', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Salmos+139&version=NTV',
+          goal: 'I can link si + present to the future (si cabalgo…, me guiará), compare with tan … como, and ask someone to do something with pedirle … que + subjunctive.',
+          verses: [
+            { ref: 'Salmos 139:9', es: "Si cabalgo sobre las alas de la mañana, si habito junto a los océanos más lejanos,", en: 'If I ride on the wings of the morning, if I live beside the farthest oceans,',
+              gloss: [['Si cabalgo', 'if I ride', 'cabalgar', 'present · yo (I)'], ['sobre las alas', 'on the wings'], ['de la mañana', 'of the morning'], ['si habito', 'if I live', 'habitar', 'present · yo (I)'], ['junto a', 'beside'], ['los océanos más lejanos', 'the farthest oceans']],
+              explain: { es: 'Aunque yo vaya muy, muy lejos…', en: 'Even if I go very, very far away…',
+                words: [['Aunque yo vaya', 'even if I go'], ['muy, muy lejos', 'very, very far away']] } },
+            { ref: 'Salmos 139:10', es: "aun allí me guiará tu mano y me sostendrá tu fuerza.", en: 'even there your hand will guide me, and your strength will hold me up.',
+              gloss: [['aun allí', 'even there'], ['me guiará', 'will guide me', 'guiar', 'future · ella (it)'], ['tu mano', 'your hand'], ['y', 'and'], ['me sostendrá', 'will hold me up', 'sostener', 'future · ella (it)'], ['tu fuerza', 'your strength']],
+              explain: { es: '…Dios va a estar allí para guiarme y ayudarme.', en: '…God is going to be there to guide me and help me.',
+                words: [['va a estar allí', 'is going to be there'], ['para guiarme', 'to guide me'], ['y ayudarme', 'and help me']] } },
+            { ref: 'Salmos 139:11', es: "Podría pedirle a la oscuridad que me ocultara, y a la luz que me rodea, que se convierta en noche;", en: 'I could ask the darkness to hide me, and the light around me to become night,',
+              gloss: [['Podría pedirle', 'I could ask', 'poder', 'conditional · yo (I)'], ['a la oscuridad', 'the darkness'], ['que me ocultara', 'to hide me', 'ocultar', 'past subjunctive · ella (it)'], ['y a la luz', 'and the light'], ['que me rodea', 'that surrounds me', 'rodear', 'present · ella (it)'], ['que se convierta', 'to turn', 'convertirse', 'present subjunctive · ella (it)'], ['en noche', 'into night']],
+              explain: { es: 'Tal vez quiero esconderme en la noche…', en: 'Maybe I want to hide in the night…',
+                words: [['Tal vez', 'maybe'], ['quiero esconderme', 'I want to hide'], ['en la noche', 'in the night']] } },
+            { ref: 'Salmos 139:12', es: "pero ni siquiera en la oscuridad puedo esconderme de ti. Para ti, la noche es tan brillante como el día. La oscuridad y la luz son lo mismo para ti.", en: 'but even in the darkness I cannot hide from you. To you the night is as bright as the day. Darkness and light are the same to you.',
+              gloss: [['pero', 'but'], ['ni siquiera', 'not even'], ['en la oscuridad', 'in the darkness'], ['puedo esconderme', 'I can hide', 'poder', 'present · yo (I)'], ['de ti', 'from you'], ['Para ti', 'to you, for you'], ['la noche', 'the night'], ['es tan brillante como', 'is as bright as', 'ser', 'present · ella (it)'], ['el día', 'the day'], ['La oscuridad', 'the darkness'], ['y la luz', 'and the light'], ['son lo mismo', 'are the same', 'ser', 'present · ellas (they)']],
+              explain: { es: '…pero para Dios no hay oscuridad. Él me ve siempre.', en: '…but for God there is no darkness. He always sees me.',
+                words: [['para Dios', 'for God'], ['no hay oscuridad', 'there is no darkness'], ['Él me ve siempre', 'he always sees me']] } }
+          ],
+          words: [
+            ['el ala (las alas)', 'wing'],
+            ['el océano', 'ocean'],
+            ['la mano', 'hand'],
+            ['la fuerza', 'strength'],
+            ['la oscuridad', 'darkness'],
+            ['la luz', 'light']
+          ],
+          grammar: [
+            {
+              title: 'si + present → future',
+              point: 'A real condition can lead to a future result: si cabalgo… si habito…, aun allí me guiará tu mano (if I ride… if I live…, even there your hand will guide me).',
+              rows: [
+                ['si cabalgo…', 'if I ride…'],
+                ['si habito…', 'if I live…'],
+                ['me guiará', 'will guide me'],
+                ['si vienes, te ayudaré', 'if you come, I will help you']
+              ],
+              examples: [
+                ['Si me llamas, iré.', 'If you call me, I will go.'],
+                ['Si oramos, Dios nos escuchará.', 'If we pray, God will hear us.']
+              ],
+              quiz: { q: '“If you come, I will help you.” Si vienes, te ___', choices: ['ayudé', 'ayudaré', 'ayudara'], answer: 1 }
+            },
+            {
+              title: 'Irregular future: sostendrá',
+              point: 'sostener is built on tener, so its future is irregular like tener: tendrá → sostendrá (will hold up). guiar is regular: guiará.',
+              rows: [
+                ['me sostendrá', 'will hold me up'],
+                ['tendrá', 'will have'],
+                ['me guiará', 'will guide me'],
+                ['vendrá', 'will come']
+              ],
+              examples: [
+                ['Dios te sostendrá.', 'God will hold you up.'],
+                ['Mañana tendré tiempo.', 'Tomorrow I will have time.']
+              ],
+              quiz: { q: '“Your strength will hold me up.” Tu fuerza me ___', choices: ['sostenerá', 'sostendrá', 'sostiene'], answer: 1 }
+            },
+            {
+              title: 'pedirle a … que + subjunctive',
+              point: 'pedirle a alguien que + subjunctive = to ask someone to do something: pedirle a la oscuridad que me ocultara (ask the darkness to hide me). After podría, the past subjunctive (ocultara) is common.',
+              rows: [
+                ['pedirle que me ocultara', 'to ask it to hide me'],
+                ['que se convierta en noche', 'to turn into night'],
+                ['le pido que venga', 'I ask him to come'],
+                ['convertirse en', 'to turn into']
+              ],
+              examples: [
+                ['Le pedí que me esperara.', 'I asked him to wait for me.'],
+                ['Pídele a Dios que te guíe.', 'Ask God to guide you.']
+              ],
+              quiz: { q: '“Ask God to guide you.” Pídele a Dios que te ___', choices: ['guía', 'guíe', 'guiará'], answer: 1 }
+            },
+            {
+              title: 'tan … como: as … as',
+              point: 'tan + adjective + como compares two equal things: la noche es tan brillante como el día (the night is as bright as the day). lo mismo = the same.',
+              rows: [
+                ['tan brillante como', 'as bright as'],
+                ['tan grande como', 'as big as'],
+                ['son lo mismo', 'they are the same'],
+                ['más lejanos', 'farthest']
+              ],
+              examples: [
+                ['Mi hija es tan alta como yo.', 'My daughter is as tall as I am.'],
+                ['Para mí es lo mismo.', 'It’s the same to me.']
+              ],
+              quiz: { q: '“as bright as the day” = tan brillante ___ el día', choices: ['que', 'como', 'de'], answer: 1 }
+            },
+            {
+              title: 'ni siquiera: not even',
+              point: 'ni siquiera = not even: ni siquiera en la oscuridad puedo esconderme (not even in the darkness can I hide). The superlative uses el / los + más: los océanos más lejanos (the farthest oceans).',
+              rows: [
+                ['ni siquiera', 'not even'],
+                ['los océanos más lejanos', 'the farthest oceans'],
+                ['aun allí', 'even there'],
+                ['esconderme de ti', 'to hide from you']
+              ],
+              examples: [
+                ['Ni siquiera tuve tiempo de comer.', 'I didn’t even have time to eat.'],
+                ['Es el día más feliz de mi vida.', 'It’s the happiest day of my life.']
+              ],
+              note: 'el ala: feminine words that start with a stressed a- take el in the singular (el ala, el agua) but las in the plural (las alas).',
+              quiz: { q: '“I didn’t even call.” ___ siquiera llamé.', choices: ['Ni', 'No', 'Nunca'], answer: 0 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Making a plan that depends on the weather.', es: 'Si hace buen tiempo mañana, iremos a la playa.', en: 'If the weather is nice tomorrow, we will go to the beach.', parts: [['Si hace buen tiempo', 'if the weather is nice'], ['mañana', 'tomorrow'], ['iremos a la playa', 'we will go to the beach']], explain: 'si + present (hace), then the future (iremos).', more: [['Llevaré comida.', 'I will bring food.'], ['Si llueve, nos quedamos en casa.', 'If it rains, we stay home.']], reply: ['¡Perfecto! Yo llevo las sillas.', 'Perfect! I’ll bring the chairs.'] },
+            { kind: 'Everyday', situation: 'Comparing two things.', es: 'Este restaurante es tan bueno como el otro, pero más barato.', en: 'This restaurant is as good as the other one, but cheaper.', parts: [['Este restaurante', 'this restaurant'], ['es tan bueno como el otro', 'is as good as the other one'], ['pero más barato', 'but cheaper']], explain: 'tan … como for equal things; más … for more.', more: [['La comida es muy rica.', 'The food is very tasty.'], ['Volveremos pronto.', 'We will come back soon.']], reply: ['Entonces vamos a este.', 'Then let’s go to this one.'] },
+            { kind: 'Faith', situation: 'Encouraging a friend in a dark time.', es: 'Aun en la oscuridad, Dios te sostendrá.', en: 'Even in the darkness, God will hold you up.', parts: [['Aun en la oscuridad', 'even in the darkness'], ['Dios te sostendrá', 'God will hold you up']], explain: 'aun = even. sostendrá is the irregular future of sostener (like tener → tendrá).', more: [['Para él, la noche es como el día.', 'To him, the night is like the day.'], ['No estás solo.', 'You are not alone.']], reply: ['Gracias, lo necesitaba oír.', 'Thanks, I needed to hear that.'] },
+            { kind: 'Faith', situation: 'Asking God for guidance.', es: 'Señor, guíame con tu mano, aunque no vea el camino.', en: 'Lord, guide me with your hand, even if I don’t see the way.', parts: [['Señor, guíame', 'Lord, guide me'], ['con tu mano', 'with your hand'], ['aunque no vea el camino', 'even if I don’t see the way']], explain: 'guíame is a tú command + me. aunque + subjunctive (vea).', more: [['Confío en ti.', 'I trust you.'], ['Tu luz me basta.', 'Your light is enough for me.']], reply: ['Amén.', 'Amen.'] }
+          ],
+          write: {
+            prompt: 'Write one sentence with si + present → future, and one with tan … como.',
+            frame: 'Si ___, Dios ___. Para Dios, ___ es tan ___ como ___.',
+            sample: 'Si tengo miedo, Dios me guiará. Para Dios, la noche es tan clara como el día.',
+            sampleEn: 'If I am afraid, God will guide me. For God, the night is as clear as the day.'
+          }
+        },
+        {
+          id: 'b8_9', num: '8-9', title: 'Wings like eagles', refs: 'Isaiah 40:28-31', ready: true,
+          link: 'https://www.biblegateway.com/passage/?search=Isa%C3%ADas+40&version=NTV',
+          goal: 'I can talk about what people will do with the future (encontrarán, volarán, correrán), use negatives like nunca, nadie and ni, and say “those who” with los que.',
+          verses: [
+            { ref: 'Isaías 40:28', es: "¿Acaso nunca han oído? ¿Nunca han entendido? El Señor es el Dios eterno, el Creador de toda la tierra. Él nunca se debilita ni se cansa; nadie puede medir la profundidad de su entendimiento.", en: 'Have you never heard? Have you never understood? The Lord is the everlasting God, the Creator of all the earth. He never grows weak or tired; no one can measure the depth of his understanding.',
+              gloss: [['Acaso', 'really'], ['nunca han oído', 'have you never heard', 'oír', 'present perfect · ustedes (you all)'], ['Nunca han entendido', 'have you never understood', 'entender', 'present perfect · ustedes (you all)'], ['El Señor', 'the Lord'], ['es el Dios eterno', 'is the eternal God', 'ser', 'present · él (he)'], ['el Creador', 'the Creator'], ['de toda la tierra', 'of all the earth'], ['Él', 'he'], ['nunca se debilita', 'never grows weak', 'debilitarse', 'present · él (he)'], ['ni se cansa', 'or gets tired', 'cansarse', 'present · él (he)'], ['nadie puede medir', 'no one can measure', 'poder', 'present · él (he)'], ['la profundidad', 'the depth'], ['de su entendimiento', 'of his understanding']],
+              explain: { es: 'Dios creó todo, nunca se cansa y lo sabe todo.', en: 'God created everything, never gets tired, and knows everything.',
+                words: [['Dios creó todo', 'God created everything'], ['nunca se cansa', 'never gets tired'], ['lo sabe todo', 'knows everything']] } },
+            { ref: 'Isaías 40:29', es: "Él da poder a los indefensos y fortaleza a los débiles.", en: 'He gives power to the helpless and strength to the weak.',
+              gloss: [['Él da', 'he gives', 'dar', 'present · él (he)'], ['poder', 'power'], ['a los indefensos', 'to the helpless'], ['y fortaleza', 'and strength'], ['a los débiles', 'to the weak']],
+              explain: { es: 'Dios ayuda a las personas que no tienen fuerzas.', en: 'God helps people who have no strength.',
+                words: [['Dios ayuda', 'God helps'], ['a las personas', 'people'], ['que no tienen fuerzas', 'who have no strength']] } },
+            { ref: 'Isaías 40:30', es: "Hasta los jóvenes se debilitan y se cansan, y los hombres jóvenes caen exhaustos.", en: 'Even young people grow weak and tired, and young men fall down exhausted.',
+              gloss: [['Hasta los jóvenes', 'even young people'], ['se debilitan', 'grow weak', 'debilitarse', 'present · ellos (they)'], ['y se cansan', 'and get tired', 'cansarse', 'present · ellos (they)'], ['y los hombres jóvenes', 'and young men'], ['caen exhaustos', 'fall exhausted', 'caer', 'present · ellos (they)']],
+              explain: { es: 'Todas las personas se cansan, también los jóvenes.', en: 'Everyone gets tired, young people too.',
+                words: [['Todas las personas se cansan', 'everyone gets tired'], ['también los jóvenes', 'young people too']] } },
+            { ref: 'Isaías 40:31', es: "En cambio, los que confían en el Señor encontrarán nuevas fuerzas; volarán alto, como con alas de águila. Correrán y no se cansarán; caminarán y no desmayarán.", en: 'But those who trust in the Lord will find new strength; they will fly high, as on eagles’ wings. They will run and not grow tired; they will walk and not faint.',
+              gloss: [['En cambio', 'but, on the other hand'], ['los que', 'those who'], ['confían en el Señor', 'trust in the Lord', 'confiar', 'present · ellos (they)'], ['encontrarán', 'will find', 'encontrar', 'future · ellos (they)'], ['nuevas fuerzas', 'new strength'], ['volarán alto', 'will fly high', 'volar', 'future · ellos (they)'], ['como con alas de águila', 'as on eagles’ wings'], ['Correrán', 'they will run', 'correr', 'future · ellos (they)'], ['y no se cansarán', 'and not get tired', 'cansarse', 'future · ellos (they)'], ['caminarán', 'they will walk', 'caminar', 'future · ellos (they)'], ['y no desmayarán', 'and not faint', 'desmayar', 'future · ellos (they)']],
+              explain: { es: 'Si confiamos en Dios, él nos da fuerzas nuevas.', en: 'If we trust in God, he gives us new strength.',
+                words: [['Si confiamos en Dios', 'if we trust in God'], ['él nos da', 'he gives us'], ['fuerzas nuevas', 'new strength']] } }
+          ],
+          words: [
+            ['eterno', 'eternal, everlasting'],
+            ['cansarse', 'to get tired'],
+            ['débil', 'weak'],
+            ['joven', 'young'],
+            ['confiar en', 'to trust in'],
+            ['el águila', 'eagle']
+          ],
+          grammar: [
+            {
+              title: 'The future with ellos: encontrarán, volarán',
+              point: 'For they, the future ends in -án: encontrarán (they will find), volarán (they will fly), correrán (they will run), caminarán (they will walk). The ending is the same for -ar, -er and -ir verbs.',
+              rows: [
+                ['encontrarán', 'they will find'],
+                ['volarán', 'they will fly'],
+                ['correrán', 'they will run'],
+                ['caminarán', 'they will walk']
+              ],
+              examples: [
+                ['Mis padres llegarán mañana.', 'My parents will arrive tomorrow.'],
+                ['Los niños comerán a las seis.', 'The children will eat at six.']
+              ],
+              quiz: { q: '“They will run.” ___', choices: ['Corren', 'Correrán', 'Corrieron'], answer: 1 }
+            },
+            {
+              title: 'Reflexive verbs in the future: no se cansarán',
+              point: 'The reflexive pronoun stays before the future verb: se cansan (they get tired) → no se cansarán (they will not get tired). no goes before the pronoun.',
+              rows: [
+                ['se cansan', 'they get tired'],
+                ['no se cansarán', 'they will not get tired'],
+                ['se debilitan', 'they grow weak'],
+                ['me cansaré', 'I will get tired']
+              ],
+              examples: [
+                ['No te cansarás.', 'You will not get tired.'],
+                ['Nos levantaremos temprano.', 'We will get up early.']
+              ],
+              quiz: { q: '“They will not get tired.” No ___ cansarán.', choices: ['se', 'les', 'los'], answer: 0 }
+            },
+            {
+              title: 'Negatives: nunca, nadie, ni',
+              point: 'Spanish often uses two negatives together. nunca = never, nadie = no one, ni = nor / or: él nunca se debilita ni se cansa (he never grows weak or tired); nadie puede medir (no one can measure).',
+              rows: [
+                ['nunca se debilita', 'never grows weak'],
+                ['ni se cansa', 'or gets tired'],
+                ['nadie puede', 'no one can'],
+                ['no veo a nadie', 'I don’t see anyone']
+              ],
+              examples: [
+                ['Nunca como carne ni pescado.', 'I never eat meat or fish.'],
+                ['No hay nadie en casa.', 'There is no one at home.']
+              ],
+              quiz: { q: '“There is no one here.” No hay ___ aquí.', choices: ['nada', 'nadie', 'nunca'], answer: 1 }
+            },
+            {
+              title: 'los que: those who',
+              point: 'los que = those who: los que confían en el Señor (those who trust in the Lord). Adjectives can also act as nouns: los débiles (the weak), los jóvenes (young people).',
+              rows: [
+                ['los que confían', 'those who trust'],
+                ['los débiles', 'the weak'],
+                ['los jóvenes', 'young people'],
+                ['los indefensos', 'the helpless']
+              ],
+              examples: [
+                ['Los que quieran venir, levanten la mano.', 'Those who want to come, raise your hand.'],
+                ['Dios ayuda a los pobres.', 'God helps the poor.']
+              ],
+              quiz: { q: '“those who trust” = ___ confían', choices: ['los que', 'que los', 'quienes los'], answer: 0 }
+            },
+            {
+              title: 'The present perfect question: ¿nunca han oído?',
+              point: 'han + participle = have (you all) …: ¿Nunca han oído? (Have you never heard?). oír → oído keeps an accent. Hasta here means even: hasta los jóvenes (even young people).',
+              rows: [
+                ['han oído', 'you (all) have heard'],
+                ['han entendido', 'you (all) have understood'],
+                ['hasta los jóvenes', 'even young people'],
+                ['en cambio', 'on the other hand']
+              ],
+              examples: [
+                ['¿Han oído la noticia?', 'Have you heard the news?'],
+                ['Hasta mi abuela usa el celular.', 'Even my grandma uses a cell phone.']
+              ],
+              note: 'el águila: like el ala, a feminine word with a stressed a- takes el in the singular.',
+              quiz: { q: '“Have you (all) heard?” ¿___ oído?', choices: ['Han', 'Has', 'Hay'], answer: 0 }
+            }
+          ],
+          talk: [
+            { kind: 'Everyday', situation: 'Talking about feeling tired.', es: 'Estoy muy cansado; trabajé todo el día.', en: 'I’m really tired; I worked all day.', parts: [['Estoy muy cansado', 'I’m really tired'], ['trabajé todo el día', 'I worked all day']], explain: 'estar cansado = to be tired (a state). cansarse = to get tired.', more: [['Necesito descansar.', 'I need to rest.'], ['Me acostaré temprano.', 'I will go to bed early.']], reply: ['Descansa bien esta noche.', 'Rest well tonight.'] },
+            { kind: 'Everyday', situation: 'Talking about future plans with friends.', es: 'El sábado mis amigos y yo correremos una carrera.', en: 'On Saturday my friends and I will run a race.', parts: [['El sábado', 'on Saturday'], ['mis amigos y yo', 'my friends and I'], ['correremos una carrera', 'we will run a race']], explain: 'correremos is the simple future for nosotros: correr + -emos.', more: [['Son cinco kilómetros.', 'It’s five kilometers.'], ['¿Vendrás a vernos?', 'Will you come to see us?']], reply: ['¡Claro! Los animaré.', 'Of course! I will cheer you on.'] },
+            { kind: 'Faith', situation: 'Encouraging someone who is worn out.', es: 'Los que confían en el Señor encontrarán nuevas fuerzas.', en: 'Those who trust in the Lord will find new strength.', parts: [['Los que confían en el Señor', 'those who trust in the Lord'], ['encontrarán nuevas fuerzas', 'will find new strength']], explain: 'los que = those who. encontrarán is the future for ellos.', more: [['Él nunca se cansa.', 'He never gets tired.'], ['Él te dará fuerzas.', 'He will give you strength.']], reply: ['Necesitaba esa promesa.', 'I needed that promise.'] },
+            { kind: 'Faith', situation: 'Praying for strength.', es: 'Señor, estoy débil; dame tu fuerza para seguir.', en: 'Lord, I am weak; give me your strength to keep going.', parts: [['Señor, estoy débil', 'Lord, I am weak'], ['dame tu fuerza', 'give me your strength'], ['para seguir', 'to keep going']], explain: 'dame = da + me, a tú command with a pronoun. para + infinitive = in order to.', more: [['Confío en ti.', 'I trust you.'], ['Volaré como el águila.', 'I will fly like the eagle.']], reply: ['Amén.', 'Amen.'] }
+          ],
+          write: {
+            prompt: 'Write what those who trust God will do, using three future verbs.',
+            frame: 'Los que confían en Dios ___, ___ y ___.',
+            sample: 'Los que confían en Dios encontrarán paz, caminarán sin miedo y no se cansarán.',
+            sampleEn: 'Those who trust in God will find peace, will walk without fear and will not get tired.'
+          }
+        }
       ]
     }
   ]
