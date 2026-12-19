@@ -3,7 +3,7 @@
 
 .hero p,.course-card h3,.course-card p{word-break:keep-all}.spanish{overflow-wrap:anywhere}.tabs{scroll-margin-top:18px}
 .line-notes{margin-top:12px;padding:0;border:1px solid var(--line);border-radius:10px;background:var(--light)}.line-notes summary{padding:9px 13px;font-size:11px;color:var(--muted);font-weight:600}.line-notes[open] summary{border-bottom:1px solid var(--line)}.line-notes>*:not(summary){margin-left:14px;margin-right:14px}.note-point{font-size:12.5px!important;color:var(--ink)!important;line-height:1.75;margin-top:12px!important}.note-block{margin:14px 14px 0}.note-block h4{font-size:10px;letter-spacing:1px;color:var(--orange);margin:0 0 6px;font-weight:700}.note-block>p{font-size:12px;color:var(--ink);margin:0;line-height:1.75}.note-pairs{list-style:none;margin:0;padding:0;display:grid;gap:4px}.note-pairs li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:12px;padding:6px 9px;border-radius:7px;background:var(--white);font-size:12px}.note-pairs li span{font-weight:600;color:var(--ink)}.note-pairs li em{font-style:normal;color:var(--muted)}.note-pairs.forms li{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.note-foot{font-size:10px!important;color:var(--muted);margin:14px 14px 12px!important}@media(max-width:640px){.note-pairs li{grid-template-columns:1fr;gap:1px}}
-/* 성경 읽기 */
+/* bible reading */
 .bible-unit{margin-bottom:26px}
 .bible-card{min-height:170px}
 .bible-card.pending{opacity:.55;cursor:default}
@@ -50,3 +50,4 @@
 .gloss-word.static{cursor:default}
 .grammar-toc{margin:0 0 6px;padding:12px 14px 12px 32px;border:1px solid var(--line);border-radius:10px;background:var(--light);font-size:12px;display:grid;gap:3px}.grammar-toc a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
 .grammar-point{padding-bottom:18px;border-bottom:1px solid var(--line);scroll-margin-top:16px}.grammar-point:last-of-type{border-bottom:0}.grammar-point .prompt-card h3{margin:2px 0 6px}.grammar-point .choices{margin:10px 0 0}.grammar-point>.helper{margin-top:16px;font-size:12px;color:var(--ink)}
+.verse-explain{margin-top:12px;padding:11px 13px;background:#1d241f}.verse-explain summary{font-size:11px;color:#a8b8a0}.explain-line{display:flex;gap:10px;align-items:flex-start;margin-top:10px}.explain-es{font-size:15px;color:var(--ink);margin:0;line-height:1.6}.verse-explain .explain-line .translation{margin-top:4px}

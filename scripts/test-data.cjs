@@ -16,6 +16,8 @@ function check(name, fn) {
   catch (e) { results.push(['FAIL', name, e.message]); }
 }
 
+// English text: has Latin letters and no Hangul (the UI and study text are in English).
+const isEn = s => typeof s === 'string' && /[A-Za-z]/.test(s) && !/[가-힣]/.test(s);
 const pairList = (v, where) => {
   assert(Array.isArray(v), `${where} must be an array`);
   for (const r of v) assert(Array.isArray(r) && r.length === 2 && r.every(x => typeof x === 'string' && x.trim()), `${where} has a malformed pair: ${JSON.stringify(r)}`);
@@ -29,12 +31,13 @@ check('lessons: unique ids and required fields', () => {
   for (const l of lessons) for (const k of req) assert(l[k] !== undefined && l[k] !== '', `${l.id} missing ${k}`);
 });
 
-check('lessons: lines are [speaker, spanish, korean]', () => {
+check('lessons: lines are [speaker, spanish, english]', () => {
   for (const l of lessons) {
     assert(l.lines.length >= 2, `${l.id} has too few lines`);
     for (const [i, line] of l.lines.entries()) {
       assert(line.length === 3 && line.every(x => typeof x === 'string' && x.trim()), `${l.id}:${i} malformed`);
       assert(!/[가-힣]/.test(line[1]), `${l.id}:${i} Spanish text contains Korean`);
+      assert(isEn(line[0]) && isEn(line[2]), `${l.id}:${i} speaker and translation must be English`);
     }
   }
 });
@@ -80,14 +83,14 @@ check('notes: schema (point, forms, similar, opposite, nuance, examples)', () =>
   }
 });
 
-check('notes: Spanish side of pairs is Spanish, Korean side is Korean', () => {
+check('notes: Spanish side of pairs has no Hangul, English side is English', () => {
   for (const [k, n] of Object.entries(notes)) {
     const rows = [...(n.forms?.rows || []), ...(n.similar || []), ...(n.opposite || []), ...(n.examples || [])];
-    for (const [es, ko] of rows) {
-      // Spanish column may quote a Korean gloss in quotes (e.g. “우산”), so only flag Korean outside quotes.
-      assert(!/[가-힣]/.test(es.replace(/“[^”]*”/g, '')), `${k}: Korean in Spanish column "${es}"`);
-      assert(/[가-힣]|^[\d\s/]+(\([^)]*\))?$/.test(ko), `${k}: Korean column has no Korean "${ko}"`);
+    for (const [es, en] of rows) {
+      assert(!/[가-힣]/.test(es), `${k}: Korean in Spanish column "${es}"`);
+      assert(isEn(en) || /^[\d\s/]+(\([^)]*\))?$/.test(en), `${k}: English column is not English "${en}"`);
     }
+    for (const t of [n.point, n.nuance, n.forms?.title].filter(Boolean)) assert(isEn(t), `${k}: note text is not English "${t}"`);
   }
 });
 
@@ -144,15 +147,16 @@ check('bible: unique \\w ids and required fields on ready lessons', () => {
     });
     assert.equal(new Set(l.grammar.map(g => g.title)).size, l.grammar.length, `${l.id}: duplicate grammar title`);
     pairList(l.words, `${l.id}.words`);
-    assert.deepEqual(l.talk.map(t => t.kind), ['일상', '일상', '신앙', '신앙'], `${l.id}: talk needs 2 일상 + 2 신앙`);
+    assert.deepEqual(l.talk.map(t => t.kind), ['Everyday', 'Everyday', 'Faith', 'Faith'], `${l.id}: talk needs 2 Everyday + 2 Faith`);
     for (const t of l.talk) {
-      assert(t.situation && t.es && /[가-힣]/.test(t.ko) && t.explain?.length > 30, `${l.id}: talk "${t.es}" needs situation, Korean meaning and an explanation`);
+      assert(isEn(t.situation) && t.es && isEn(t.en) && isEn(t.explain) && t.explain.length > 30, `${l.id}: talk "${t.es}" needs an English situation, meaning and explanation`);
       pairList(t.parts, `${l.id} parts`); pairList(t.more, `${l.id} more`); pairList([t.reply], `${l.id} reply`);
       assert(t.more.length >= 2, `${l.id}: "${t.es}" needs at least 2 alternative expressions`);
       for (const x of [t.es, ...t.more.map(m => m[0]), t.reply[0]]) for (const [a, b] of [['¿', '?'], ['¡', '!']]) assert.equal(x.split(a).length, x.split(b).length, `${l.id}: ${a}${b} mismatch in "${x}"`);
       for (const [es] of t.parts) assert(t.es.includes(es), `${l.id}: part "${es}" not in "${t.es}"`);
     }
-    assert(l.write.prompt && l.write.frame && l.write.sample && l.write.sampleKo, `${l.id}: write`);
+    assert(l.write.prompt && l.write.frame && l.write.sample && isEn(l.write.sampleEn) && isEn(l.write.prompt), `${l.id}: write`);
+    for (const t of [l.title, l.goal, ...l.grammar.flatMap(g => [g.title, g.point, g.quiz?.q].filter(Boolean)), ...l.words.map(w => w[1])]) assert(isEn(t), `${l.id}: text is not English "${t}"`);
   }
 });
 
@@ -166,7 +170,7 @@ check(`bible: NTV verses are unique, well formed and ≤ ${NTV_LIMIT} in total`,
   for (const v of verses) {
     assert(/^[A-ZÁÉÍÓÚ0-9][\wÁÉÍÓÚáéíóúñ ]* \d+:\d+$/.test(v.ref), `bad ref "${v.ref}"`);
     assert(v.es.trim() === v.es && !/[\[\]#]|[가-힣]/.test(v.es), `${v.ref}: footnote marker or Korean in Spanish text`);
-    assert(/[가-힣]/.test(v.ko), `${v.ref}: Korean translation missing`);
+    assert(isEn(v.en), `${v.ref}: English translation missing`);
     for (const [a, b] of [['¿', '?'], ['¡', '!']]) assert.equal(v.es.split(a).length, v.es.split(b).length, `${v.ref}: ${a}${b} mismatch`);
   }
 });
@@ -174,21 +178,37 @@ check(`bible: NTV verses are unique, well formed and ≤ ${NTV_LIMIT} in total`,
 check('bible: every word of every verse has a gloss; verbs have lemma, form and 5 present forms', () => {
   const words = t => t.toLowerCase().match(/[a-záéíóúñü]+/g) || [];
   for (const [lemma, entry] of Object.entries(bible.verbs)) {
-    assert(Array.isArray(entry) && /[가-힣]/.test(entry[0]) && entry[1].length === 5 && entry[1].every(f => f.trim()), `verbs.${lemma} malformed`);
+    assert(Array.isArray(entry) && isEn(entry[0]) && entry[1].length === 5 && entry[1].every(f => f.trim()), `verbs.${lemma} malformed`);
   }
   for (const v of bibleReady.flatMap(l => l.verses)) {
     assert(Array.isArray(v.gloss) && v.gloss.length, `${v.ref}: gloss missing`);
     const covered = new Set();
     for (const g of v.gloss) {
       assert((g.length === 2 || g.length === 4) && g.every(x => typeof x === 'string' && x.trim()), `${v.ref}: malformed gloss ${JSON.stringify(g)}`);
-      const [es, ko, lemma, form] = g;
+      const [es, en, lemma, form] = g;
       assert(v.es.toLowerCase().includes(es.toLowerCase()), `${v.ref}: "${es}" not in verse`);
-      assert(/[가-힣]/.test(ko), `${v.ref}: "${es}" meaning has no Korean`);
-      if (lemma) assert(bible.verbs[lemma] && /[가-힣]/.test(form), `${v.ref}: verb "${es}" needs a known lemma and Korean form label`);
+      assert(isEn(en), `${v.ref}: "${es}" meaning is not English`);
+      if (lemma) assert(bible.verbs[lemma] && isEn(form), `${v.ref}: verb "${es}" needs a known lemma and an English form label`);
       words(es).forEach(w => covered.add(w));
     }
     const missing = words(v.es).filter(w => !covered.has(w));
     assert.deepEqual(missing, [], `${v.ref}: words without a gloss`);
+  }
+});
+
+check('bible: every verse has a simple-Spanish explanation with English and key words', () => {
+  for (const v of bibleReady.flatMap(l => l.verses)) {
+    const x = v.explain;
+    assert(x && typeof x.es === 'string' && x.es.trim() === x.es && x.es.length >= 20, `${v.ref}: explain.es missing`);
+    assert(!/[가-힣<>&]/.test(x.es) && x.es !== v.es, `${v.ref}: explain.es must be the app's own Spanish, not the verse`);
+    for (const [a, b] of [['¿', '?'], ['¡', '!']]) assert.equal(x.es.split(a).length, x.es.split(b).length, `${v.ref}: ${a}${b} mismatch in explanation`);
+    assert(isEn(x.en), `${v.ref}: explain.en must be English`);
+    pairList(x.words, `${v.ref} explain.words`);
+    assert(x.words.length >= 2, `${v.ref}: explain needs at least 2 key words`);
+    for (const [es, en] of x.words) {
+      assert(x.es.toLowerCase().includes(es.toLowerCase()), `${v.ref}: key word "${es}" not in explanation`);
+      assert(isEn(en), `${v.ref}: key word "${es}" meaning is not English`);
+    }
   }
 });
 
@@ -201,9 +221,9 @@ check('bible: no complete book is quoted', () => {
   }
 });
 
-check('bible: every verse, gloss word, word, talk line and sample has audio', () => {
+check('bible: every verse, explanation, gloss word, word, talk line and sample has audio', () => {
   const voices = Object.keys(catalog.voices), missing = [];
-  const texts = bibleReady.flatMap(l => [...l.verses.map(v => v.es), ...l.verses.flatMap(v => (v.gloss || []).map(g => g[0])), ...l.words.map(w => w[0]), ...l.talk.flatMap(t => [t.es, ...t.more.map(m => m[0]), t.reply[0]]), l.write.sample]);
+  const texts = bibleReady.flatMap(l => [...l.verses.map(v => v.es), ...l.verses.filter(v => v.explain).map(v => v.explain.es), ...l.verses.flatMap(v => (v.gloss || []).map(g => g[0])), ...l.words.map(w => w[0]), ...l.talk.flatMap(t => [t.es, ...t.more.map(m => m[0]), t.reply[0]]), l.write.sample]);
   for (const t of texts) for (const v of voices) if (!catalog.entries[t]?.files?.[v]) missing.push(`${v}: ${t}`);
   assert.deepEqual(missing, []);
 });

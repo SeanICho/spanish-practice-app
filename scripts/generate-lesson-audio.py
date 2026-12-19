@@ -11,8 +11,8 @@ from kokoro import KPipeline
 from misaki.espeak import EspeakG2P
 lessons=json.loads(subprocess.check_output(['node','-e',"global.window={};require('./lessons.js');process.stdout.write(JSON.stringify(window.LESSONS));"],cwd=ROOT))
 bible=json.loads(subprocess.check_output(['node','-e',"global.window={};require('./bible.js');process.stdout.write(JSON.stringify(window.BIBLE));"],cwd=ROOT))
-# 성경 소단원: 본문 절, 단어 풀이, 단어, 회화 표현, 작문 예시
-bible_texts=[t for u in bible['units'] for l in u.get('lessons',[]) if l['ready'] for t in [*[v['es'] for v in l['verses']],*[g[0] for v in l['verses'] for g in v.get('gloss',[])],*[w[0] for w in l['words']],*[x['es'] for x in l['talk']],*[m[0] for x in l['talk'] for m in x['more']],*[x['reply'][0] for x in l['talk']],l['write']['sample']]]
+# 성경 소단원: 본문 절, 쉬운 스페인어 해설, 단어 풀이, 단어, 회화 표현, 작문 예시
+bible_texts=[t for u in bible['units'] for l in u.get('lessons',[]) if l['ready'] for t in [*[v['es'] for v in l['verses']],*[v['explain']['es'] for v in l['verses'] if v.get('explain')],*[g[0] for v in l['verses'] for g in v.get('gloss',[])],*[w[0] for w in l['words']],*[x['es'] for x in l['talk']],*[m[0] for x in l['talk'] for m in x['more']],*[x['reply'][0] for x in l['talk']],l['write']['sample']]]
 texts=list(dict.fromkeys([t for l in lessons for t in [*[line[1] for line in l['lines']],l['sample']]]+['Poco a poco, se llega lejos.','Hola, ¿qué tal? Estoy aprendiendo español.']+bible_texts))
 voices={'ef_dora':'Dora','em_alex':'Alex','em_santa':'Santa'}
 out=ROOT/'audio/lessons';out.mkdir(parents=True,exist_ok=True)

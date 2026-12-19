@@ -73,7 +73,7 @@ app.js      → 위 세 전역을 읽고 앱 시작
   voice: '',                 // 작문용 기기 음성 voiceURI ('' = es-MX 자동)
   audioVoice: 'ef_dora',     // 수업 Kokoro 목소리
   slow: false,               // 천천히(재생 속도 0.8)
-  translation: true,         // 한국어 해석 표시
+  translation: true,         // 영어 해석 표시
   bible: {                   // 성경 읽기 진도
     lesson: 'b1_5',          // 마지막으로 연 소단원 id
     steps: { [id]: ['read'|'grammar'|'talk'|'write', ...] },
@@ -182,8 +182,8 @@ render()    → 사이드바 활성 표시·카운트 갱신 → #main.innerHTML
   emoji: '☕',
   desc: '…',                  // 카드·히어로 설명
   goal: '원하는 음료를 주문할 수 있어요.',
-  lines: [                    // [화자, 스페인어, 한국어]. 화자가 '나'면 YO로 표시
-    ['나', 'Hola, ¿me das un café con leche, por favor?', '안녕하세요, …'],
+  lines: [                    // [화자, 스페인어, 영어]. 화자가 'Me'면 YO로 표시
+    ['Me', 'Hola, ¿me das un café con leche, por favor?', 'Hi, could I get …'],
     ['직원', 'Claro. ¿Para aquí o para llevar?', '…'],
   ],
   tip: '…',                   // "이렇게 써보세요"
@@ -211,14 +211,14 @@ render()    → 사이드바 활성 표시·카운트 갱신 → #main.innerHTML
 'cafe:0': {
   point: '핵심 설명(필수, 10자 초과)',
   forms: { title: 'dar (주다) · 현재', rows: [['yo doy','나는 준다'], …] },  // 활용표
-  similar:  [['스페인어', '한국어 설명'], …],   // 비슷한 표현
-  opposite: [['스페인어', '한국어 설명'], …],   // 반대·대답 표현
+  similar:  [['스페인어', '영어 설명'], …],   // 비슷한 표현
+  opposite: [['스페인어', '영어 설명'], …],   // 반대·대답 표현
   nuance: '뉘앙스 설명',
-  examples: [['스페인어 예문', '한국어 뜻'], …] // 음성 없음(글로만 제공)
+  examples: [['스페인어 예문', '영어 뜻'], …] // 음성 없음(글로만 제공)
 }
 ```
 
-규칙(`test-data.cjs`): 허용 필드는 위 6개뿐, `forms`/`similar`/`opposite` 중 하나 이상, `examples`나 `forms` 중 하나 이상 필요. 쌍의 왼쪽은 스페인어(따옴표 “…” 안 한국어 뜻풀이는 허용), 오른쪽은 한국어여야 합니다.
+규칙(`test-data.cjs`): 허용 필드는 위 6개뿐, `forms`/`similar`/`opposite` 중 하나 이상, `examples`나 `forms` 중 하나 이상 필요. 쌍의 왼쪽은 스페인어(한글 금지), 오른쪽과 `point`·`nuance`·`forms.title`은 영어여야 합니다.
 
 ### 4.3 음성 카탈로그 (`window.LESSON_AUDIO`, audio/catalog.js)
 
@@ -242,25 +242,29 @@ render()    → 사이드바 활성 표시·카운트 갱신 → #main.innerHTML
 ```js
 {
   credit: 'La Santa Biblia, Nueva Traducción Viviente, © Tyndale House Foundation, 2010. Todos los derechos reservados.',
-  verbs: { confiar: ['믿다, 신뢰하다', ['confío','confías','confía','confiamos','confían']], … },  // 원형 → [뜻, 현재형 yo/tú/él/nosotros/ellos]
+  verbs: { confiar: ['to trust', ['confío','confías','confía','confiamos','confían']], … },  // 원형 → [뜻, 현재형 yo/tú/él/nosotros/ellos]
   units: [
-    { id:'u1', num:1, title:'짧은 시와 잠언', focus:'현재형과 기본 표현', planned:32,   // planned = 계획 절 수
+    { id:'u1', num:1, title:'Short psalms and proverbs', focus:'Present tense and basic phrases', planned:32,   // planned = 계획 절 수
       lessons: [
-        { id:'b1_1', num:'1-1', title, refs:'시편 23:1-3', link:'https://www.biblegateway.com/…', ready:false },  // 본문 준비 중
+        { id:'b1_1', num:'1-1', title, refs:'Psalm 23:1-3', link:'https://www.biblegateway.com/…', ready:false },  // 본문 준비 중
         { id:'b1_5', num:'1-5', title, refs, link, ready:true, goal,
-          verses: [{ ref:'Proverbios 3:5', es:'NTV 원문 그대로', ko:'직접 쓴 학습용 번역',
-                     gloss: [['en','~을'], ['Confía','신뢰하라','confiar','명령형 · tú(너)에게'], …] }],   // 1–5절
+          verses: [{ ref:'Proverbios 3:5', es:'NTV 원문 그대로', en:'직접 쓴 영어 학습용 번역',
+                     gloss: [['en','in (confiar en: to trust in)'], ['Confía','trust','confiar','command · to tú'], …],
+                     explain: { es:'앱이 직접 쓴 쉬운 스페인어 해설 1–2문장(음성 있음)', en:'그 영어 번역',
+                                words: [['tu confianza','your trust'], …] } }],   // 1–5절
           // gloss: 본문의 모든 단어 뜻. 4칸이면 동사 [쓰인 형태, 뜻, 원형, 형태 설명] → 화면에 원형과 현재형 변화표가 항상 표시됨
-          words: [['confiar en','~을 믿다'], …],
+          // explain: 각 절 아래 접힌 “En palabras sencillas” 칸. NTV가 아니라 500절 한도에 포함되지 않음.
+          //   words의 스페인어는 explain.es 안에 그대로 있어야 함(테스트 검사). 재생 버튼 속성은 data-bexplain(절 index)
+          words: [['confiar en','to trust (in)'], …],
           grammar: [   // 본문에 나온 중요한 문법을 모두 포인트로 담음(하나로 제한하지 않음). 첫 포인트가 목록 카드에 표시됨
-            { title, point, rows:[[es,ko]], examples:[[es,ko]], note?:'함께 알아 두기', quiz?:{ q, choices:[…최대 3], answer } }, … ],
-          talk: [   // 정확히 일상 2개 + 신앙 2개 (이 순서)
-            { kind:'일상', situation, es, ko,
-              parts: [['Confío en ti','나는 너를 믿어'], …],   // es 문장을 덩어리로 끊은 뜻풀이(각 덩어리는 es에 그대로 있어야 함)
+            { title, point, rows:[[es,en]], examples:[[es,en]], note?:'함께 알아 두기', quiz?:{ q, choices:[…최대 3], answer } }, … ],
+          talk: [   // 정확히 Everyday 2개 + Faith 2개 (이 순서)
+            { kind:'Everyday', situation, es, en,
+              parts: [['Confío en ti','I trust you'], …],   // es 문장을 덩어리로 끊은 뜻풀이(각 덩어리는 es에 그대로 있어야 함)
               explain: '문법·뉘앙스·지역 설명',
-              more: [['¡Tú puedes!','넌 할 수 있어!'], …],      // 같은 상황의 다른 표현 2개 이상(음성 있음)
-              reply: ['Gracias, …','고마워, …'] }, …],          // 상대의 대답 예시(음성 있음)
-          write: { prompt, frame, sample, sampleKo } }
+              more: [['¡Tú puedes!','You can do it!'], …],      // 같은 상황의 다른 표현 2개 이상(음성 있음)
+              reply: ['Gracias, …','Thanks, …'] }, …],          // 상대의 대답 예시(음성 있음)
+          write: { prompt, frame, sample, sampleEn } }
       ] },
     { id:'u2', num:2, title, focus, planned:47, refs:'…' }   // lessons가 없으면 목록에 '준비 중'으로 표시
   ]
@@ -269,8 +273,8 @@ render()    → 사이드바 활성 표시·카운트 갱신 → #main.innerHTML
 
 - 화면 흐름: 목록 → 소단원(소리 내어 읽기 → 핵심 문법(포인트 여러 개, 확인 질문을 모두 맞혀야 다음 단계) → 회화 표현 → 짧게 쓰기 → 완료). `app.js`의 `renderBible`, `markBibleStep`, `handleBibleClick` 참고.
 - **저작권:** NTV는 Tyndale의 무단 인용 허용 범위 안에서만 씁니다. 조건은 앱 전체 500절 이하, 성경 한 권 전체 인용 금지, 원문 그대로, 출처 표시입니다. `test-data.cjs`가 절 수 합계·중복·계획 합계·책 전체 인용 여부를 검사합니다. 새 책을 쓰면 테스트의 `BOOK_VERSES`에 그 책의 전체 절 수를 추가하세요.
-- 본문은 기억으로 쓰지 말고 NTV 원문에서 그대로 옮기세요(각주 표시 `[a]`와 소제목은 뺍니다). 한국어는 기존 번역(개역개정 등)을 옮기지 말고 직접 번역합니다. 예문도 다른 NTV 구절을 쓰면 500절에 포함되므로 직접 씁니다.
-- 음성: `generate-lesson-audio.py`가 준비된 소단원의 절·단어 풀이·단어·회화(다른 표현·대답 포함)·작문 예시를 함께 생성합니다.
+- 본문은 기억으로 쓰지 말고 NTV 원문에서 그대로 옮기세요(각주 표시 `[a]`와 소제목은 뺍니다). 영어는 기존 번역(NIV·ESV 등)을 옮기지 말고 직접 번역합니다. 예문과 `explain` 해설도 다른 NTV 구절이나 출판된 주석을 옮기지 말고 직접 씁니다(NTV 구절을 쓰면 500절에 포함됨).
+- 음성: `generate-lesson-audio.py`가 준비된 소단원의 절·해설(`explain.es`)·단어 풀이·단어·회화(다른 표현·대답 포함)·작문 예시를 함께 생성합니다.
 - `test-data.cjs`는 본문의 모든 단어가 `gloss`에 들어 있는지, 동사의 원형이 `verbs`에 있는지도 검사합니다. 새 동사를 쓰면 `verbs`에 현재형 5개를 추가하세요.
 - 소단원 id도 `\w`만 씁니다. 수업 id와 겹치면 안 됩니다. 절 ☆ 저장은 아직 지원하지 않습니다(`getLine`, `validateState`의 `saved`, `renderReview`가 `lessons`만 봄).
 
@@ -286,7 +290,7 @@ render()    → 사이드바 활성 표시·카운트 갱신 → #main.innerHTML
 
 ### 5.2 기존 문장 수정
 
-스페인어 텍스트를 한 글자라도 바꾸면 카탈로그 키가 달라지므로 **음성을 다시 생성해야** 합니다(안 하면 재생 시 "저장된 음성을 찾지 못했어요"가 뜨고 `test-data.cjs`가 실패). 한국어 번역·노트만 바꾸는 경우는 재생성이 필요 없습니다.
+스페인어 텍스트를 한 글자라도 바꾸면 카탈로그 키가 달라지므로 **음성을 다시 생성해야** 합니다(안 하면 재생 시 "Couldn't find the saved audio for this line"가 뜨고 `test-data.cjs`가 실패). 영어 번역·노트만 바꾸는 경우는 재생성이 필요 없습니다.
 
 ### 5.3 재생 가능한 고정 문장 추가 (예: 새 "오늘의 문장")
 
@@ -294,7 +298,7 @@ render()    → 사이드바 활성 표시·카운트 갱신 → #main.innerHTML
 
 ### 5.4 새 화면(view) 추가
 
-1. `titles`에 `{key: '한국어 제목'}` 추가.
+1. `titles`에 `{key: '영어 제목'}` 추가.
 2. `renderXxx()` 함수 작성(`heading(...)` + 본문 문자열 반환).
 3. `render()`의 객체 맵에 `xxx: renderXxx` 추가.
 4. `index.html` 사이드바 `<nav>`에 `<button class="nav-item" data-view="xxx">` 추가(또는 다른 화면에서 `data-view` 버튼으로 진입).

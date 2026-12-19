@@ -34,7 +34,7 @@ try{
  // Failure must not silently return to device TTS.
  await page.route('**/audio/lessons/*.mp3',route=>route.abort());
  await page.evaluate(()=>{setView('today');step='read';render()});await page.locator('[data-play="cafe:1"]').click();
- await page.waitForFunction(()=>document.getElementById('toast').textContent.includes('재생하지 못했어요'));
+ await page.waitForFunction(()=>document.getElementById('toast').textContent.includes('Couldn\'t play the audio file'));
  assert(await page.evaluate(()=>lessonPlayer.paused));
  for(const width of [390,1366]){await page.setViewportSize({width,height:900});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));}
  assert.deepEqual(errors,[]);console.log('PASS: real MP3 playback, speed, repeat/stop, sequence, voice selection persistence, notes/examples, error handling, mobile/desktop.');

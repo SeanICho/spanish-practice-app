@@ -62,7 +62,7 @@ const contrast = (a, b) => { const [x, y] = [luminance(a), luminance(b)].sort((p
     assert(luminance(card) < .05, `lesson card too light: ${card}`);
   });
 
-  await step('each line has a closed "문법·표현 자세히" panel that opens with content', async () => {
+  await step('each line has a closed "Grammar & usage notes" panel that opens with content', async () => {
     const notes = page.locator('.dialogue-line .line-notes');
     assert.equal(await notes.count(), 3);
     assert.equal(await notes.first().evaluate(d => d.open), false);
@@ -80,7 +80,7 @@ const contrast = (a, b) => { const [x, y] = [luminance(a), luminance(b)].sort((p
     for (const [fg, bg, what] of pairs) assert(contrast(fg, bg) >= 4.5, `${what}: contrast ${contrast(fg, bg).toFixed(2)} (${fg} on ${bg})`);
   });
 
-  await step('translation toggle shows and hides Korean', async () => {
+  await step('translation toggle shows and hides English', async () => {
     const tr = page.locator('.dialogue-line .translation').first();
     const before = await tr.isVisible();
     await page.locator('#translation').click();
@@ -91,7 +91,7 @@ const contrast = (a, b) => { const [x, y] = [luminance(a), luminance(b)].sort((p
 
   await step('read step: cannot continue before quiz; wrong then right answer', async () => {
     await page.locator('[data-next="read"]').click();
-    assert.match(await toastText(), /질문에 답해보세요/);
+    assert.match(await toastText(), /Answer the check question/);
     const answer = await page.evaluate(() => current().answer);
     const wrong = answer === 0 ? 1 : 0;
     await page.locator(`[data-answer="${wrong}"]`).click();
@@ -104,7 +104,7 @@ const contrast = (a, b) => { const [x, y] = [luminance(a), luminance(b)].sort((p
 
   await step('write step: requires a draft; accent keys insert; draft is saved', async () => {
     await page.locator('[data-next="write"]').click();
-    assert.match(await toastText(), /한 문장이라도/);
+    assert.match(await toastText(), /Write at least one sentence/);
     await page.locator('#draft').fill('Hola, ');
     await page.locator('[data-insert="¿"]').click();
     await page.locator('#draft').press('End');
@@ -116,7 +116,7 @@ const contrast = (a, b) => { const [x, y] = [luminance(a), luminance(b)].sort((p
 
   await step('speak step: requires confirmation, then lesson completes', async () => {
     await page.locator('[data-next="speak"]').click();
-    assert.match(await toastText(), /체크해주세요/);
+    assert.match(await toastText(), /tick the checkbox/);
     await page.locator('#spoken').check();
     await page.locator('[data-next="speak"]').click();
     await page.locator('.success-panel').waitFor();
@@ -179,28 +179,41 @@ const contrast = (a, b) => { const [x, y] = [luminance(a), luminance(b)].sort((p
     await page.locator('#gloss-toggle').uncheck();
     assert.equal(await page.locator('.gloss:not(.hidden)').count(), 0, 'gloss toggle did not hide');
     await page.locator('#gloss-toggle').check();
+    // simple-Spanish explanation: one closed panel per verse with Spanish, English and key words
+    const explain = page.locator('.verse-line .verse-explain');
+    assert.equal(await explain.count(), await page.evaluate(() => bibleLessons[0].verses.length), 'every verse needs an explanation panel');
+    assert.equal(await explain.first().evaluate(d => d.open), false);
+    await explain.first().locator('summary').click();
+    assert.equal(await page.locator('.verse-explain .explain-es').first().innerText(), await page.evaluate(() => bibleLessons[0].verses[0].explain.es));
+    assert(await explain.first().locator('[data-bexplain="0"]').isVisible(), 'explanation play button missing');
+    assert(await explain.first().locator('.gloss-word').count() >= 2, 'explanation key words missing');
+    const exTr = explain.first().locator('.translation');
+    assert(await exTr.isVisible());
+    await page.locator('#translation').click();
+    assert.equal(await exTr.isVisible(), false, 'translation toggle should hide the explanation English');
+    await page.locator('#translation').click();
     await page.locator('[data-bnext="read"]').click();
-    assert.match(await toastText(), /소리 내어/);
+    assert.match(await toastText(), /Read the passage out loud/);
     await page.locator('#read-aloud').check();
     await page.locator('[data-bnext="read"]').click();
     await page.locator('[data-bnext="grammar"]').click();
-    assert.match(await toastText(), /확인 질문/);
+    assert.match(await toastText(), /check question/);
     const quizzes = await page.evaluate(() => bibleLessons[0].grammar.map((g, i) => g.quiz ? [i, g.quiz.answer] : null).filter(Boolean));
     assert.equal(await page.locator('.grammar-point').count(), await page.evaluate(() => bibleLessons[0].grammar.length), 'every grammar point rendered');
     assert(quizzes.length >= 2, 'expected several grammar quizzes');
-    // 하나만 맞히고 넘어가면 막혀야 함
+    // answering only one quiz must not let you continue
     await page.locator(`[data-banswer="${quizzes[0][0]}:${quizzes[0][1]}"]`).click();
     await page.locator('[data-bnext="grammar"]').click();
-    assert.match(await toastText(), new RegExp(`문법 ${quizzes[1][0] + 1}`));
+    assert.match(await toastText(), new RegExp(`grammar ${quizzes[1][0] + 1}`));
     for (const [gi, a] of quizzes.slice(1)) await page.locator(`[data-banswer="${gi}:${a}"]`).click();
-    assert.match(await page.locator(`#quiz-feedback-${quizzes.at(-1)[0]}`).innerText(), /모두 확인/);
+    assert.match(await page.locator(`#quiz-feedback-${quizzes.at(-1)[0]}`).innerText(), /All checked/);
     await page.locator('[data-bnext="grammar"]').click();
     assert.equal(await page.locator('.talk-card').count(), 4);
     await page.locator('.talk-card summary').first().click();
     assert(await page.locator('.talk-card').first().locator('.talk-list li').count() >= 4, 'alternatives/reply missing');
     await page.locator('[data-bnext="talk"]').click();
     await page.locator('[data-bnext="write"]').click();
-    assert.match(await toastText(), /한 문장/);
+    assert.match(await toastText(), /Write at least one sentence/);
     await page.locator('[data-insert="¡"]').click();
     await page.locator('#bdraft').type('Confío en <b>mi</b> mamá!');
     await page.locator('[data-bnext="write"]').click();
@@ -220,8 +233,8 @@ const contrast = (a, b) => { const [x, y] = [luminance(a), luminance(b)].sort((p
     }
     for (const width of [360, 390, 768]) {
       await page.setViewportSize({width, height: 900});
-      await page.evaluate(id => { openBible(id); bibleStep = 'read'; render(); }, ids[0]);
-      assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `bible overflow at ${width}px`);
+      await page.evaluate(id => { openBible(id); bibleStep = 'read'; render(); document.querySelectorAll('.verse-explain').forEach(d => d.open = true); }, ids[0]);
+      assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `bible overflow at ${width}px (explanations open)`);
     }
     await page.setViewportSize({width: 1366, height: 900});
   });

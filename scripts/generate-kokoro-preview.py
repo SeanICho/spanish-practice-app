@@ -17,10 +17,10 @@ torch.set_num_threads(4)
 OUT = ROOT / 'audio' / 'kokoro-preview'
 OUT.mkdir(parents=True, exist_ok=True)
 LINES = [
-    ('cafe-1', 'Hola, ¿me das un café con leche, por favor?', '안녕하세요, 우유 넣은 커피 한 잔 주실래요?'),
-    ('cafe-2', 'Claro. ¿Para aquí o para llevar?', '그럼요. 여기서 드실 건가요, 가져가실 건가요?'),
-    ('cafe-3', 'Para llevar, gracias.', '가져갈게요, 감사합니다.'),
-    ('accent', 'Gracias. ¿Dónde está el centro? Quiero un café con azúcar.', '감사합니다. 중심가는 어디 있나요? 설탕 넣은 커피를 원해요.'),
+    ('cafe-1', 'Hola, ¿me das un café con leche, por favor?', 'Hi, could I get a coffee with milk, please?'),
+    ('cafe-2', 'Claro. ¿Para aquí o para llevar?', 'Sure. For here or to go?'),
+    ('cafe-3', 'Para llevar, gracias.', 'To go, thanks.'),
+    ('accent', 'Gracias. ¿Dónde está el centro? Quiero un café con azúcar.', 'Thank you. Where is downtown? I’d like a coffee with sugar.'),
 ]
 VOICES = ['ef_dora', 'em_alex', 'em_santa']
 pipeline = KPipeline(lang_code='e', repo_id='hexgrad/Kokoro-82M', device='cpu')

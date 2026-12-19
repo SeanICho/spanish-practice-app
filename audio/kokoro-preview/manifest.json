@@ -12,7 +12,7 @@
       "voice": "ef_dora",
       "id": "cafe-1",
       "text": "Hola, ¿me das un café con leche, por favor?",
-      "translation": "안녕하세요, 우유 넣은 커피 한 잔 주실래요?",
+      "translation": "Hi, could I get a coffee with milk, please?",
       "phonemes": "ˈola, ¿me ðˈas ˈun kafˈe kon lˈeʧe, poɾ faβˈoɾ?",
       "file": "ef_dora-cafe-1.wav",
       "duration": 2.625
@@ -21,7 +21,7 @@
       "voice": "ef_dora",
       "id": "cafe-2",
       "text": "Claro. ¿Para aquí o para llevar?",
-      "translation": "그럼요. 여기서 드실 건가요, 가져가실 건가요?",
+      "translation": "Sure. For here or to go?",
       "phonemes": "klˈaɾo. ¿pˌaɾa akˈi o pˌaɾa ʝeβˈaɾ?",
       "file": "ef_dora-cafe-2.wav",
       "duration": 1.975
@@ -30,7 +30,7 @@
       "voice": "ef_dora",
       "id": "cafe-3",
       "text": "Para llevar, gracias.",
-      "translation": "가져갈게요, 감사합니다.",
+      "translation": "To go, thanks.",
       "phonemes": "pˌaɾa ʝeβˈaɾ, ɡɾˈasjas.",
       "file": "ef_dora-cafe-3.wav",
       "duration": 1.625
@@ -39,7 +39,7 @@
       "voice": "ef_dora",
       "id": "accent",
       "text": "Gracias. ¿Dónde está el centro? Quiero un café con azúcar.",
-      "translation": "감사합니다. 중심가는 어디 있나요? 설탕 넣은 커피를 원해요.",
+      "translation": "Thank you. Where is downtown? I’d like a coffee with sugar.",
       "phonemes": "ɡɾˈasjas. ¿dˈonde estˈa el sˈɛntɾo? kjˈeɾo ˈun kafˈe kon asˈukaɾ.",
       "file": "ef_dora-accent.wav",
       "duration": 3.475
@@ -48,7 +48,7 @@
       "voice": "em_alex",
       "id": "cafe-1",
       "text": "Hola, ¿me das un café con leche, por favor?",
-      "translation": "안녕하세요, 우유 넣은 커피 한 잔 주실래요?",
+      "translation": "Hi, could I get a coffee with milk, please?",
       "phonemes": "ˈola, ¿me ðˈas ˈun kafˈe kon lˈeʧe, poɾ faβˈoɾ?",
       "file": "em_alex-cafe-1.wav",
       "duration": 2.775
@@ -57,7 +57,7 @@
       "voice": "em_alex",
       "id": "cafe-2",
       "text": "Claro. ¿Para aquí o para llevar?",
-      "translation": "그럼요. 여기서 드실 건가요, 가져가실 건가요?",
+      "translation": "Sure. For here or to go?",
       "phonemes": "klˈaɾo. ¿pˌaɾa akˈi o pˌaɾa ʝeβˈaɾ?",
       "file": "em_alex-cafe-2.wav",
       "duration": 2.025
@@ -66,7 +66,7 @@
       "voice": "em_alex",
       "id": "cafe-3",
       "text": "Para llevar, gracias.",
-      "translation": "가져갈게요, 감사합니다.",
+      "translation": "To go, thanks.",
       "phonemes": "pˌaɾa ʝeβˈaɾ, ɡɾˈasjas.",
       "file": "em_alex-cafe-3.wav",
       "duration": 1.625
@@ -75,7 +75,7 @@
       "voice": "em_alex",
       "id": "accent",
       "text": "Gracias. ¿Dónde está el centro? Quiero un café con azúcar.",
-      "translation": "감사합니다. 중심가는 어디 있나요? 설탕 넣은 커피를 원해요.",
+      "translation": "Thank you. Where is downtown? I’d like a coffee with sugar.",
       "phonemes": "ɡɾˈasjas. ¿dˈonde estˈa el sˈɛntɾo? kjˈeɾo ˈun kafˈe kon asˈukaɾ.",
       "file": "em_alex-accent.wav",
       "duration": 3.425
@@ -84,7 +84,7 @@
       "voice": "em_santa",
       "id": "cafe-1",
       "text": "Hola, ¿me das un café con leche, por favor?",
-      "translation": "안녕하세요, 우유 넣은 커피 한 잔 주실래요?",
+      "translation": "Hi, could I get a coffee with milk, please?",
       "phonemes": "ˈola, ¿me ðˈas ˈun kafˈe kon lˈeʧe, poɾ faβˈoɾ?",
       "file": "em_santa-cafe-1.wav",
       "duration": 2.8
@@ -93,7 +93,7 @@
       "voice": "em_santa",
       "id": "cafe-2",
       "text": "Claro. ¿Para aquí o para llevar?",
-      "translation": "그럼요. 여기서 드실 건가요, 가져가실 건가요?",
+      "translation": "Sure. For here or to go?",
       "phonemes": "klˈaɾo. ¿pˌaɾa akˈi o pˌaɾa ʝeβˈaɾ?",
       "file": "em_santa-cafe-2.wav",
       "duration": 2.0
@@ -102,7 +102,7 @@
       "voice": "em_santa",
       "id": "cafe-3",
       "text": "Para llevar, gracias.",
-      "translation": "가져갈게요, 감사합니다.",
+      "translation": "To go, thanks.",
       "phonemes": "pˌaɾa ʝeβˈaɾ, ɡɾˈasjas.",
       "file": "em_santa-cafe-3.wav",
       "duration": 1.65
@@ -111,7 +111,7 @@
       "voice": "em_santa",
       "id": "accent",
       "text": "Gracias. ¿Dónde está el centro? Quiero un café con azúcar.",
-      "translation": "감사합니다. 중심가는 어디 있나요? 설탕 넣은 커피를 원해요.",
+      "translation": "Thank you. Where is downtown? I’d like a coffee with sugar.",
       "phonemes": "ɡɾˈasjas. ¿dˈonde estˈa el sˈɛntɾo? kjˈeɾo ˈun kafˈe kon asˈukaɾ.",
       "file": "em_santa-accent.wav",
       "duration": 3.425
