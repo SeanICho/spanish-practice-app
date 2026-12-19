@@ -120,7 +120,11 @@ check('audio catalog: every referenced mp3 exists and is non-empty', () => {
 // Tyndale의 NTV 무단 인용 허용 범위: 앱 전체 500절 이하, 성경 한 권 전체 인용 금지, 원문 그대로 + 출처 표시.
 const NTV_LIMIT = 500;
 // 계획에 포함된 책의 전체 절 수(개신교 표준 절 구분). 새 책을 추가하면 여기에도 추가하세요.
-const BOOK_VERSES = { Salmos: 2461, Proverbios: 915, 'Eclesiastés': 222 };
+const BOOK_VERSES = {
+  Salmos: 2461, Proverbios: 915, 'Eclesiastés': 222, 'Génesis': 1533, 'Josué': 658, Rut: 85, 'Isaías': 1292, 'Jeremías': 1364,
+  Mateo: 1071, Marcos: 678, Lucas: 1151, Juan: 879, Hechos: 1007, Romanos: 433, '1 Corintios': 437, Efesios: 155,
+  Filipenses: 104, Colosenses: 95, Santiago: 108, '1 Juan': 105
+};
 
 check('bible: credit line matches the NTV notice', () => {
   assert.equal(bible.credit, 'La Santa Biblia, Nueva Traducción Viviente, © Tyndale House Foundation, 2010. Todos los derechos reservados.');

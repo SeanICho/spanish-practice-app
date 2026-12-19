@@ -31,6 +31,7 @@
 | [scripts/generate-lesson-audio.py](scripts/generate-lesson-audio.py) | `lessons.js`를 읽어 MP3와 `audio/catalog.js` 생성 | 음성에 포함할 고정 문장 추가, 목소리 추가 |
 | [scripts/generate-kokoro-preview.py](scripts/generate-kokoro-preview.py) | 비교 페이지용 샘플 생성 | — |
 | [scripts/test-data.cjs](scripts/test-data.cjs) | 데이터 무결성 테스트(Node만 필요) | 새 데이터 규칙 추가 |
+| [scripts/fetch-ntv.py](scripts/fetch-ntv.py) | BibleGateway에서 NTV 장 본문을 절별 JSON으로 출력(저장 안 함) | 성경 소단원 본문 입력 |
 | [scripts/test-app.cjs](scripts/test-app.cjs) | Playwright 브라우저 E2E 테스트(서버 불필요) | 새 사용자 흐름 추가 |
 | `scripts/verify-*.cjs`, `verify-kokoro-audio.py` | 실행 중인 로컬 앱(Docker)에서 실제 오디오 재생 검증 | — |
 | [Dockerfile](Dockerfile), [compose.yaml](compose.yaml), [.dockerignore](.dockerignore), [docker/nginx.conf](docker/nginx.conf) | 로컬 HTTPS 서버(`https://local.es-prac.app`) | **새 정적 파일을 추가하면 여기 모두에 등록** |
@@ -273,7 +274,8 @@ render()    → 사이드바 활성 표시·카운트 갱신 → #main.innerHTML
 
 - 화면 흐름: 목록 → 소단원(소리 내어 읽기 → 핵심 문법(포인트 여러 개, 확인 질문을 모두 맞혀야 다음 단계) → 회화 표현 → 짧게 쓰기 → 완료). `app.js`의 `renderBible`, `markBibleStep`, `handleBibleClick` 참고.
 - **저작권:** NTV는 Tyndale의 무단 인용 허용 범위 안에서만 씁니다. 조건은 앱 전체 500절 이하, 성경 한 권 전체 인용 금지, 원문 그대로, 출처 표시입니다. `test-data.cjs`가 절 수 합계·중복·계획 합계·책 전체 인용 여부를 검사합니다. 새 책을 쓰면 테스트의 `BOOK_VERSES`에 그 책의 전체 절 수를 추가하세요.
-- 본문은 기억으로 쓰지 말고 NTV 원문에서 그대로 옮기세요(각주 표시 `[a]`와 소제목은 뺍니다). 영어는 기존 번역(NIV·ESV 등)을 옮기지 말고 직접 번역합니다. 예문과 `explain` 해설도 다른 NTV 구절이나 출판된 주석을 옮기지 말고 직접 씁니다(NTV 구절을 쓰면 500절에 포함됨).
+- 본문은 기억으로 쓰지 말고 NTV 원문에서 그대로 옮기세요(각주 표시 `[a]`와 소제목은 뺍니다). `python3 scripts/fetch-ntv.py 'Mateo 5'`가 BibleGateway에서 장 전체를 절별 JSON으로 화면에 출력합니다(시·문단 줄바꿈은 공백 하나). 출력은 커밋하지 말고 수업에 쓰는 절만 옮기세요.
+- 2–8단원은 소단원 목록(`ready:false`, 단원별 절 수 합계 = `planned`)이 이미 있습니다. 본문을 채울 때는 그 줄을 같은 id의 완성된 소단원으로 바꾸세요. 영어는 기존 번역(NIV·ESV 등)을 옮기지 말고 직접 번역합니다. 예문과 `explain` 해설도 다른 NTV 구절이나 출판된 주석을 옮기지 말고 직접 씁니다(NTV 구절을 쓰면 500절에 포함됨).
 - 음성: `generate-lesson-audio.py`가 준비된 소단원의 절·해설(`explain.es`)·단어 풀이·단어·회화(다른 표현·대답 포함)·작문 예시를 함께 생성합니다.
 - `test-data.cjs`는 본문의 모든 단어가 `gloss`에 들어 있는지, 동사의 원형이 `verbs`에 있는지도 검사합니다. 새 동사를 쓰면 `verbs`에 현재형 5개를 추가하세요.
 - 소단원 id도 `\w`만 씁니다. 수업 id와 겹치면 안 됩니다. 절 ☆ 저장은 아직 지원하지 않습니다(`getLine`, `validateState`의 `saved`, `renderReview`가 `lessons`만 봄).

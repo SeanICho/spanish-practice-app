@@ -16,7 +16,7 @@ Read 2–4 verses a day out loud. Then learn every important grammar point in th
 
 Under each verse, **“En palabras sencillas”** explains what the verse means in one or two sentences of easy Spanish. You can play it aloud, read the English translation, and check its key words. These explanations are written by this app, not quoted from a Bible or a commentary.
 
-The course is planned in 8 units, and mini-lessons open one at a time, starting with Unit 1 (Psalms, Proverbs and Ecclesiastes).
+The course has 8 units split into 129 mini-lessons of 1–5 verses each (461 verses in all). Every mini-lesson is listed with its passage; they open one at a time as their text is added, starting with Unit 1 (Psalms, Proverbs and Ecclesiastes).
 
 The Spanish text is from *La Santa Biblia, Nueva Traducción Viviente*, © Tyndale House Foundation, 2010. Todos los derechos reservados. To stay within the copyright holder’s quotation allowance (no more than 500 verses in the whole app, and never a complete book of the Bible), the app includes only verses chosen for learning, and an automated test checks the limit. Each mini-lesson links to the full chapter on an external site. The English translations are this app’s own study translations.
 
